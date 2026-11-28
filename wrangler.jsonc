@@ -11,12 +11,8 @@
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": [
-      "/api/*",
-      "/__/auth",
-      "/__/auth/*",
-      "/__/firebase/*"
-    ]
+    // All routes through the Worker so SITE_OFFLINE can gate static assets.
+    "run_worker_first": true
   },
   "compatibility_flags": [
     "nodejs_compat"
@@ -26,7 +22,9 @@
     "FIREBASE_PROJECT_ID_PUBLIC": "proxy-list-c06ea",
     "FIREBASE_WEB_API_KEY": "AIzaSyBPXPOxZeezDBn2YtgzTsj-Dxje62lYYOQ",
     // Lifetime clicks, ratings, and click rollups live in D1 (not Firestore).
-    "STATS_STORE": "d1"
+    "STATS_STORE": "d1",
+    // Security hold: public visitors only see the offline page (admins can unlock).
+    "SITE_OFFLINE": "1"
   },
   // Auth, saved folders, submissions, and presence stay on Firebase.
   "d1_databases": [
@@ -41,7 +39,8 @@
     "vars": {
       "ENVIRONMENT": "preview",
       "FIREBASE_PROJECT_ID_PUBLIC": "proxy-list-c06ea",
-      "STATS_STORE": "d1"
+      "STATS_STORE": "d1",
+      "SITE_OFFLINE": "1"
     },
     "d1_databases": [
       {

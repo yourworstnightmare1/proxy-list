@@ -378,6 +378,7 @@
   <title>Proxy list</title>
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="stylesheet" href="fonts/site-fonts.css" />
+  <script src="site-hold.js"></script>
   <script src="sentry-init.js"></script>
   <!-- External CSS/JS: inline <style>/<script> make Ultraviolet + wisp-js hang while rewriting HTML. -->
   <link rel="stylesheet" href="site.css?v=featured-hq" />
@@ -418,12 +419,15 @@
         return load("submission-utils.js?v=admin-sidebar-3");
       });
       try {
+        var hold = !!(window.__PROXY_LIST_SITE_HOLD__ || (window.ProxyListSiteHold && window.ProxyListSiteHold.active));
         var debug = false;
-        var raw = localStorage.getItem("proxyList_app_settings_v1");
-        if (raw) debug = !!JSON.parse(raw).debugMode;
-        if (!debug) {
-          var mirror = localStorage.getItem("proxyList_debug_overlays_v1");
-          if (mirror) debug = !!JSON.parse(mirror).debugMode;
+        if (!hold) {
+          var raw = localStorage.getItem("proxyList_app_settings_v1");
+          if (raw) debug = !!JSON.parse(raw).debugMode;
+          if (!debug) {
+            var mirror = localStorage.getItem("proxyList_debug_overlays_v1");
+            if (mirror) debug = !!JSON.parse(mirror).debugMode;
+          }
         }
         if (debug) add("debug-overlays.js", function () {});
       } catch (_) {}

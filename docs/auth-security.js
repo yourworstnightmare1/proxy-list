@@ -197,6 +197,28 @@
     return request(false);
   }
 
+  /**
+   * During SITE_OFFLINE, sets an HttpOnly unlock cookie so the Worker serves
+   * the full site to this browser for admins only. Safe to call anytime.
+   */
+  function unlockSiteAccess(user) {
+    if (!user || user.isAnonymous) return Promise.resolve(false);
+    return user.getIdToken().then(function (token) {
+      return fetch(apiUrl("/api/admin/site-unlock"), {
+        method: "POST",
+        mode: "cors",
+        credentials: "include",
+        headers: { Authorization: "Bearer " + token, Accept: "application/json" },
+      }).then(function (res) {
+        return parseJson(res).then(function (data) {
+          return !!(res.ok && data && data.ok && data.admin);
+        });
+      });
+    }).catch(function () {
+      return false;
+    });
+  }
+
   function storeGithubAccessToken(token) {
     memoryGithubToken = String(token || "");
     if (!memoryGithubToken) return Promise.resolve(false);
@@ -270,6 +292,7 @@
     checkPassword: checkPassword,
     requestPasswordReset: requestPasswordReset,
     fetchAdminMe: fetchAdminMe,
+    unlockSiteAccess: unlockSiteAccess,
     storeGithubAccessToken: storeGithubAccessToken,
     clearGithubAccessToken: clearGithubAccessToken,
     fetchGithubExtras: fetchGithubExtras,

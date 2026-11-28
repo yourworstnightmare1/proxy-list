@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
+    <script src="../site-hold.js"></script>
     <script src="../sentry-init.js"></script>
-    <script src="../debug-overlays.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Account | Proxy list</title>
   <link rel="icon" type="image/png" href="../favicon.png" />
@@ -735,6 +735,17 @@
       });
 
       createAccountBtn.addEventListener("click", () => {
+        if (
+          window.__PROXY_LIST_SITE_HOLD__ ||
+          (window.ProxyListSiteHold && window.ProxyListSiteHold.active)
+        ) {
+          setStatus(
+            (window.ProxyListSiteHold && window.ProxyListSiteHold.message) ||
+              "Account creation is disabled while the site is offline.",
+            "error"
+          );
+          return;
+        }
         if (!window.confirm("Sign out and open the sign-in page to create a different account?")) return;
         setBusy(true);
         setStatus("Preparing a fresh sign-in…", "");
@@ -747,6 +758,14 @@
             setBusy(false);
           });
       });
+      if (
+        window.__PROXY_LIST_SITE_HOLD__ ||
+        (window.ProxyListSiteHold && window.ProxyListSiteHold.active)
+      ) {
+        createAccountBtn.disabled = true;
+        createAccountBtn.title =
+          "Account creation is disabled while the site is offline for a security review.";
+      }
 
       deleteAccountBtn.addEventListener("click", () => {
         const user = auth.currentUser;

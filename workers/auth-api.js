@@ -201,6 +201,19 @@ async function handleAuthGuard(request, env, ctx, helpers) {
   if (!["login", "signup", "reset"].includes(kind)) {
     return helpers.json({ ok: false, error: "bad_kind" }, 400);
   }
+  if (kind === "signup") {
+    const offline = String((env && env.SITE_OFFLINE) || "").trim().toLowerCase();
+    if (offline === "1" || offline === "true" || offline === "yes" || offline === "on") {
+      return helpers.json(
+        {
+          ok: false,
+          error: "site_offline",
+          message: "Account creation is disabled while the site is offline for a security review.",
+        },
+        503
+      );
+    }
+  }
   if (!emailLooksValid(email)) {
     return helpers.json({ ok: false, error: "invalid_email" }, 400);
   }

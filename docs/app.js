@@ -1019,6 +1019,7 @@
     }
 
     function isDebugMode() {
+      if (siteHoldActive()) return false;
       return appSettings.debugMode === true;
     }
 
@@ -1214,8 +1215,27 @@
       if (sel) sel.value = "disabled";
     }
 
+    function siteHoldActive() {
+      try {
+        return !!(
+          window.__PROXY_LIST_SITE_HOLD__ ||
+          (window.ProxyListSiteHold && window.ProxyListSiteHold.active)
+        );
+      } catch (_) {
+        return false;
+      }
+    }
+
     async function confirmDebugModeEnableAndRefresh() {
       closeDebugModeWarnModal();
+      if (siteHoldActive()) {
+        const sel = $("settingsDebugModeSelect");
+        if (sel) {
+          sel.value = "disabled";
+          sel.disabled = true;
+        }
+        return;
+      }
       await updateAppSetting({ debugMode: true });
       location.reload();
     }
@@ -1722,6 +1742,7 @@
 
     function applyAppSettings(raw, options) {
       appSettings = normalizeAppSettings(raw);
+      if (siteHoldActive()) appSettings.debugMode = false;
       applyThemeSetting(appSettings.theme);
       applyDeviceSizingSetting(appSettings.deviceSizing);
       applyAnimationsSetting(appSettings.animations);
@@ -11304,7 +11325,19 @@
         }
         const settingsDebugModeSelect = $("settingsDebugModeSelect");
         if (settingsDebugModeSelect) {
+          if (siteHoldActive()) {
+            appSettings.debugMode = false;
+            settingsDebugModeSelect.value = "disabled";
+            settingsDebugModeSelect.disabled = true;
+            settingsDebugModeSelect.title =
+              "Debug mode is disabled while the site is offline for a security review.";
+            void updateAppSetting({ debugMode: false });
+          }
           settingsDebugModeSelect.addEventListener("change", () => {
+            if (siteHoldActive()) {
+              settingsDebugModeSelect.value = "disabled";
+              return;
+            }
             const enabled = settingsDebugModeSelect.value === "enabled";
             if (enabled) {
               // Revert the select until the user confirms; enabling requires a refresh.

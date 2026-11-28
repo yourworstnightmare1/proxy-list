@@ -67,15 +67,19 @@
  *
  * Auth / admin (see workers/auth-api.js):
  *   GET  /api/admin/me
+ *   POST /api/admin/site-unlock  (SITE_OFFLINE admin cookie)
  *   POST /api/auth/guard | /api/auth/password-check | /api/auth/reset
  *   POST|DELETE /api/github/token
  *   GET  /api/github/extras
+ *
+ * When SITE_OFFLINE=1, non-admins only reach the offline page + login/auth paths.
  *
  * /__/auth/* and /__/firebase/* → reverse-proxy to the Firebase Auth helper host
  *   so signInWithRedirect works when authDomain is this Worker origin (avoids
  *   third-party cookie blocking on GitHub Pages).
  */
 import { handleAuthApi, isSubmissionAdminUid } from "./auth-api.js";
+import { maybeOfflineGate } from "./offline-gate.js";
 
 const RATE_LIMIT_MAX = 40;
 const RATE_LIMIT_WINDOW_SEC = 3600;
@@ -164,6 +168,19 @@ const FIREBASE_WEB_API_KEY_FALLBACK = "AIzaSyBPXPOxZeezDBn2YtgzTsj-Dxje62lYYOQ";
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+
+    const authHelpers = {
+      json,
+      cors,
+      clientIp,
+      rateLimitOk,
+      sha256Hex,
+      bearerToken,
+      verifyFirebaseIdToken,
+    };
+
+    const offline = await maybeOfflineGate(request, env, authHelpers);
+    if (offline) return offline;
 
     if (url.pathname === "/__/auth" || url.pathname.startsWith("/__/auth/") || url.pathname.startsWith("/__/firebase/")) {
       return proxyFirebaseAuthHelper(request, url);
@@ -278,15 +295,7 @@ export default {
       return cors(new Response(null, { status: 204 }));
     }
 
-    const authApi = await handleAuthApi(request, env, ctx, url, {
-      json,
-      cors,
-      clientIp,
-      rateLimitOk,
-      sha256Hex,
-      bearerToken,
-      verifyFirebaseIdToken,
-    });
+    const authApi = await handleAuthApi(request, env, ctx, url, authHelpers);
     if (authApi) return authApi;
 
     if (env.ASSETS) {

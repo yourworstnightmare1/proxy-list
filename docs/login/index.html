@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
+    <script src="../site-hold.js"></script>
     <script src="../sentry-init.js"></script>
-    <script src="../debug-overlays.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Sign in | Proxy list</title>
   <link rel="icon" type="image/png" href="../favicon.png" />
@@ -1019,6 +1019,43 @@
         }
       }
 
+      function siteHoldActive() {
+        try {
+          return !!(
+            window.__PROXY_LIST_SITE_HOLD__ ||
+            (window.ProxyListSiteHold && window.ProxyListSiteHold.active)
+          );
+        } catch (_) {
+          return false;
+        }
+      }
+
+      function applySignupHoldUi() {
+        if (!siteHoldActive()) return;
+        if (emailModeCreateBtn) {
+          emailModeCreateBtn.disabled = true;
+          emailModeCreateBtn.hidden = true;
+          emailModeCreateBtn.setAttribute("aria-hidden", "true");
+        }
+        setEmailAccountMode("signin");
+        if (window.location.hash === "#create") {
+          try {
+            history.replaceState(null, "", window.location.pathname + window.location.search);
+          } catch (_) {}
+        }
+      }
+
+      async function unlockIfAdmin(user) {
+        try {
+          if (
+            window.ProxyListAuthSecurity &&
+            typeof window.ProxyListAuthSecurity.unlockSiteAccess === "function"
+          ) {
+            await window.ProxyListAuthSecurity.unlockSiteAccess(user);
+          }
+        } catch (_) {}
+      }
+
       async function afterSignIn(auth, db, allowRedirect) {
         const user = auth.currentUser;
         // Never treat anonymous (or missing) sessions as a completed provider sign-in.
@@ -1037,6 +1074,7 @@
           await ensureVerificationEmailSent(user);
           return;
         }
+        await unlockIfAdmin(user);
         try {
           if (typeof auth.authStateReady === "function") {
             await auth.authStateReady();
@@ -1783,6 +1821,15 @@
         const email = String(document.getElementById("emailInput").value || "").trim();
         const password = String(document.getElementById("passwordInput").value || "");
         const mode = selectedEmailMode();
+        if (mode === "create" && siteHoldActive()) {
+          setStatus(
+            (window.ProxyListSiteHold && window.ProxyListSiteHold.message) ||
+              "Account creation is disabled while the site is offline.",
+            "error"
+          );
+          setEmailAccountMode("signin");
+          return Promise.resolve();
+        }
         if (mode === "create" && !requireOver13()) return Promise.resolve();
         if (!email || !password) {
           setStatus("Enter an email and password.", "error");
@@ -2048,8 +2095,20 @@
         emailModeSignInBtn.addEventListener("click", () => setEmailAccountMode("signin"));
       }
       if (emailModeCreateBtn) {
-        emailModeCreateBtn.addEventListener("click", () => setEmailAccountMode("create"));
+        emailModeCreateBtn.addEventListener("click", () => {
+          if (siteHoldActive()) {
+            setStatus(
+              (window.ProxyListSiteHold && window.ProxyListSiteHold.message) ||
+                "Account creation is disabled while the site is offline.",
+              "error"
+            );
+            setEmailAccountMode("signin");
+            return;
+          }
+          setEmailAccountMode("create");
+        });
       }
+      applySignupHoldUi();
       emailAuthForm.addEventListener("submit", (ev) => {
         ev.preventDefault();
         void handleEmailAuth(auth, db);
@@ -2133,7 +2192,7 @@
       });
 
       if (window.location.hash === "#email" || window.location.hash === "#create") {
-        if (window.location.hash === "#create") setEmailAccountMode("create");
+        if (window.location.hash === "#create" && !siteHoldActive()) setEmailAccountMode("create");
         const emailSection = document.getElementById("email");
         if (emailSection) emailSection.scrollIntoView({ behavior: "smooth", block: "start" });
       }

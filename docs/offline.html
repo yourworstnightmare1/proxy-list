@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>The Proxy List is Offline</title>
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <style>
+    :root {
+      --bg: #0e0e0e;
+      --surface: #171717;
+      --border: #2a2a2a;
+      --text: #ececec;
+      --muted: #9b9b9b;
+      --accent: #7eb6ff;
+      --font: "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font);
+      color: var(--text);
+      background:
+        radial-gradient(ellipse 80% 50% at 50% -10%, #1c2430 0%, transparent 55%),
+        var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    main {
+      width: min(36rem, 100%);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 12px;
+      padding: 1.6rem 1.5rem 1.4rem;
+    }
+    h1 {
+      margin: 0 0 0.85rem;
+      font-size: clamp(1.45rem, 4vw, 1.85rem);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    p {
+      margin: 0 0 0.9rem;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.55;
+    }
+    p:last-of-type { margin-bottom: 1.25rem; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+    a.btn {
+      display: inline-block;
+      text-decoration: none;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.55rem 0.9rem;
+      font-size: 0.92rem;
+      background: #121212;
+    }
+    a.btn-primary {
+      border-color: #3a5f8c;
+      background: #1a2a3d;
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>The Proxy List is Offline</h1>
+    <p>The Proxy List is offline while I investigate a possible leak or security breach and ensure our users are all safe and are unaffected.</p>
+    <p>When the site comes back, we recommend changing your password. It is still unconfirmed if user accounts were affected.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="/login/?next=/">Administrator sign in</a>
+    </div>
+  </main>
+</body>
+</html>
