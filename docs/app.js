@@ -7873,6 +7873,8 @@
         return true;
       }
       if (host === "jsd.cdn.zzko.cn" || hostEndsWith(host, "jsd.cdn.zzko.cn")) return true;
+      if (hostEndsWith(host, "pages.dev")) return true;
+      if (hostEndsWith(host, "workers.dev")) return true;
       return false;
     }
 

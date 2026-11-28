@@ -11,11 +11,20 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 MD_PATH = ROOT / "list.md"
+UNSORTED_PATH = ROOT / "unsorted.md"
 DEFAULT_INPUT = Path(__file__).resolve().parent / "batch_links_aug17_2026.txt"
 
 DATE = "8/17/2026"
 CONTRIB = "[yourworstnightmare1](https://github.com/yourworstnightmare1)"
 ALLOW_BUNNYCDN = False
+UNSORTED_SENTINEL = "__UNSORTED__"
+
+# Hosts that should be written with Locked=Y + credentials in this batch.
+LOCKED_HOST_CREDS: dict[str, tuple[str, str]] = {
+    "emmecifucecchio.info": ("letmein", "letmein"),
+    "emmecifucecchio.store": ("letmein", "letmein"),
+    "emmecifucecchio.org": ("letmein", "letmein"),
+}
 
 FILTER_LABELS = re.compile(
     r"\b(Lightspeed|Linewize|GoGuardian|Securly|Fortiguard|FortiGuard|"
@@ -171,6 +180,45 @@ SECTION_ALIASES: dict[str, str] = {
     "jullians drop": "🪴 Fern",
     "julian s drop": "🪴 Fern",
     "jullian": "🪴 Fern",
+    "ivy": "🌿 Ivy",
+    "blizzard os": "❄️ Blizzard OS",
+    "blizzard": "❄️ Blizzard OS",
+    "strong dog": "🐕 Strongdog",
+    "strongdog": "🐕 Strongdog",
+    "refract": "🪞 Refract",
+    "tglsc": "⬡ TGLSC",
+    "n7x": "7️⃣ N7X",
+    "nyx": "🦇 Nyx",
+    "achroma": "🎨 Achroma",
+    "chill zone": "😎 Chill Zone",
+    "chillzone": "😎 Chill Zone",
+    "darknux": "🌑 Darknux",
+    "penguin my site": "🐧 Penguin",
+    "penguin": "🐧 Penguin",
+    "zen": "🧘 Zen",
+    "zenith": "🧘 Zen",
+    "echo": "📡 Echo",
+    "echo ig": "📡 Echo",
+    "project echo": "📡 Echo",
+    "truffeld": "🍄 Truffled",
+    "truffled": "🍄 Truffled",
+    "pethza": "🍕 PeteZah",
+    "pethza pizza": "🍕 PeteZah",
+    "pizza": "🍕 PeteZah",
+    "larp": "🎭 LARP",
+    "nook": "📖 Nook",
+    "celestial": "🔷 Celestial",
+    "axiom": "⚛️ Axiom",
+    "vortox": "🌪️ Vortex",
+    "vortex": "🌪️ Vortex",
+    "dog": "🐶 dogeub",
+    "noahs tutoring": "🟨 Noahs Tutoring",
+    "noahs": "🟨 Noahs Tutoring",
+    "randoms proxys": UNSORTED_SENTINEL,
+    "randoms proxy": UNSORTED_SENTINEL,
+    "randoms proxies": UNSORTED_SENTINEL,
+    "randoms": UNSORTED_SENTINEL,
+    "random proxies": UNSORTED_SENTINEL,
 }
 
 # Longest-first for scanning
@@ -559,7 +607,36 @@ def resolve_section(mapped: str, existing: dict[str, str]) -> str:
 def fmt_row(url: str) -> str:
     if not url.startswith(("http://", "https://")):
         url = "https://" + url
-    return f"| | {url} | {DATE} | N/A | N/A | {CONTRIB}"
+    locked = ""
+    username = "N/A"
+    password = "N/A"
+    h = host_of(url)
+    if h in LOCKED_HOST_CREDS:
+        locked = "Y"
+        username, password = LOCKED_HOST_CREDS[h]
+    return f"| {locked} | {url} | {DATE} | {username} | {password} | {CONTRIB}"
+
+
+def append_unsorted(urls: list[str]) -> int:
+    """Append new URLs to unsorted.md; return count added."""
+    if not urls:
+        return 0
+    existing_text = UNSORTED_PATH.read_text(encoding="utf-8") if UNSORTED_PATH.exists() else "# Unsorted Links\n\n"
+    existing_norms = {norm_url(u) for u in re.findall(r"https?://[^\s|]+", existing_text, flags=re.I)}
+    added_lines: list[str] = []
+    for u in urls:
+        if not u.startswith(("http://", "https://")):
+            u = "https://" + u
+        n = norm_url(u)
+        if n in existing_norms:
+            continue
+        existing_norms.add(n)
+        added_lines.append(f"- {u}")
+    if not added_lines:
+        return 0
+    body = existing_text.rstrip() + "\n" + "\n".join(added_lines) + "\n"
+    UNSORTED_PATH.write_text(body, encoding="utf-8")
+    return len(added_lines)
 
 
 def insert_into_section(md: str, section_title: str, items: list[str]) -> tuple[str, bool]:
@@ -658,16 +735,22 @@ def main() -> None:
 
     url_re = re.compile(r"https?://[^\s|]+", re.IGNORECASE)
     existing = {norm_url(u) for u in url_re.findall(md)}
+    if UNSORTED_PATH.exists():
+        existing |= {norm_url(u) for u in url_re.findall(UNSORTED_PATH.read_text(encoding="utf-8"))}
 
     raw_groups = parse_input(text)
     groups: OrderedDict[str, list[str]] = OrderedDict()
     for sec, urls in raw_groups.items():
+        if sec == UNSORTED_SENTINEL:
+            groups.setdefault(UNSORTED_SENTINEL, []).extend(urls)
+            continue
         resolved = resolve_section(sec, existing_map)
         groups.setdefault(resolved, []).extend(urls)
 
     seen_batch: set[str] = set()
     to_add: OrderedDict[str, list[str]] = OrderedDict()
     pending_new: OrderedDict[str, list[str]] = OrderedDict()
+    unsorted_add: list[str] = []
     stats: dict[str, int] = {
         "bunnycdn": 0,
         "dup-list": 0,
@@ -694,7 +777,9 @@ def main() -> None:
                 stats["dup-batch"] += 1
                 continue
             seen_batch.add(n)
-            if section in existing_titles:
+            if section == UNSORTED_SENTINEL:
+                unsorted_add.append(raw_u)
+            elif section in existing_titles:
                 to_add.setdefault(section, []).append(raw_u)
             else:
                 pending_new.setdefault(section, []).append(raw_u)
@@ -727,8 +812,15 @@ def main() -> None:
         md += make_pending_section(sec, items)
         existing_titles.add(sec)
 
+    unsorted_added = append_unsorted(unsorted_add)
+    print(f"\n=== Unsorted ===\n  +{unsorted_added} (from {len(unsorted_add)} candidates)")
+
     MD_PATH.write_text(md, encoding="utf-8")
-    total = sum(len(v) for v in to_add.values()) + sum(len(v) for v in pending_new.values())
+    total = (
+        sum(len(v) for v in to_add.values())
+        + sum(len(v) for v in pending_new.values())
+        + unsorted_added
+    )
     print(f"\nTotal new links added: {total}")
     print("Skipped:", stats)
 
