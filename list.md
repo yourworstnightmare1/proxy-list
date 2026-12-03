@@ -68,7 +68,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | captcha | Scramjet | 73 |
+> | Proxy/Games | captcha | Scramjet | 65 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -150,7 +150,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | GDB:gn-math | N/A | 994 |
+> | Games | GDB:gn-math | N/A | 206 |
 
 > [!IMPORTANT]
 > if the link loads a page saying "user gn-math is blocked" or no games appear on screen, you are using an old version of gn-math that no longer works, please use another link. i also recommend reporting this on our GitHub issues page to prevent other users from running into this issue -> https://github.com/yourworstnightmare1/proxy-list/issues
@@ -1156,7 +1156,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | captcha, GDB:frogies-arcade | Ultraviolet | 86 |
+> | Proxy/Games | captcha, GDB:frogies-arcade | Ultraviolet | 28 |
 
 > [!IMPORTANT]
 > on some networks, the proxy will load a white screen or an ultraviolet error page, if this happens try using another link as that is known to fix this issue
@@ -1393,7 +1393,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | epoxy, libcurl, GDB:gn-math | Scramjet, Ultraviolet, Eclipse | 67 |
+> | Proxy/Games | epoxy, libcurl, GDB:gn-math | Scramjet, Ultraviolet, Eclipse | 13 |
 
 > [!IMPORTANT]
 > Nebulo does not have CAPTCHA support. Websites that require human verification (like YouTube) will not work or display properly.
@@ -1472,7 +1472,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | epoxy, libcurl, wisp, GDB:space | Scramjet, Ultraviolet | 19 |
+> | Proxy/Games | epoxy, libcurl, wisp, GDB:space | Scramjet, Ultraviolet | 18 |
 
 > [!IMPORTANT]
 > some space links have a similar problem like daydream where it will be very slow for some reason. if you are on a link and nothing loads or loads very slowly, try another link and make sure that if it is a jsdelivr domain, you choose the fastest option based on your location.
@@ -1503,7 +1503,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:luminsdk | Scramjet, Ultraviolet | 621 |
+> | Proxy/Games | GDB:luminsdk | Scramjet, Ultraviolet | 443 |
 > [!IMPORTANT]
 > site has a bunch of ad popup windows, you can close these. it's recommended you use uBlock Origin to view this site without those popups
 
@@ -2396,7 +2396,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:boredom | Scramjet | 165 |
+> | Proxy/Games | GDB:boredom | Scramjet | 6 |
 
 > [!IMPORTANT]
 > Boredom does not have CAPTCHA support. Websites that require human verification (like YouTube) will not work or display properly.
@@ -2586,7 +2586,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | wisp, GDB:dogeub | Scramjet, Ultraviolet | 154 |
+> | Proxy/Games | wisp, GDB:dogeub | Scramjet, Ultraviolet | 140 |
 
 > [!IMPORTANT]
 > when visiting dogeub on a google script (script.google.com) domain, the proxy won't load and if it does it's just a white screen. most games are unaffected
@@ -2752,7 +2752,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | wisp, GDB:lucide | Scramjet, Ultraviolet | 36 |
+> | Proxy/Games | wisp, GDB:lucide | Scramjet, Ultraviolet | 33 |
 
 > [!IMPORTANT]
 > Lunar does not have CAPTCHA support. Websites that require human verification (like YouTube) will not work or display properly.
@@ -2936,7 +2936,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:petezah | Scramjet | 128 |
+> | Proxy/Games | GDB:petezah | Scramjet | 57 |
 
 > [!IMPORTANT]
 > PetZah does not have CAPTCHA support. Websites that require human verification (like YouTube) will not work or display properly.
@@ -3493,7 +3493,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | captcha, tab-cloak, GDB:gn-math, GDB:duckmath | - | 78 |
+> | Proxy/Games | captcha, tab-cloak, GDB:gn-math, GDB:duckmath | - | 77 |
 
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
@@ -3620,7 +3620,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:gn-math, GDB:Seraph | unknown | 87 |
+> | Proxy/Games | GDB:gn-math, GDB:Seraph | unknown | 84 |
 
 > [!IMPORTANT]
 > StudyHub does not have CAPTCHA support. Websites that require human verification (like YouTube) will not work or display properly.
@@ -3719,7 +3719,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy | tab-cloak, panic | Ultraviolet, Rammerhead | 35 |
+> | Proxy | tab-cloak, panic | Ultraviolet, Rammerhead | 32 |
 > [!IMPORTANT]
 > if you were looking for ford links, ford no longer exists and all of its links are now strawberri links
 
@@ -3765,7 +3765,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | unknown | unknown | 7 |
+> | Proxy/Games | unknown | unknown | 5 |
 
 > [!IMPORTANT]
 > for some reason the developers put a 4 tab limit on free users (3 if you have adblock, 8+ if you pay). if you need multitasking use another proxy
@@ -3792,7 +3792,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:utopia | Ultraviolet | 18 |
+> | Proxy/Games | GDB:utopia | Ultraviolet | 17 |
 > [!IMPORTANT]
 > this site uses highly detectable domains, very likely all of these are blocked for you
 
@@ -3821,7 +3821,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | captcha, GDB:lucide | Scramjet | 168 |
+> | Proxy/Games | captcha, GDB:lucide | Scramjet | 166 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -3998,7 +3998,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | libcurl, epoxy | Scramjet, Ultraviolet | 11 |
+> | Proxy/Games | libcurl, epoxy | Scramjet, Ultraviolet | 1 |
 
 > [!IMPORTANT]
 > Celestial does not have CAPTCHA support. Websites that require human verification (like YouTube) will not work or display properly.
@@ -4075,7 +4075,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | GDB:gn-math | N/A | 291 |
+> | Games | GDB:gn-math | N/A | 90 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -4375,7 +4375,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:gn-math, GDB:elite-games, GDB:ultimate-game-stash, GDB:Seraph, GDB:chicken-kings-vault | unknown | 67 |
+> | Proxy/Games | GDB:gn-math, GDB:elite-games, GDB:ultimate-game-stash, GDB:Seraph, GDB:chicken-kings-vault | unknown | 66 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -4451,7 +4451,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | tab-cloak, GDB:noahs-tutoring | N/A | 128 |
+> | Games | tab-cloak, GDB:noahs-tutoring | N/A | 126 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -5630,7 +5630,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | unknown | unknown | 785 |
+> | Proxy/Games | unknown | unknown | 80 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -6446,7 +6446,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | unknown | unknown | 172 |
+> | Proxy/Games | unknown | unknown | 79 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -6671,7 +6671,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | wisp, epoxy, libcurl | Scramjet, Tor | 495 |
+> | Proxy/Games | wisp, epoxy, libcurl | Scramjet, Tor | 394 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://interesting-articles.pages.dev | 5/22/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -7174,7 +7174,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | - | Eclipse | 4 |
+> | Proxy/Games | - | Eclipse | 1 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -7189,7 +7189,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | wisp, epoxy, libcurl, user-agent | Unknown | 1086 |
+> | Proxy/Games | wisp, epoxy, libcurl, user-agent | Unknown | 981 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://awidjawjfofaaa.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -8338,7 +8338,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | Unknown | Ultraviolet | 215 |
+> | Proxy/Games | Unknown | Ultraviolet | 208 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://cdn.jsdelivr.net/gh/AetherGamesOfficial/math@0ad1abf/studyhub.svg | 6/7/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -8561,7 +8561,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | Unknown | Scramjet, Ultraviolet | 27 |
+> | Proxy/Games | Unknown | Scramjet, Ultraviolet | 22 |
 > [!IMPORTANT]
 > proxies dont work
 
@@ -8599,7 +8599,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | GDB:gn-math, GDB:unblockedzone, GDB:noahs-tutoring, GDB:luminsdk, GDB:ultimate-game-stash, GDB:elite-games, GDB:Seraph, GDB:chicken-kings-vault | N/A | 524 |
+> | Games | GDB:gn-math, GDB:unblockedzone, GDB:noahs-tutoring, GDB:luminsdk, GDB:ultimate-game-stash, GDB:elite-games, GDB:Seraph, GDB:chicken-kings-vault | N/A | 436 |
 > [!IMPORTANT]
 > if you see a block screen it's likely fake, wait a few seconds and it will disappear
 
@@ -9163,7 +9163,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | libcurl, epoxy | Scramjet | 1627 |
+> | Proxy/Games | libcurl, epoxy | Scramjet | 1434 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://catclass.brtk.eu | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -10798,7 +10798,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | tab-cloak, GDB:gn-math | Scramjet, Ultraviolet, Tor | 98 |
+> | Proxy/Games | tab-cloak, GDB:gn-math | Scramjet, Ultraviolet, Tor | 62 |
 > [!IMPORTANT]
 > site has fake nasa popup, wait a few seconds and it should disappear
 >
@@ -10909,7 +10909,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy | wisp | Unknown | 18 |
+> | Proxy | wisp | Unknown | 12 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://script.google.com/macros/s/AKfycbyBpXVWW5SVdx91Ve2LniAMUx6raXMpGq8jK5nmeomRkbGRmfaVVl78ytbt2mocu3oszQ/exec | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -10935,7 +10935,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | - | N/A | 90 |
+> | Games | - | N/A | 33 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://cdn.imageurlgenerator.com/uploads/ca803644-49df-4030-81fc-6fe1748033c6.svg | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11033,7 +11033,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | tab-cloak, panic | Scramjet, Ultraviolet | 52 |
+> | Proxy/Games | tab-cloak, panic | Scramjet, Ultraviolet | 49 |
 > [!IMPORTANT]
 > popups and ads in the bottom left
 
@@ -11096,7 +11096,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | N/A | N/A | 4 |
+> | Games | N/A | N/A | 1 |
 > [!IMPORTANT]
 > This section has not been fully categorized or checked for protocol(s) and capabilities. Submitter note: mainly games.
 
@@ -11111,7 +11111,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | epoxy, libcurl, bare, tab-cloak, captcha, GDB:petezah | Scramjet | 5 |
+> | Proxy/Games | epoxy, libcurl, bare, tab-cloak, captcha, GDB:petezah | Scramjet | 1 |
 > [!IMPORTANT]
 > This section has not been fully categorized or checked for protocol(s) and capabilities.
 
@@ -11310,7 +11310,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | - | - | 429 |
+> | Proxy/Games | - | - | 273 |
 > [!IMPORTANT]
 > proxy is slow + links suck and are blocked instantly
 
@@ -11888,7 +11888,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | tab-cloak, captcha | N/A | 51 |
+> | Games | tab-cloak, captcha | N/A | 49 |
 > [!IMPORTANT]
 > if you closed the initial tab cloak message, you can always enable tab cloak again by clicking the text under the "open games" button on the homepage
 >
@@ -11979,7 +11979,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy | libcurl, tab-cloak | - | 11 |
+> | Proxy | libcurl, tab-cloak | - | 10 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -12001,7 +12001,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | bare | Ultraviolet | 143 |
+> | Proxy/Games | bare | Ultraviolet | 91 |
 > [!IMPORTANT]
 > probably wont load anything when you click unblock
 
@@ -13348,7 +13348,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy | tab-cloak | Scramjet | 77 |
+> | Proxy | tab-cloak | Scramjet | 67 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -13436,7 +13436,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | tab-cloak, panic, GDB:luminsdk | - | 138 |
+> | Proxy/Games | tab-cloak, panic, GDB:luminsdk | - | 132 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -13585,7 +13585,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | epoxy, libcurl, bare, GDB:selenite | Scramjet, Ultraviolet | 242 |
+> | Proxy/Games | epoxy, libcurl, bare, GDB:selenite | Scramjet, Ultraviolet | 135 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -13961,7 +13961,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | captcha, tab-cloak, GDB:selenite | - | 442 |
+> | Proxy/Games | captcha, tab-cloak, GDB:selenite | - | 242 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -14414,7 +14414,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy | tab-cloak | - | 373 |
+> | Proxy | tab-cloak | - | 79 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -14937,7 +14937,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | tab-cloak, GDB:gn-math, GDB:truffled | N/A | 479 |
+> | Games | tab-cloak, GDB:gn-math, GDB:truffled | N/A | 473 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -15664,7 +15664,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | GDB:zane | N/A | 77 |
+> | Games | GDB:zane | N/A | 76 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -15882,7 +15882,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | - | - | 137 |
+> | pending | - | - | 67 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -16265,7 +16265,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | - | - | 264 |
+> | pending | - | - | 1 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -16572,7 +16572,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | - | - | 134 |
+> | pending | - | - | 126 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -16717,7 +16717,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | - | - | 26 |
+> | pending | - | - | 20 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -16854,7 +16854,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | pending | pending | 51 |
+> | pending | pending | pending | 47 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -16916,7 +16916,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | pending | pending | 28 |
+> | pending | pending | pending | 4 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -16955,7 +16955,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | pending | pending | 25 |
+> | pending | pending | pending | 11 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -17143,526 +17143,3 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 | - | - | - | - | - | - |
 | | https://websitebuildertutorials.org/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://site.i18n.digital/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
-# 🌿 Ivy
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | pending | - | - | 2 |
-> [!IMPORTANT]
-> This section has not been categorized or checked for protocol(s) and capabilities.
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-|  | https://i.delhiuniversity.org/l | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://weloveivy.elkamisd.online/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
-# ❄️ Blizzard OS
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | pending | - | - | 1 |
-> [!IMPORTANT]
-> This section has not been categorized or checked for protocol(s) and capabilities.
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-|  | https://d3lqpwttnd1gst.cloudfront.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
-# 🪞 Refract
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | pending | - | - | 22 |
-> [!IMPORTANT]
-> This section has not been categorized or checked for protocol(s) and capabilities.
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-|  | https://s3.us-east-2.amazonaws.com/calmrocket66/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/happymaple86/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/cozybanana57/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/quietfalcon66/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/quickkoala79/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/lazyotter56/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/calmthunder84/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/proudrocket29/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/lazykoala27/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/cleverbutton23/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/noisytiger21/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/wildbutton85/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/calmbadger40/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/wildmaple38/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/calmmarble80/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/gentlefalcon86/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/swiftmarble64/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/boldotter99/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/mellowpillow20/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/cleverribbon38/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/happylemon98/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://s3.us-east-2.amazonaws.com/fancymarble70/index.html | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
-# ⬡ TGLSC
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | pending | - | - | 2 |
-> [!IMPORTANT]
-> This section has not been categorized or checked for protocol(s) and capabilities.
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-|  | https://app.itcode.wiki/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.itcode.wiki/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
-# 7️⃣ N7X
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | pending | - | - | 10 |
-> [!IMPORTANT]
-> This section has not been categorized or checked for protocol(s) and capabilities.
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-|  | https://houses.linvilleproperties.com/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://parks.linvilleproperties.com/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://concrete.primebuildings.bg/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://newhouse.primebuildings.bg/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://sub.primebuildings.bg/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://birch.ridgewoodstem.org/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://lillemwoodindustries.ridgewoodstem.org/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://trees.ridgewoodstem.org/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://roboticshq.ridgewoodstem.org/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://python.coedhs.help/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
-# 😎 Chill Zone
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | pending | - | - | 6 |
-> [!IMPORTANT]
-> This section has not been categorized or checked for protocol(s) and capabilities.
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-|  | https://script.google.com/macros/s/AKfycbzApbGAHdnDLWRtPupG-wJItzDqirVNmYPpwoMUYixZVVhM7W1ArzJw7L6DQug7-YKJug/exec | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://script.google.com/macros/s/AKfycbz2ukN8q8kejuWvU1aUXbEyuL9dyIJxL1BjDWl8-TDls7dyLqDtrTQSIfMEtKQ4xCaMQw/exec | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://script.google.com/macros/s/AKfycbw1ZJ4RHhlwH7Y4rtLiSeTHiezsgWe8mKutlDLXWhZl_WcMgay3F2CAVb6yJQJHK67b/exec | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://script.google.com/macros/s/AKfycbzN4GgU5AHq0lltA751d5pWB3zMqVvPhQiPwlIngK3wV_goGZC4GzR_zjeE73kdxYhjCQ/exec | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://script.google.com/macros/s/AKfycbwTSh4s4BhQ1yYdz8GW_I5OHGALYLQ2Y3nIeTkKUfdHPVgJMMISY1eocOPZDq5ABCHtmw/exec | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://classlinksystems.s3.us-east-2.amazonaws.com/study.html | 11/28/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
-# 📡 Echo
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | pending | - | - | 250 |
-> [!IMPORTANT]
-> This section has not been categorized or checked for protocol(s) and capabilities.
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0001/fqpx40w.svg?authuser=15&resourcekey=dddddd&usp=sharing&assignment_id=5898 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0001/fqpx40w.svg?submission_id=8831&module_item_id=97693681088&user_id=2&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0001/fqpx40w.svg?id=2&key=2 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0001/fqpx40w.svg?usp=drive_web&authuser=735685777&resourcekey=QbwRcxSdy&id=3 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0001/fqpx40w.svg?id=4&edge=cf_78dde6&v=0004 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0001/fqpx40w.svg?authuser=71701&resourcekey=gPoXw5&usp=sharing&assignment_id=40545449725 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0001/fqpx40w.svg?submission_id=52147&module_item_id=4&user_id=3593340&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0001/fqpx40w.svg?id=7&key=7 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0001/fqpx40w.svg?usp=drive_web&authuser=316484932&resourcekey=TNHBvpjd7&id=8 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0001/fqpx40w.svg?id=9&edge=cf_8ff347&v=0009 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0001/app.svg?authuser=386232083649&resourcekey=jrzHPX&usp=sharing&assignment_id=580069 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0001/app.svg?submission_id=409&module_item_id=2460575&user_id=59575576865&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0001/app.svg?id=12&key=12 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0001/app.svg?usp=drive_web&authuser=3893937602&resourcekey=WpSlOhKdG&id=13 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0001/app.svg?id=14&edge=cf_a708a7&v=0014 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0001/app.svg?authuser=7360&resourcekey=m3Kr8P&usp=sharing&assignment_id=79118 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0001/app.svg?submission_id=500&module_item_id=275841492&user_id=78&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0001/app.svg?id=17&key=17 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0001/app.svg?usp=drive_web&authuser=173909271602&resourcekey=Z13579bdf&id=18 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0001/app.svg?id=19&edge=cf_be1e08&v=0019 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0002/fqpx40w.svg?authuser=70844&resourcekey=pFVbrH&usp=sharing&assignment_id=832734250 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0002/fqpx40w.svg?submission_id=647588703&module_item_id=870&user_id=8064165275&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0002/fqpx40w.svg?id=22&key=22 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0002/fqpx40w.svg?usp=drive_web&authuser=22552&resourcekey=2DePq1CdO&id=23 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0002/fqpx40w.svg?id=24&edge=cf_d53368&v=0024 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0002/fqpx40w.svg?authuser=53963764&resourcekey=sh6VKz&usp=sharing&assignment_id=1646213677 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0002/fqpx40w.svg?submission_id=4&module_item_id=203058144&user_id=60309989168&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0002/fqpx40w.svg?id=27&key=27 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0002/fqpx40w.svg?usp=drive_web&authuser=94753009448&resourcekey=5fpzJT3dn&id=28 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0002/fqpx40w.svg?id=29&edge=cf_ec48c9&v=0029 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0002/app.svg?authuser=44&resourcekey=vThF3r&usp=sharing&assignment_id=45 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0002/app.svg?submission_id=89564&module_item_id=74135&user_id=14347810&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0002/app.svg?id=32&key=32 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0002/app.svg?usp=drive_web&authuser=4155909&resourcekey=8RAj2LudW&id=33 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0002/app.svg?id=34&edge=cf_035e29&v=0034 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0002/app.svg?authuser=685872612992&resourcekey=yvspmj&usp=sharing&assignment_id=193157289 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0002/app.svg?submission_id=58100282480&module_item_id=41907725082&user_id=92103244552&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0002/app.svg?id=37&key=37 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0002/app.svg?usp=drive_web&authuser=831093404&resourcekey=btL3lDVdv&id=38 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0002/app.svg?id=39&edge=cf_1a7389&v=0039 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0003/fqpx40w.svg?authuser=84196091&resourcekey=B7D9Fb&usp=sharing&assignment_id=8011605 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0003/fqpx40w.svg?submission_id=6&module_item_id=12595&user_id=234769&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0003/fqpx40w.svg?id=42&key=42 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0003/fqpx40w.svg?usp=drive_web&authuser=7469&resourcekey=e5WNEvmd4&id=43 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0003/fqpx40w.svg?id=44&edge=cf_3188ea&v=0044 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0003/fqpx40w.svg?authuser=3274037&resourcekey=EJOTY3&usp=sharing&assignment_id=52981 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0003/fqpx40w.svg?submission_id=26748&module_item_id=23346294363&user_id=4387&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0003/fqpx40w.svg?id=47&key=47 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0003/fqpx40w.svg?usp=drive_web&authuser=7940&resourcekey=hH7xXnNdD&id=48 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0003/fqpx40w.svg?id=49&edge=cf_489e4a&v=0049 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0003/app.svg?authuser=791025&resourcekey=HlZDhV&usp=sharing&assignment_id=328841684508 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0003/app.svg?submission_id=363909700&module_item_id=39&user_id=410888972&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0003/app.svg?id=52&key=52 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0003/app.svg?usp=drive_web&authuser=75&resourcekey=kjihgfedc&id=53 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0003/app.svg?id=54&edge=cf_5fb3ab&v=0054 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0003/app.svg?authuser=2216011798&resourcekey=KXanAN&usp=sharing&assignment_id=84308035024 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0003/app.svg?submission_id=9017674098&module_item_id=75&user_id=4075333823&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0003/app.svg?id=57&key=57 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0003/app.svg?usp=drive_web&authuser=919752953&resourcekey=nVt1z7FdL&id=58 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0003/app.svg?id=59&edge=cf_76c90b&v=0059 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0004/fqpx40w.svg?authuser=599666654083&resourcekey=Nzl7TF&usp=sharing&assignment_id=33 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0004/fqpx40w.svg?submission_id=90608846595&module_item_id=39208282&user_id=593725&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0004/fqpx40w.svg?id=64&edge=cf_8dde6c&v=0064 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0004/fqpx40w.svg?authuser=19451702275&resourcekey=QbwRcx&usp=sharing&assignment_id=33 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0004/fqpx40w.svg?submission_id=369&module_item_id=558563318&user_id=9329&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0004/fqpx40w.svg?id=67&key=67 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0004/fqpx40w.svg?usp=drive_web&authuser=72771663581&resourcekey=t9PvbRxdT&id=68 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0004/fqpx40w.svg?id=69&edge=cf_a4f3cc&v=0069 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0004/app.svg?authuser=9526034754&resourcekey=TNHBvp&usp=sharing&assignment_id=6535567 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0004/app.svg?submission_id=89&module_item_id=9329&user_id=639184073&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0004/app.svg?id=72&key=72 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0004/app.svg?usp=drive_web&authuser=34025800&resourcekey=wL0fuJYds&id=73 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0004/app.svg?id=74&edge=cf_bc092d&v=0074 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0004/app.svg?authuser=5252714496&resourcekey=WpSlOh&usp=sharing&assignment_id=90257180 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0004/app.svg?submission_id=20194024&module_item_id=61175&user_id=5231091879&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0004/app.svg?id=77&key=77 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0004/app.svg?usp=drive_web&authuser=6&resourcekey=znbZNBpd1&id=78 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0004/app.svg?id=79&edge=cf_d31e8d&v=0079 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0005/fqpx40w.svg?authuser=72494&resourcekey=Z13579&usp=sharing&assignment_id=952155157 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0005/fqpx40w.svg?submission_id=5901093293&module_item_id=113561532&user_id=6&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0005/fqpx40w.svg?id=82&key=82 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0005/fqpx40w.svg?usp=drive_web&authuser=9733&resourcekey=CZmJ6tQdA&id=83 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0005/fqpx40w.svg?id=84&edge=cf_ea33ee&v=0084 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0005/fqpx40w.svg?authuser=47&resourcekey=2DePq1&usp=sharing&assignment_id=62127310 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0005/fqpx40w.svg?submission_id=6733453&module_item_id=25&user_id=14&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0005/fqpx40w.svg?id=87&key=87 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0005/fqpx40w.svg?usp=drive_web&authuser=4646125532&resourcekey=FBxtplhd9&id=88 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0005/fqpx40w.svg?id=89&edge=cf_01494e&v=0089 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0005/app.svg?authuser=258333869450&resourcekey=5fpzJT&usp=sharing&assignment_id=32 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0005/app.svg?submission_id=601&module_item_id=707066884395&user_id=76&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0005/app.svg?id=92&key=92 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0005/app.svg?usp=drive_web&authuser=92&resourcekey=IdIdIdIdI&id=93 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0005/app.svg?id=94&edge=cf_185eae&v=0094 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0005/app.svg?authuser=6&resourcekey=8RAj2L&usp=sharing&assignment_id=72 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0005/app.svg?submission_id=9596290&module_item_id=5262737774&user_id=53630529&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0005/app.svg?id=97&key=97 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0005/app.svg?usp=drive_web&authuser=5457663019&resourcekey=LPTX159dh&id=98 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0005/app.svg?id=99&edge=cf_2f740f&v=0099 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0006/fqpx40w.svg?authuser=74356930781&resourcekey=btL3lD&usp=sharing&assignment_id=8167721 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0006/fqpx40w.svg?submission_id=1629318&module_item_id=1681037351&user_id=853&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0006/fqpx40w.svg?id=102&key=102 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0006/fqpx40w.svg?usp=drive_web&authuser=14504916372&resourcekey=Or4HkXAdQ&id=103 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0006/fqpx40w.svg?id=104&edge=cf_46896f&v=0104 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0006/fqpx40w.svg?authuser=937&resourcekey=e5WNEv&usp=sharing&assignment_id=686857447551 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0006/fqpx40w.svg?submission_id=9122&module_item_id=63679707564&user_id=654317&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0006/fqpx40w.svg?id=107&key=107 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0006/fqpx40w.svg?usp=drive_web&authuser=116&resourcekey=R3frDP1dp&id=108 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0006/fqpx40w.svg?id=109&edge=cf_5d9ed0&v=0109 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0006/app.svg?authuser=7038&resourcekey=hH7xXn&usp=sharing&assignment_id=3514 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0006/app.svg?submission_id=623764169&module_item_id=5076143929&user_id=30&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0006/app.svg?id=112&key=112 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0006/app.svg?usp=drive_web&authuser=854900867&resourcekey=UFqbWHsdY&id=113 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0006/app.svg?id=114&edge=cf_74b430&v=0114 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0006/app.svg?authuser=30414448164&resourcekey=kjihgf&usp=sharing&assignment_id=4128 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0006/app.svg?submission_id=60810282730&module_item_id=7&user_id=32010&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0006/app.svg?id=117&key=117 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0006/app.svg?usp=drive_web&authuser=114447077521&resourcekey=XhBVfzTdx&id=118 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0006/app.svg?id=119&edge=cf_8bc991&v=0119 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0007/fqpx40w.svg?authuser=5350&resourcekey=nVt1z7&usp=sharing&assignment_id=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0007/fqpx40w.svg?submission_id=59262472&module_item_id=3542270362&user_id=0&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0007/fqpx40w.svg?id=122&key=122 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0007/fqpx40w.svg?usp=drive_web&authuser=472044&resourcekey=0TMFyrkd6&id=123 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0007/fqpx40w.svg?id=124&edge=cf_a2def1&v=0124 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0007/fqpx40w.svg?authuser=345353137000&resourcekey=qxELSZ&usp=sharing&assignment_id=8748754 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0007/fqpx40w.svg?submission_id=4225132157&module_item_id=19375660&user_id=76&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0007/fqpx40w.svg?id=127&key=127 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0007/fqpx40w.svg?usp=drive_web&authuser=457823619&resourcekey=3vXpRjLdF&id=128 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0007/fqpx40w.svg?id=129&edge=cf_b9f452&v=0129 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0007/app.svg?authuser=6701&resourcekey=t9PvbR&usp=sharing&assignment_id=363263488406 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0007/app.svg?submission_id=170873&module_item_id=2461352&user_id=1930&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0007/app.svg?id=132&key=132 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0007/app.svg?usp=drive_web&authuser=8645677&resourcekey=6789abcde&id=133 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0007/app.svg?id=134&edge=cf_d109b2&v=0134 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0007/app.svg?authuser=8729&resourcekey=wL0fuJ&usp=sharing&assignment_id=956 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0007/app.svg?submission_id=333147580&module_item_id=94&user_id=187255&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0007/app.svg?id=137&key=137 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0007/app.svg?usp=drive_web&authuser=53765487&resourcekey=9JjTt3DdN&id=138 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0007/app.svg?id=139&edge=cf_e81f13&v=0139 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0008/fqpx40w.svg?authuser=27084596&resourcekey=znbZNB&usp=sharing&assignment_id=6565368 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0008/fqpx40w.svg?submission_id=4017102&module_item_id=8309869&user_id=3191782&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0008/fqpx40w.svg?id=142&key=142 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0008/fqpx40w.svg?usp=drive_web&authuser=318&resourcekey=cluDMV4dm&id=143 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0008/fqpx40w.svg?id=144&edge=cf_ff3473&v=0144 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0008/fqpx40w.svg?authuser=17686965&resourcekey=CZmJ6t&usp=sharing&assignment_id=698178 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0008/fqpx40w.svg?submission_id=31797&module_item_id=5&user_id=5724741311&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0008/fqpx40w.svg?id=147&key=147 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0008/fqpx40w.svg?usp=drive_web&authuser=835427119122&resourcekey=fXFn5NvdV&id=148 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0008/fqpx40w.svg?id=149&edge=cf_1649d4&v=0149 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0008/app.svg?authuser=9861&resourcekey=FBxtpl&usp=sharing&assignment_id=22 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0008/app.svg?submission_id=71&module_item_id=888546981&user_id=924&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0008/app.svg?id=152&key=152 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0008/app.svg?usp=drive_web&authuser=2123180189&resourcekey=izQ7oFWdu&id=153 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0008/app.svg?id=154&edge=cf_2d5f34&v=0154 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0008/app.svg?authuser=61520833&resourcekey=IdIdId&usp=sharing&assignment_id=70972881 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0008/app.svg?submission_id=7633775&module_item_id=291434&user_id=299062557&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0008/app.svg?id=157&key=157 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0008/app.svg?usp=drive_web&authuser=1406315854&resourcekey=lb1RHxnd3&id=158 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0008/app.svg?id=159&edge=cf_447494&v=0159 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0009/fqpx40w.svg?authuser=654&resourcekey=LPTX15&usp=sharing&assignment_id=7853 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0009/fqpx40w.svg?submission_id=88&module_item_id=512&user_id=4470755&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0009/fqpx40w.svg?id=162&key=162 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0009/fqpx40w.svg?usp=drive_web&authuser=5&resourcekey=oNcB0pOdC&id=163 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0009/fqpx40w.svg?id=164&edge=cf_5b89f5&v=0164 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0009/fqpx40w.svg?authuser=8474574&resourcekey=Or4HkX&usp=sharing&assignment_id=9469543 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0009/fqpx40w.svg?submission_id=914249752577&module_item_id=28&user_id=1557764&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0009/fqpx40w.svg?id=167&key=167 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0009/fqpx40w.svg?usp=drive_web&authuser=806387689793&resourcekey=rpnljhfdb&id=168 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0009/fqpx40w.svg?id=169&edge=cf_729f55&v=0169 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0009/app.svg?authuser=26054362&resourcekey=R3frDP&usp=sharing&assignment_id=56 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0009/app.svg?submission_id=27882934&module_item_id=3&user_id=920377856828&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0009/app.svg?id=172&key=172 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0009/app.svg?usp=drive_web&authuser=90596237407&resourcekey=u1y5C9GdK&id=173 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0009/app.svg?id=174&edge=cf_89b4b6&v=0174 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0009/app.svg?authuser=174059101&resourcekey=UFqbWH&usp=sharing&assignment_id=4334898250 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0009/app.svg?submission_id=9180156323&module_item_id=165043883458&user_id=817&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0009/app.svg?id=177&key=177 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0009/app.svg?usp=drive_web&authuser=434875866973&resourcekey=xDJPV17dj&id=178 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0009/app.svg?id=179&edge=cf_a0ca16&v=0179 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0010/fqpx40w.svg?authuser=7198761&resourcekey=XhBVfz&usp=sharing&assignment_id=658636477222 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0010/fqpx40w.svg?submission_id=888104262&module_item_id=8095&user_id=7174&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0010/fqpx40w.svg?id=182&key=182 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0010/fqpx40w.svg?usp=drive_web&authuser=9566&resourcekey=AfUzeTydS&id=183 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0010/fqpx40w.svg?id=184&edge=cf_b7df77&v=0184 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0010/fqpx40w.svg?authuser=139387904253&resourcekey=0TMFyr&usp=sharing&assignment_id=43652 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0010/fqpx40w.svg?submission_id=3243939345&module_item_id=6958677182&user_id=48861&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0010/fqpx40w.svg?id=187&key=187 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0010/fqpx40w.svg?usp=drive_web&authuser=251836&resourcekey=DR5jxLZdr&id=188 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0010/fqpx40w.svg?id=189&edge=cf_cef4d7&v=0189 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0010/app.svg?authuser=39&resourcekey=3vXpRj&usp=sharing&assignment_id=886661179264 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0010/app.svg?submission_id=19&module_item_id=6522563&user_id=62&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0010/app.svg?id=192&key=192 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0010/app.svg?usp=drive_web&authuser=37&resourcekey=Gtg3QDqd0&id=193 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0010/app.svg?id=194&edge=cf_e60a38&v=0194 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0010/app.svg?authuser=75&resourcekey=6789ab&usp=sharing&assignment_id=27805980 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0010/app.svg?submission_id=418290272&module_item_id=6735&user_id=764086&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0010/app.svg?id=197&key=197 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0010/app.svg?usp=drive_web&authuser=39114868972&resourcekey=J5rN9vRdz&id=198 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0010/app.svg?id=199&edge=cf_fd1f98&v=0199 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0011/fqpx40w.svg?authuser=96&resourcekey=9JjTt3&usp=sharing&assignment_id=86 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0011/fqpx40w.svg?submission_id=63985&module_item_id=63582934806&user_id=217&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0011/fqpx40w.svg?id=202&key=202 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0011/fqpx40w.svg?usp=drive_web&authuser=2749746929&resourcekey=MHCxsnid8&id=203 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0011/fqpx40w.svg?id=204&edge=cf_1434f9&v=0204 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0011/fqpx40w.svg?authuser=20378501&resourcekey=cluDMV&usp=sharing&assignment_id=85971913721 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0011/fqpx40w.svg?submission_id=123575924&module_item_id=37539343&user_id=10216454&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0011/fqpx40w.svg?id=207&key=207 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0011/fqpx40w.svg?usp=drive_web&authuser=236002&resourcekey=PjNhLfJdH&id=208 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0011/fqpx40w.svg?id=209&edge=cf_2b4a59&v=0209 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0011/app.svg?authuser=73850&resourcekey=fXFn5N&usp=sharing&assignment_id=942328518017 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0011/app.svg?submission_id=76511994&module_item_id=60656&user_id=21415834&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0011/app.svg?id=212&key=212 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0011/app.svg?usp=drive_web&authuser=710957352&resourcekey=SVY147adg&id=213 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0011/app.svg?id=214&edge=cf_425fb9&v=0214 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0011/app.svg?authuser=36273792661&resourcekey=izQ7oF&usp=sharing&assignment_id=9 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0011/app.svg?submission_id=5640468021&module_item_id=5218028&user_id=996881112118&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0011/app.svg?id=217&key=217 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0011/app.svg?usp=drive_web&authuser=597&resourcekey=Vx9LnZBdP&id=218 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0011/app.svg?id=219&edge=cf_59751a&v=0219 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0012/fqpx40w.svg?authuser=58114072&resourcekey=lb1RHx&usp=sharing&assignment_id=716450 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0012/fqpx40w.svg?submission_id=5368562&module_item_id=34950389161&user_id=75954819670&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0012/fqpx40w.svg?id=222&key=222 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0012/fqpx40w.svg?usp=drive_web&authuser=13272&resourcekey=Y9kvGR2do&id=223 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0012/fqpx40w.svg?id=224&edge=cf_708a7a&v=0224 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0012/fqpx40w.svg?authuser=649224606&resourcekey=oNcB0p&usp=sharing&assignment_id=1548156607 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0012/fqpx40w.svg?submission_id=17&module_item_id=308912081638&user_id=488886703&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0012/fqpx40w.svg?id=227&key=227 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0012/fqpx40w.svg?usp=drive_web&authuser=39&resourcekey=1LvfZJtdX&id=228 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0012/fqpx40w.svg?id=229&edge=cf_879fdb&v=0229 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0012/app.svg?authuser=843312986&resourcekey=rpnljh&usp=sharing&assignment_id=49998440901 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0012/app.svg?submission_id=4767&module_item_id=43&user_id=82847&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0012/app.svg?id=232&key=232 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0012/app.svg?usp=drive_web&authuser=280947&resourcekey=4nGZiBUdw&id=233 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-gz2vp/main/assets/v0012/app.svg?id=234&edge=cf_9eb53b&v=0234 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0012/app.svg?authuser=564814924701&resourcekey=u1y5C9&usp=sharing&assignment_id=607 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-gz2vp/main/assets/v0012/app.svg?submission_id=37&module_item_id=304210906405&user_id=82547640213&download=1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-gz2vp/main/assets/v0012/app.svg?id=237&key=237 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0012/app.svg?usp=drive_web&authuser=157708873&resourcekey=7ZRJBtld5&id=238 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0012/app.svg?id=239&edge=cf_b5ca9c&v=0239 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0013/fqpx40w.svg?authuser=90743641286&resourcekey=xDJPV1&usp=sharing&assignment_id=161267 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-gz2vp@main/assets/v0013/fqpx40w.svg? | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/potatoda1/fqpx40w-oygkd-1@main/assets/v0001/app.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/potatoda1/fqpx40w-oygkd-1@main/assets/v0001/app.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/potatoda1/fqpx40w-oygkd-1@main/assets/v0001/app.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/potatoda1/fqpx40w-oygkd-1@main/assets/v0001/app.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.statically.io/gh/potatoda1/fqpx40w-oygkd-1/main/assets/v0001/app.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.githack.com/potatoda1/fqpx40w-oygkd-1/main/assets/v0001/app.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githack.com/potatoda1/fqpx40w-oygkd-1/main/assets/v0001/app.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.githubusercontent.com/potatoda1/fqpx40w-oygkd-1/main/assets/v0001/app.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esm.sh/gh/potatoda1/fqpx40w-oygkd-1@main/assets/v0001/app.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://raw.esm.sh/gh/potatoda1/fqpx40w-oygkd-1@main/assets/v0001/app.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
-# 🎭 LARP
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | pending | - | - | 49 |
-> [!IMPORTANT]
-> This section has not been categorized or checked for protocol(s) and capabilities.
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-|  | https://rftesting.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://zxclassroom.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://ksfrench.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://ffclassroom.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fscourses.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://asmath.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://tfphysics.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://msmathhelp.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gscs.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://xsprogramming.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://nsphysics.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cfcomputerscience.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://bsstudying.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://tsquiz.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rfgeometry.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://csgeometry.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://esclassroom.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://psliterature.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://tfhomeworkhelp.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://ifhomeworkhelp.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://yfcoding.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://mshistory.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rfcourses.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://afart.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://oftesting.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://xsclassroom.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://ssstudy.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://txsciencehelp.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://qzeconomics.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://dfsolutions.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://txmusic.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://kxchemistry.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cfprogramming.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://xscourses.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://xftestprep.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://wfcourses.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://tfwriting.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://qzeducation.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://bstests.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rflanguage.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rsliterature.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://wfhistory.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://xshomeworkhelp.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://csphysics.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://msbiology.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://kftutoring.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fsmathhelp.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://qzsciencehelp.global.ssl.fastly.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://larp.devs.surf/ | 11/28/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
-# 📖 Nook
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | pending | - | - | 10 |
-> [!IMPORTANT]
-> This section has not been categorized or checked for protocol(s) and capabilities.
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-|  | https://bicf.tb2.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://wozx.tb2.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://vsz.tb2.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://iaetl.tb2.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://dua.tb2.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rhzk.born2host.com/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://ikbv.born2host.com/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://mipex.born2host.com/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://qtx.born2host.com/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://olfe.born2host.com/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
-# ⚛️ Axiom
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | pending | - | - | 16 |
-> [!IMPORTANT]
-> This section has not been categorized or checked for protocol(s) and capabilities.
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-|  | https://7ebdd9b2.edu-4gv.pages.dev/sloth21648/axiom.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://schools.codex-bot.com/view/79089e3e3b6d6975.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg?1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg?1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg?1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://quantil.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg?1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://originfastly.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg?1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg?1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg?1 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg?3 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg?3 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg?3 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://quantil.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg?3 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://originfastly.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg?3 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg?3 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rawcdn.jsdelivr.net/gh/Sloth648/caverned-spooky-wraith@main/axiom.svg?3 | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
-# 🌪️ Vortex
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | pending | - | - | 6 |
-> [!IMPORTANT]
-> This section has not been categorized or checked for protocol(s) and capabilities.
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-|  | https://cdn.jsdelivr.net/gh/Vortex-OS/vortex-loader@main/index.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdmirror.com/gh/Vortex-OS/vortex-loader@main/index.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://testingcf.jsdelivr.net/gh/Vortex-OS/vortex-loader@main/index.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gcore.jsdelivr.net/gh/Vortex-OS/vortex-loader@main/index.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fastly.jsdelivr.net/gh/Vortex-OS/vortex-loader@main/index.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.liiiu.cn/gh/Vortex-OS/vortex-loader@main/index.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
-# 🧘 Zen
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | pending | - | - | 5 |
-> [!IMPORTANT]
-> This section has not been categorized or checked for protocol(s) and capabilities.
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-|  | https://study.astrodestin.ro/ | 11/28/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://zenith.fotograflar.com/ | 11/28/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://zenithstudy.hospitaldelninodif.gob.mx/ | 11/28/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://study.i-umix.com.ar/ | 11/28/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://studyzenithnow.odontosorriso.com/ | 11/28/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
-# 🐧 Penguin
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | pending | - | - | 1 |
-> [!IMPORTANT]
-> This section has not been categorized or checked for protocol(s) and capabilities.
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-|  | https://staticfile-53eb2.wasmer.app/penguin.html | 11/28/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
