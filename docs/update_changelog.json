@@ -3,8 +3,8 @@
   "entries": [
     {
       "version": "v9.1",
-      "revision": "r320",
-      "released": "November 28, 2026",
+      "revision": "r321",
+      "released": "November 29, 2026",
       "update_notice": "### New\n- Added 900+ links (currently getting filter data)\n- Added \"Hide CDN Links\" button which hides all mass-produced links from CDN networks/link generators\n- Updated README.md\n\n### Fixed\n- Fixed bug causing allowlisted accounts to not be able to access the admin panel\n- Fixed InvisiProxy GitHub link to direct you to unmaintained version instead of LTS\n- Fixed security issues with uploaded images\n- Fixed security issues with hostname checks"
     },
     {

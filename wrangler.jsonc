@@ -23,8 +23,8 @@
     "FIREBASE_WEB_API_KEY": "AIzaSyBPXPOxZeezDBn2YtgzTsj-Dxje62lYYOQ",
     // Lifetime clicks, ratings, and click rollups live in D1 (not Firestore).
     "STATS_STORE": "d1",
-    // Security hold: public visitors only see the offline page (admins can unlock).
-    "SITE_OFFLINE": "1"
+    // Security hold off — set to "1" to show the public offline page again.
+    "SITE_OFFLINE": "0"
   },
   // Auth, saved folders, submissions, and presence stay on Firebase.
   "d1_databases": [
@@ -40,7 +40,7 @@
       "ENVIRONMENT": "preview",
       "FIREBASE_PROJECT_ID_PUBLIC": "proxy-list-c06ea",
       "STATS_STORE": "d1",
-      "SITE_OFFLINE": "1"
+      "SITE_OFFLINE": "0"
     },
     "d1_databases": [
       {
