@@ -3409,7 +3409,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:gn-math, GDB:Seraph | unknown | 58 |
+> | Proxy/Games | GDB:gn-math, GDB:Seraph | unknown | 55 |
 
 > [!IMPORTANT]
 > StudyHub does not have CAPTCHA support. Websites that require human verification (like YouTube) will not work or display properly.
@@ -3428,9 +3428,6 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 | | https://felt.cthulhu.li | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://good.gcpservicios.cl | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://bakery.bakeryos.net/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://automobiles.lkmobility.es/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://keepcontent.gd1code.com/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://linewise.samandjen.ca/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://thg-ms.dila.cl/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://tung-school.dila.cl/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://ttmath.contratoslab.cl/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -15399,7 +15396,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | - | - | 52 |
+> | pending | - | - | 51 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -15411,7 +15408,6 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 | | https://ddfg.pulsaudio.ro/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://wefr.pulsaudio.ro/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://grammer.learning.geometry.math.pulsaudio.ro/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://timetodomymagic.thefilmdatabase.com/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://learning.clever.nondestructivetesting.ca/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://ixl.edu.nondestructivetesting.ca/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://superlearning.edu.streetdirectory.sg/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -15781,8 +15777,6 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 |  | http://lecture.geometry.history.chemistry.homework.wfgresearch.org | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://studying.calculus.art.math.student.kellerzahnarzt.ch | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://classroom.reading.math.algebra.grammar.dilmi.com.ar | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://computer.history.science.physics.seminar.mgotz.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://seminar.grammar.computer.music.history.pupofil.pl | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://calculus.algebra.chemistry.library.science.promesabnu.com.ar | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://student.calculus.grammar.algebra.physics.punchingbabies.org | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://teacher.art.seminar.programming.drama.secureip.org | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -15795,34 +15789,22 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 |  | http://lecture.programming.calculus.drama.learning.ebsinformatica.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://history.biology.literature.math.library.bijunakarmi.com.np | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://campus.homework.science.calculus.library.xeonxu.info | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://physics.science.biology.writing.algebra.seasol.net | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://literature.vocabulary.lecture.history.geometry.coeus.co.uk | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://seminar.science.learning.physics.teacher.uzinadepixeli.ro | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://project.homework.classroom.student.computer.classicrevolutions.com.au | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://calculus.vocabulary.studying.chemistry.engineering.petrovic.in | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://classroom.programming.geography.english.literature.thuis.vlaanderen | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://writing.studying.library.campus.seminar.thisisrosen.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://learning.geometry.project.geography.seminar.programbits.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://geography.history.computer.calculus.project.shadowsushi.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://math.technology.biology.grammar.science.weepirate.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://reading.algebra.writing.technology.project.teaddict.net | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://learning.student.lecture.science.classroom.gruener.us | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://computer.science.campus.library.calculus.bim2u.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://studying.art.calculus.student.writing.ofmdirect.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://literature.calculus.computer.classroom.learning.rubania.org | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://grammar.history.project.english.chemistry.aframalho.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://vocabulary.art.science.chemistry.lecture.appix.net.br | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://assignment.student.campus.music.project.y5k.info | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://math.campus.programming.science.classroom.mapasynegocios.cl | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://math.science.programming.english.grammar.oc.com.ar | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://technology.literature.homework.vocabulary.project.bsfa.info | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://geometry.lecture.teacher.homework.geography.smdahal.com.np | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://biology.music.technology.computer.engineering.smg.com.np | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://reading.programming.learning.homework.project.kishorpuri.com.np | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://geography.math.english.programming.writing.costasur.cl | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://vocabulary.science.technology.assignment.learning.algodenada.com.ar | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://student.physics.engineering.grammar.geometry.mrakesh.com.np | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://studying.student.vocabulary.math.drama.ashishkc.com.np | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://reading.assignment.seminar.studying.chemistry.delpunta.com.ar | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://campus.algebra.literature.history.chemistry.verbavatz.org | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://reading.computer.history.homework.biology.youthpeacecenter.com.np | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -15830,28 +15812,22 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 |  | http://library.literature.computer.studying.history.estudiolazen.com.ar | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://writing.biology.homework.science.vocabulary.gasparacebo.com.ar | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://assignment.technology.algebra.project.music.rupakhadka.com.np | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://biology.writing.classroom.vocabulary.project.khanalsamir.com.np | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://seminar.algebra.homework.grammar.biology.grinovero.com.ar | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://biology.programming.literature.music.homework.saagargurung.com.np | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://history.reading.programming.assignment.teacher.dkarduck.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://project.reading.library.calculus.physics.segvlab.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://math.geometry.music.english.geography.wildspark.net | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://science.calculus.biology.drama.student.technoreform.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://math.campus.english.library.learning.dmgi.com.ar | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://engineering.computer.classroom.vocabulary.physics.bacobistro.cl | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://history.math.vocabulary.library.assignment.dicosmo.com.au | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://lecture.technology.programming.vocabulary.classroom.mafia.com.mx | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://reading.seminar.science.calculus.classroom.karenbuzzard.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://project.algebra.student.physics.learning.bibekdhimal.com.np | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://biology.library.english.vocabulary.seminar.thebigmachine.org | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://library.history.english.engineering.project.mambodev.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://history.computer.programming.algebra.campus.sambhu.com.np | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://science.vocabulary.engineering.drama.biology.frontier-ridge.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://seminar.programming.music.computer.math.seanadams.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://seminar.biology.engineering.music.physics.tarjetafiel.ar | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://music.assignment.english.computer.vocabulary.anishshresth.com.np | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://computer.literature.calculus.teacher.music.suchara.cx | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://seminar.technology.vocabulary.science.campus.callmuffin.com | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://algebra.campus.studying.grammar.lecture.flipme.org | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 
 # 🐚 Nautilus OS
@@ -16035,7 +16011,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | - | - | 20 |
+> | pending | - | - | 15 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -16051,11 +16027,6 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 | | https://s3.amazonaws.com/learn-for-free/index.html | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://s3.amazonaws.com/jacob-institute/index.html | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://cdn.jsdelivr.net/gh/dragonx-astra/astra-svg@latest/logo.svg#/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://oqyo.corea.is | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://ryym.corea.is | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://svoe.corea.is | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://dvkfb.corea.is | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://nxxzx.corea.is | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://student-f97cc07db2.sunny.lat/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://student-def735c8fb.meowd.rest/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://student-75b989d088.sunny.lat/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -16118,7 +16089,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | - | - | 19 |
+> | pending | - | - | 14 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -16133,11 +16104,6 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 | | https://zad.tux.to/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://verylongsubdomain.tux.to/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://taco.tux.to/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://yes.pisi.cat/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://njty.pisi.cat/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://ope.pisi.cat/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://1.pisi.cat/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://a.pisi.cat/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://1.xcel.ch/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://2.xcel.ch/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://3.xcel.ch/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
