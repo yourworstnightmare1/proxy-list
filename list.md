@@ -1,7 +1,7 @@
 # Proxy List
 > [!NOTE]
 > v9.1 | Released: November 12, 2026
-> r321 | Last Updated: November 29, 2026
+> r322 | Last Updated: December 06, 2026
 > Total onsite links: 17445 (16154 sorted + 1291 unsorted)\
 > https://yourworstnightmare1.github.io/proxy-list/
 <br>
@@ -8290,7 +8290,7 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | Unknown | Scramjet, Ultraviolet | 22 |
+> | Proxy/Games | Unknown | Scramjet, Ultraviolet | 21 |
 > [!IMPORTANT]
 > proxies dont work
 
@@ -8307,7 +8307,6 @@ Try out my newest project, the [Proxy Development Toolkit](https://github.com/yo
 | | https://bestspark.cafemeridiano.com.br | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://bestspark.freshmilk.co.za | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://bestspark.gparente.net.br | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://bestspark.oxsec.com.mx | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://bestspark.windowpublication.com.np | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://cdn.jsdelivr.net/gh/BestSpark687090/stupid_singlefile@main/post-wisp/singlefile/single.svg | 8/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://fastly.jsdelivr.net/gh/BestSpark687090/stupid_singlefile@main/post-wisp/singlefile/single.svg | 8/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
