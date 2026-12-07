@@ -1,161 +1,161 @@
 {
-  "generated_at": "2026-12-07T05:54:49Z",
-  "sorted_links": 15037,
-  "links_with_filter_data": 13623,
-  "links_without_filter_data": 1414,
+  "generated_at": "2026-12-07T18:19:35Z",
+  "sorted_links": 15016,
+  "links_with_filter_data": 13603,
+  "links_without_filter_data": 1413,
   "filter_count": 27,
   "filters": [
     {
       "name": "AristotleK12",
       "key": "aristotlek12",
-      "blocked": 9680,
-      "unblocked": 3938,
+      "blocked": 9670,
+      "unblocked": 3928,
       "warning": 0,
-      "total": 13618
+      "total": 13598
     },
     {
       "name": "GoGuardian",
       "key": "goguardian",
-      "blocked": 7010,
-      "unblocked": 6612,
+      "blocked": 7000,
+      "unblocked": 6602,
       "warning": 0,
-      "total": 13622
+      "total": 13602
     },
     {
       "name": "Lightspeed",
       "key": "lightspeed",
-      "blocked": 6513,
-      "unblocked": 7110,
+      "blocked": 6503,
+      "unblocked": 7100,
       "warning": 0,
-      "total": 13623
+      "total": 13603
     },
     {
       "name": "iBoss",
       "key": "iboss",
-      "blocked": 6157,
-      "unblocked": 7465,
+      "blocked": 6147,
+      "unblocked": 7455,
       "warning": 0,
-      "total": 13622
+      "total": 13602
     },
     {
       "name": "Securly",
       "key": "securly",
-      "blocked": 6121,
-      "unblocked": 7498,
+      "blocked": 6111,
+      "unblocked": 7488,
       "warning": 0,
-      "total": 13619
+      "total": 13599
     },
     {
       "name": "Cisco Umbrella",
       "key": "ciscoumbrella",
-      "blocked": 5607,
+      "blocked": 5587,
       "unblocked": 8007,
       "warning": 2,
-      "total": 13616
+      "total": 13596
     },
     {
       "name": "Linewize",
       "key": "linewize",
-      "blocked": 4746,
-      "unblocked": 8877,
+      "blocked": 4736,
+      "unblocked": 8867,
       "warning": 0,
-      "total": 13623
+      "total": 13603
     },
     {
       "name": "ContentKeeper",
       "key": "contentkeeper",
       "blocked": 3343,
-      "unblocked": 10277,
+      "unblocked": 10257,
       "warning": 0,
-      "total": 13620
+      "total": 13600
     },
     {
       "name": "Senso Cloud",
       "key": "sensocloud",
       "blocked": 2442,
-      "unblocked": 11180,
+      "unblocked": 11160,
       "warning": 0,
-      "total": 13622
+      "total": 13602
     },
     {
       "name": "Sophos",
       "key": "sophos",
       "blocked": 2101,
-      "unblocked": 11522,
+      "unblocked": 11502,
       "warning": 0,
-      "total": 13623
+      "total": 13603
     },
     {
       "name": "Qustodio",
       "key": "qustodio",
       "blocked": 1459,
-      "unblocked": 12164,
+      "unblocked": 12144,
       "warning": 0,
-      "total": 13623
+      "total": 13603
     },
     {
       "name": "Palo Alto",
       "key": "paloalto",
       "blocked": 1282,
-      "unblocked": 12337,
+      "unblocked": 12317,
       "warning": 0,
-      "total": 13619
+      "total": 13599
     },
     {
       "name": "Deledao",
       "key": "deledao",
       "blocked": 1223,
-      "unblocked": 11968,
+      "unblocked": 11948,
       "warning": 0,
-      "total": 13191
+      "total": 13171
     },
     {
       "name": "Blocksi Web",
       "key": "blocksiweb",
       "blocked": 1209,
-      "unblocked": 12414,
+      "unblocked": 12394,
       "warning": 0,
-      "total": 13623
+      "total": 13603
     },
     {
       "name": "FortiGuard",
       "key": "fortiguard",
       "blocked": 1200,
-      "unblocked": 12423,
+      "unblocked": 12403,
       "warning": 0,
-      "total": 13623
+      "total": 13603
     },
     {
       "name": "Barracuda",
       "key": "barracuda",
       "blocked": 535,
-      "unblocked": 13081,
+      "unblocked": 13061,
       "warning": 0,
-      "total": 13616
+      "total": 13596
     },
     {
       "name": "Blocksi AI",
       "key": "blocksiai",
       "blocked": 242,
-      "unblocked": 13381,
+      "unblocked": 13361,
       "warning": 0,
-      "total": 13623
+      "total": 13603
     },
     {
       "name": "DNSFilter",
       "key": "dnsfilter",
       "blocked": 183,
-      "unblocked": 13440,
+      "unblocked": 13420,
       "warning": 0,
-      "total": 13623
+      "total": 13603
     },
     {
       "name": "LanSchool",
       "key": "lanschool",
       "blocked": 183,
-      "unblocked": 2644,
+      "unblocked": 2634,
       "warning": 0,
-      "total": 2827
+      "total": 2817
     },
     {
       "name": "Forcepoint",
@@ -193,9 +193,9 @@
       "name": "StudentKeeper",
       "key": "studentkeeper",
       "blocked": 0,
-      "unblocked": 12685,
+      "unblocked": 12665,
       "warning": 935,
-      "total": 13620
+      "total": 13600
     },
     {
       "name": "CleanBrowsing",
@@ -225,41 +225,41 @@
   "block_reasons": [
     {
       "reason": "! Blocked",
-      "count": 5146,
+      "count": 5136,
       "by_filter": [
         {
           "name": "AristotleK12",
-          "count": 5146
+          "count": 5136
         }
       ]
     },
     {
       "reason": "Anonymous proxies",
-      "count": 4924,
+      "count": 4914,
       "by_filter": [
         {
           "name": "Securly",
-          "count": 4924
+          "count": 4914
         }
       ]
     },
     {
       "reason": "Security - Domain Sharing",
-      "count": 4244,
+      "count": 4234,
       "by_filter": [
         {
           "name": "Lightspeed",
-          "count": 4244
+          "count": 4234
         }
       ]
     },
     {
       "reason": "blocklist.proxies",
-      "count": 4154,
+      "count": 4144,
       "by_filter": [
         {
           "name": "Linewize",
-          "count": 4154
+          "count": 4144
         }
       ]
     },
@@ -279,21 +279,21 @@
     },
     {
       "reason": "Technology",
-      "count": 3081,
+      "count": 3071,
       "by_filter": [
         {
           "name": "iBoss",
-          "count": 3081
+          "count": 3071
         }
       ]
     },
     {
       "reason": "Filter Avoidance, Infrastructure and Content Delivery Networks",
-      "count": 2987,
+      "count": 2967,
       "by_filter": [
         {
           "name": "Cisco Umbrella",
-          "count": 2987
+          "count": 2967
         }
       ]
     },
@@ -601,11 +601,11 @@
     },
     {
       "reason": "General Games Websites, Online Games",
-      "count": 753,
+      "count": 743,
       "by_filter": [
         {
           "name": "GoGuardian",
-          "count": 753
+          "count": 743
         }
       ]
     },
@@ -5179,9 +5179,9 @@
     },
     {
       "domain": "gcore.jsdelivr.net",
-      "links": 718,
-      "blocked": 4308,
-      "unblocked": 9334,
+      "links": 708,
+      "blocked": 4248,
+      "unblocked": 9204,
       "warning": 0,
       "filters_blocking": 6,
       "blocking_filters": [
@@ -5195,9 +5195,9 @@
     },
     {
       "domain": "cdn.jsdelivr.net",
-      "links": 1886,
-      "blocked": 3772,
-      "unblocked": 33948,
+      "links": 1876,
+      "blocked": 3752,
+      "unblocked": 33768,
       "warning": 0,
       "filters_blocking": 2,
       "blocking_filters": [
