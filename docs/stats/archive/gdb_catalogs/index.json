@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T23:02:45Z",
-  "latest_day": "2026-12-08",
+  "updated_at": "2026-12-09T09:12:20Z",
+  "latest_day": "2026-12-09",
   "days": [
     "2026-08-23",
     "2026-08-29",
@@ -95,7 +95,8 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "_note": "UTC-day snapshots of game database name lists for docs/stats/games/."
 }
