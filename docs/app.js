@@ -7896,6 +7896,11 @@
       if (host === "jsd.cdn.zzko.cn" || hostEndsWith(host, "jsd.cdn.zzko.cn")) return true;
       if (hostEndsWith(host, "pages.dev")) return true;
       if (hostEndsWith(host, "workers.dev")) return true;
+      if (hostEndsWith(host, "azurestaticapps.net")) return true;
+      if (hostEndsWith(host, "web.core.windows.net")) return true;
+      if (hostEndsWith(host, "firebaseapp.com")) return true;
+      if (hostEndsWith(host, "surge.sh")) return true;
+      if (hostEndsWith(host, "digitaloceanspaces.com")) return true;
       return false;
     }
 
