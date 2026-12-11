@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T22:06:32Z",
-  "snapshot_date": "2026-12-10",
+  "generated_at": "2026-12-11T13:25:50Z",
+  "snapshot_date": "2026-12-11",
   "catalog_count": 34,
   "total_entries": 36564,
   "unique_games": 28848,
@@ -3721,10 +3721,51 @@
       },
       "total_entries": 36564,
       "unique_games": 28848
+    },
+    {
+      "date": "2026-12-11",
+      "counts": {
+        "gdb:unblockedzone": 0,
+        "gdb:gn-math": 894,
+        "gdb:luminsdk": 894,
+        "gdb:noahs-tutoring": 0,
+        "gdb:elite-games": 325,
+        "gdb:ultimate-game-stash": 2446,
+        "gdb:seraph": 500,
+        "gdb:chicken-kings-vault": 821,
+        "gdb:lucide": 894,
+        "gdb:sdxp": 0,
+        "gdb:duckmath": 498,
+        "gdb:ccported": 22,
+        "gdb:selenite": 266,
+        "gdb:radon": 302,
+        "gdb:truffled": 0,
+        "gdb:totally-science": 0,
+        "gdb:petezah": 1121,
+        "gdb:frogies-arcade": 0,
+        "gdb:space": 0,
+        "gdb:boredom": 11,
+        "gdb:dogeub": 20739,
+        "gdb:utopia": 275,
+        "gdb:flux": 1741,
+        "gdb:greenis": 208,
+        "gdb:melonsoda": 42,
+        "gdb:edurocks": 0,
+        "gdb:timmy": 0,
+        "gdb:zane": 527,
+        "gdb:3kh0": 145,
+        "gdb:alexr": 676,
+        "gdb:hydra": 1641,
+        "gdb:diesmos": 1175,
+        "gdb:fyinx": 0,
+        "gdb:nexora": 401
+      },
+      "total_entries": 36564,
+      "unique_games": 28848
     }
   ],
   "latest_changes": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "is_baseline": false,
     "by_catalog": {
       "gdb:unblockedzone": {
@@ -3738,222 +3779,20 @@
       },
       "gdb:gn-math": {
         "label": "gn-math",
-        "added": [
-          "-3",
-          "-b",
-          "1 Date Danger",
-          "10 Bullets",
-          "10 Minutes Till Dawn",
-          "115 in 1",
-          "12 Mini Battles",
-          "1v1.LoL",
-          "20 Minutes Till Dawn",
-          "2048",
-          "2048 Merge Run",
-          "3D Bolt Master",
-          "3D Bowling",
-          "60 Seconds! Reatomized",
-          "64 in 1 NES",
-          "8 Ball Classic",
-          "8 Ball Pool",
-          "99 Balls",
-          "A Bite at Freddy's",
-          "A Dance of Fire and Ice",
-          "A Difficult Game About Climbing",
-          "A Game About Feeding A Black Hole",
-          "A Small World Cup",
-          "Abandoned",
-          "Ace Attorney Investigations - Miles Edgeworth",
-          "Achievement Unlocked",
-          "Achievement Unlocked 2",
-          "Achievement Unlocked 3",
-          "Adventure Capatalist",
-          "Adventure Drivers",
-          "Ages of Conflict",
-          "Alien Hominid",
-          "Amanda the Adventurer",
-          "Amaze",
-          "Andy's Apple Farm",
-          "Angry Birds",
-          "Angry Birds Chrome",
-          "Angry Birds Showdown",
-          "Animal Crossing (GAMECUBE)",
-          "Antonblast",
-          "Ape Escape",
-          "Apes vs Helium",
-          "Apollo Justice - Ace Attorney",
-          "Aquapark.io",
-          "Archery World Tour",
-          "Arthur's Nightmare",
-          "Attack Hole",
-          "Aviamasters",
-          "Awesome Tanks",
-          "Awesome Tanks 2",
-          "Azahar (Emulator)",
-          "Backrooms",
-          "Bacon May Die",
-          "Bad Ice Cream",
-          "Bad Ice Cream 2",
-          "Bad Ice Cream 3",
-          "Bad Monday Simulator",
-          "Bad Parenting 1",
-          "Bad Piggies",
-          "Bad Time Simulator",
-          "Baldi's Basics",
-          "Baldi's Basics Classic Remastered",
-          "Baldi's Basics Plus",
-          "Baldi's Basics The Ultra Decompile",
-          "Ball Blast",
-          "Bank Robbery",
-          "Bank Robbery 2",
-          "Bank Robbery 3",
-          "Bart Bash",
-          "Bart Blast",
-          "Baseball Bros",
-          "Basket Battle",
-          "Basket Bros",
-          "Basket Random",
-          "Basketball Frvr",
-          "Basketball Stars",
-          "Bazooka Boy",
-          "BeatBlock",
-          "Bendy and the Ink Machine",
-          "Bendy and the Ink Machine: ALL CHAPTERS",
-          "BERGENTRUCK 201x",
-          "BFDIA 5b",
-          "BFDIA 5b: 5*30",
-          "Big ICE Tower Tiny Square",
-          "Big NEON Tower Tiny Square",
-          "Big Tower Tiny Square",
-          "Big Tower Tiny Square 2",
-          "Binding of Issac: Wrath of the Lamb",
-          "BitGun.io",
-          "BitLife",
-          "BitPlanes",
-          "BlackJack",
-          "Blade Ball",
-          "Block Blast",
-          "BlockPost",
-          "Blocky Snakes",
-          "BLOODMONEY!",
-          "Bloons TD",
-          "Bloons TD 2",
-          "Bloons TD 3"
-        ],
+        "added": [],
         "removed": [],
-        "added_count": 894,
+        "added_count": 0,
         "removed_count": 0,
-        "added_truncated": 794,
+        "added_truncated": 0,
         "removed_truncated": 0
       },
       "gdb:luminsdk": {
         "label": "Lumin SDK",
-        "added": [
-          "-3",
-          "-b",
-          "1 Date Danger",
-          "10 Bullets",
-          "10 Minutes Till Dawn",
-          "115 in 1",
-          "12 Mini Battles",
-          "1v1.LoL",
-          "20 Minutes Till Dawn",
-          "2048",
-          "2048 Merge Run",
-          "3D Bolt Master",
-          "3D Bowling",
-          "60 Seconds! Reatomized",
-          "64 in 1 NES",
-          "8 Ball Classic",
-          "8 Ball Pool",
-          "99 Balls",
-          "A Bite at Freddy's",
-          "A Dance of Fire and Ice",
-          "A Difficult Game About Climbing",
-          "A Game About Feeding A Black Hole",
-          "A Small World Cup",
-          "Abandoned",
-          "Ace Attorney Investigations - Miles Edgeworth",
-          "Achievement Unlocked",
-          "Achievement Unlocked 2",
-          "Achievement Unlocked 3",
-          "Adventure Capatalist",
-          "Adventure Drivers",
-          "Ages of Conflict",
-          "Alien Hominid",
-          "Amanda the Adventurer",
-          "Amaze",
-          "Andy's Apple Farm",
-          "Angry Birds",
-          "Angry Birds Chrome",
-          "Angry Birds Showdown",
-          "Animal Crossing (GAMECUBE)",
-          "Antonblast",
-          "Ape Escape",
-          "Apes vs Helium",
-          "Apollo Justice - Ace Attorney",
-          "Aquapark.io",
-          "Archery World Tour",
-          "Arthur's Nightmare",
-          "Attack Hole",
-          "Aviamasters",
-          "Awesome Tanks",
-          "Awesome Tanks 2",
-          "Azahar (Emulator)",
-          "Backrooms",
-          "Bacon May Die",
-          "Bad Ice Cream",
-          "Bad Ice Cream 2",
-          "Bad Ice Cream 3",
-          "Bad Monday Simulator",
-          "Bad Parenting 1",
-          "Bad Piggies",
-          "Bad Time Simulator",
-          "Baldi's Basics",
-          "Baldi's Basics Classic Remastered",
-          "Baldi's Basics Plus",
-          "Baldi's Basics The Ultra Decompile",
-          "Ball Blast",
-          "Bank Robbery",
-          "Bank Robbery 2",
-          "Bank Robbery 3",
-          "Bart Bash",
-          "Bart Blast",
-          "Baseball Bros",
-          "Basket Battle",
-          "Basket Bros",
-          "Basket Random",
-          "Basketball Frvr",
-          "Basketball Stars",
-          "Bazooka Boy",
-          "BeatBlock",
-          "Bendy and the Ink Machine",
-          "Bendy and the Ink Machine: ALL CHAPTERS",
-          "BERGENTRUCK 201x",
-          "BFDIA 5b",
-          "BFDIA 5b: 5*30",
-          "Big ICE Tower Tiny Square",
-          "Big NEON Tower Tiny Square",
-          "Big Tower Tiny Square",
-          "Big Tower Tiny Square 2",
-          "Binding of Issac: Wrath of the Lamb",
-          "BitGun.io",
-          "BitLife",
-          "BitPlanes",
-          "BlackJack",
-          "Blade Ball",
-          "Block Blast",
-          "BlockPost",
-          "Blocky Snakes",
-          "BLOODMONEY!",
-          "Bloons TD",
-          "Bloons TD 2",
-          "Bloons TD 3"
-        ],
+        "added": [],
         "removed": [],
-        "added_count": 894,
+        "added_count": 0,
         "removed_count": 0,
-        "added_truncated": 794,
+        "added_truncated": 0,
         "removed_truncated": 0
       },
       "gdb:noahs-tutoring": {
@@ -4003,112 +3842,11 @@
       },
       "gdb:lucide": {
         "label": "Lucide",
-        "added": [
-          "-3",
-          "-b",
-          "1 Date Danger",
-          "10 Bullets",
-          "10 Minutes Till Dawn",
-          "115 in 1",
-          "12 Mini Battles",
-          "1v1.LoL",
-          "20 Minutes Till Dawn",
-          "2048",
-          "2048 Merge Run",
-          "3D Bolt Master",
-          "3D Bowling",
-          "60 Seconds! Reatomized",
-          "64 in 1 NES",
-          "8 Ball Classic",
-          "8 Ball Pool",
-          "99 Balls",
-          "A Bite at Freddy's",
-          "A Dance of Fire and Ice",
-          "A Difficult Game About Climbing",
-          "A Game About Feeding A Black Hole",
-          "A Small World Cup",
-          "Abandoned",
-          "Ace Attorney Investigations - Miles Edgeworth",
-          "Achievement Unlocked",
-          "Achievement Unlocked 2",
-          "Achievement Unlocked 3",
-          "Adventure Capatalist",
-          "Adventure Drivers",
-          "Ages of Conflict",
-          "Alien Hominid",
-          "Amanda the Adventurer",
-          "Amaze",
-          "Andy's Apple Farm",
-          "Angry Birds",
-          "Angry Birds Chrome",
-          "Angry Birds Showdown",
-          "Animal Crossing (GAMECUBE)",
-          "Antonblast",
-          "Ape Escape",
-          "Apes vs Helium",
-          "Apollo Justice - Ace Attorney",
-          "Aquapark.io",
-          "Archery World Tour",
-          "Arthur's Nightmare",
-          "Attack Hole",
-          "Aviamasters",
-          "Awesome Tanks",
-          "Awesome Tanks 2",
-          "Azahar (Emulator)",
-          "Backrooms",
-          "Bacon May Die",
-          "Bad Ice Cream",
-          "Bad Ice Cream 2",
-          "Bad Ice Cream 3",
-          "Bad Monday Simulator",
-          "Bad Parenting 1",
-          "Bad Piggies",
-          "Bad Time Simulator",
-          "Baldi's Basics",
-          "Baldi's Basics Classic Remastered",
-          "Baldi's Basics Plus",
-          "Baldi's Basics The Ultra Decompile",
-          "Ball Blast",
-          "Bank Robbery",
-          "Bank Robbery 2",
-          "Bank Robbery 3",
-          "Bart Bash",
-          "Bart Blast",
-          "Baseball Bros",
-          "Basket Battle",
-          "Basket Bros",
-          "Basket Random",
-          "Basketball Frvr",
-          "Basketball Stars",
-          "Bazooka Boy",
-          "BeatBlock",
-          "Bendy and the Ink Machine",
-          "Bendy and the Ink Machine: ALL CHAPTERS",
-          "BERGENTRUCK 201x",
-          "BFDIA 5b",
-          "BFDIA 5b: 5*30",
-          "Big ICE Tower Tiny Square",
-          "Big NEON Tower Tiny Square",
-          "Big Tower Tiny Square",
-          "Big Tower Tiny Square 2",
-          "Binding of Issac: Wrath of the Lamb",
-          "BitGun.io",
-          "BitLife",
-          "BitPlanes",
-          "BlackJack",
-          "Blade Ball",
-          "Block Blast",
-          "BlockPost",
-          "Blocky Snakes",
-          "BLOODMONEY!",
-          "Bloons TD",
-          "Bloons TD 2",
-          "Bloons TD 3"
-        ],
+        "added": [],
         "removed": [],
-        "added_count": 894,
+        "added_count": 0,
         "removed_count": 0,
-        "added_truncated": 794,
+        "added_truncated": 0,
         "removed_truncated": 0
       },
       "gdb:sdxp": {
@@ -4338,516 +4076,23 @@
       }
     },
     "all": {
-      "added": [
-        {
-          "name": "-3",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "-3",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "-3",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "-b",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "-b",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "-b",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "1 Date Danger",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "1 Date Danger",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "1 Date Danger",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "10 Bullets",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "10 Bullets",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "10 Bullets",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "10 Minutes Till Dawn",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "10 Minutes Till Dawn",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "10 Minutes Till Dawn",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "115 in 1",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "115 in 1",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "115 in 1",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "12 Mini Battles",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "12 Mini Battles",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "12 Mini Battles",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "1v1.LoL",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "1v1.LoL",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "1v1.LoL",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "20 Minutes Till Dawn",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "20 Minutes Till Dawn",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "20 Minutes Till Dawn",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "2048",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "2048",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "2048",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "2048 Merge Run",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "2048 Merge Run",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "2048 Merge Run",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "3D Bolt Master",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "3D Bolt Master",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "3D Bolt Master",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "3D Bowling",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "3D Bowling",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "3D Bowling",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "60 Seconds! Reatomized",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "60 Seconds! Reatomized",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "60 Seconds! Reatomized",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "64 in 1 NES",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "64 in 1 NES",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "64 in 1 NES",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "8 Ball Classic",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "8 Ball Classic",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "8 Ball Classic",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "8 Ball Pool",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "8 Ball Pool",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "8 Ball Pool",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "99 Balls",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "99 Balls",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "99 Balls",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "A Bite at Freddy's",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "A Bite at Freddy's",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "A Bite at Freddy's",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "A Dance of Fire and Ice",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "A Dance of Fire and Ice",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "A Dance of Fire and Ice",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "A Difficult Game About Climbing",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "A Difficult Game About Climbing",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "A Difficult Game About Climbing",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "A Game About Feeding A Black Hole",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "A Game About Feeding A Black Hole",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "A Game About Feeding A Black Hole",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "A Small World Cup",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "A Small World Cup",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "A Small World Cup",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Abandoned",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Abandoned",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Abandoned",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Ace Attorney Investigations - Miles Edgeworth",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Ace Attorney Investigations - Miles Edgeworth",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Ace Attorney Investigations - Miles Edgeworth",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Achievement Unlocked",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Achievement Unlocked",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Achievement Unlocked",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Achievement Unlocked 2",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Achievement Unlocked 2",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Achievement Unlocked 2",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Achievement Unlocked 3",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Achievement Unlocked 3",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Achievement Unlocked 3",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Adventure Capatalist",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Adventure Capatalist",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Adventure Capatalist",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Adventure Drivers",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Adventure Drivers",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Adventure Drivers",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Ages of Conflict",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Ages of Conflict",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Ages of Conflict",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Alien Hominid",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Alien Hominid",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Alien Hominid",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Amanda the Adventurer",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Amanda the Adventurer",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Amanda the Adventurer",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Amaze",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        }
-      ],
+      "added": [],
       "removed": [],
-      "added_count": 2682,
+      "added_count": 0,
       "removed_count": 0,
-      "added_truncated": 2582,
+      "added_truncated": 0,
       "removed_truncated": 0
     }
   },
   "modifications": [
+    {
+      "date": "2026-12-11",
+      "kind": "diff",
+      "catalogs_touched": [],
+      "added": 0,
+      "removed": 0,
+      "by_catalog": []
+    },
     {
       "date": "2026-12-10",
       "kind": "diff",
@@ -5690,14 +4935,6 @@
     },
     {
       "date": "2026-10-09",
-      "kind": "diff",
-      "catalogs_touched": [],
-      "added": 0,
-      "removed": 0,
-      "by_catalog": []
-    },
-    {
-      "date": "2026-10-08",
       "kind": "diff",
       "catalogs_touched": [],
       "added": 0,
