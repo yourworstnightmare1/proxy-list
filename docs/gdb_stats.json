@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T11:58:59Z",
+  "generated_at": "2026-12-18T17:26:57Z",
   "snapshot_date": "2026-12-18",
   "catalog_count": 34,
-  "total_entries": 36564,
-  "unique_games": 28848,
+  "total_entries": 36560,
+  "unique_games": 28847,
   "catalogs": [
     {
       "tag": "gdb:unblockedzone",
@@ -74,7 +74,7 @@
     {
       "tag": "gdb:ccported",
       "label": "CCPorted",
-      "count": 22,
+      "count": 18,
       "empty": false
     },
     {
@@ -4023,7 +4023,7 @@
         "gdb:lucide": 894,
         "gdb:sdxp": 0,
         "gdb:duckmath": 498,
-        "gdb:ccported": 22,
+        "gdb:ccported": 18,
         "gdb:selenite": 266,
         "gdb:radon": 302,
         "gdb:truffled": 0,
@@ -4047,8 +4047,8 @@
         "gdb:fyinx": 0,
         "gdb:nexora": 401
       },
-      "total_entries": 36564,
-      "unique_games": 28848
+      "total_entries": 36560,
+      "unique_games": 28847
     }
   ],
   "latest_changes": {
@@ -4157,9 +4157,14 @@
       "gdb:ccported": {
         "label": "CCPorted",
         "added": [],
-        "removed": [],
+        "removed": [
+          "Bloons Tower Defense 2",
+          "Orbitron 3",
+          "Riddle Transfer 2",
+          "Space Huggers"
+        ],
         "added_count": 0,
-        "removed_count": 0,
+        "removed_count": 4,
         "added_truncated": 0,
         "removed_truncated": 0
       },
@@ -4364,9 +4369,30 @@
     },
     "all": {
       "added": [],
-      "removed": [],
+      "removed": [
+        {
+          "name": "Bloons Tower Defense 2",
+          "tag": "gdb:ccported",
+          "label": "CCPorted"
+        },
+        {
+          "name": "Orbitron 3",
+          "tag": "gdb:ccported",
+          "label": "CCPorted"
+        },
+        {
+          "name": "Riddle Transfer 2",
+          "tag": "gdb:ccported",
+          "label": "CCPorted"
+        },
+        {
+          "name": "Space Huggers",
+          "tag": "gdb:ccported",
+          "label": "CCPorted"
+        }
+      ],
       "added_count": 0,
-      "removed_count": 0,
+      "removed_count": 4,
       "added_truncated": 0,
       "removed_truncated": 0
     }
@@ -4375,10 +4401,19 @@
     {
       "date": "2026-12-18",
       "kind": "diff",
-      "catalogs_touched": [],
+      "catalogs_touched": [
+        "gdb:ccported"
+      ],
       "added": 0,
-      "removed": 0,
-      "by_catalog": []
+      "removed": 4,
+      "by_catalog": [
+        {
+          "tag": "gdb:ccported",
+          "label": "CCPorted",
+          "added": 0,
+          "removed": 4
+        }
+      ]
     },
     {
       "date": "2026-12-17",
