@@ -56,7 +56,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | captcha | Scramjet | 64 |
+> | Proxy/Games | captcha | Scramjet | 63 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -130,7 +130,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://5.born2host.com/ | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://3.baltimorefellowship.org/ | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://4.bakeryos.net/ | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://student-5789.onlyforscholarship.online/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://velara.gsxpress.com.my | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://velara.cnstefancelmare.ro | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 
@@ -1148,7 +1147,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/96f0e9ea9ceaf307.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/96f0e9ea9ceaf307.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/96f0e9ea9ceaf307.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.duolaa.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/96f0e9ea9ceaf307.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.githubusercontent.com/seattleschools/media/main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://quantil.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -1156,7 +1154,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://fastly.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://testingcf.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.us/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -1165,7 +1162,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.duolaa.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.githubusercontent.com/seattleschools/media/main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://quantil.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -1173,7 +1169,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://fastly.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://testingcf.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.us/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -1182,7 +1177,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.duolaa.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.githubusercontent.com/seattleschools/media/main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://quantil.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -1190,7 +1184,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://fastly.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://testingcf.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.us/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -1199,7 +1192,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.duolaa.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.githubusercontent.com/seattleschools/media/main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://quantil.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -1207,7 +1199,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://fastly.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://testingcf.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.us/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -1216,7 +1207,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.duolaa.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://fastly.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/d895ab233371a029.svg?id=1 | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://fastly.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/d895ab233371a029.svg?id=2 | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://fastly.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/d895ab233371a029.svg?id=3 | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -2245,7 +2235,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | captcha, GDB:frogies-arcade | Ultraviolet | 28 |
+> | Proxy/Games | captcha, GDB:frogies-arcade | Ultraviolet | 25 |
 
 > [!IMPORTANT]
 > on some networks, the proxy will load a white screen or an ultraviolet error page, if this happens try using another link as that is known to fix this issue
@@ -2257,14 +2247,12 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://highschoolmathteachers.com | 2/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://larp.now | 2/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://tetosarcade.win/ | 4/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://h2aihbtm.frogseducation.com/ | 4/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://ynlfqehb.stmpreschool.org/ | 4/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://rb3hwx4r.lakehillpreschool.org/ | 4/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://phi.bz/ | 4/25/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://parkviewpylusd.org/ | 4/26/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://denisonisd.org/ | 4/26/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://gloverschool.org/ | 4/26/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://hcstemm.org/ | 4/30/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://canvas.instructure.page.gd/ | 4/30/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://frog.hpsschools.org/ | 5/9/2026 | N/A | N/A | [1NobleCyber](https://github.com/1NobleCyber)
 | | https://gsigdigs.ceifjskdj.fwh.is/ | 5/15/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -2278,7 +2266,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://ogdoh.ceifjskdj.fwh.is/ | 5/15/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://vu0f9yd9.ceifjskdj.fwh.is/ | 5/15/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://dphckbc9.ceifjskdj.fwh.is/ | 5/15/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://frogieone.theworkpc.com/ | N/A | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://frogiesarcade.firebaseapp.com | 7/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://bit.frog.ac/ | 8/3/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://learn.nya.je/ | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -2531,7 +2518,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://testinga.mooo.com/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://testing.farted.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://booger.riteshp.com.np/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://worldwar.pal-wars.com/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://graphics.rendering.ptanatidae.com/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://sync.repository.satusatumedia.com/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://reference.manual.biztoe.com/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -3234,7 +3220,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:truffled | Scramjet | 244 |
+> | Proxy/Games | GDB:truffled | Scramjet | 243 |
 
 > [!IMPORTANT]
 > when visiting truffled on a google script (script.google.com) domain, the proxy likely won't work. most games are unaffected
@@ -3478,7 +3464,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://plants.hotmarket.bg/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://eco.potomacriversafetycommittee.org/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://johnson-education.noopinionnetwork.com/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://funstudying.crum-family.com/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://pls-work-now.b-cdn.net/s | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://testsdf.confiarriendo.cl/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://usexecutivebranchinformation.govt.hu/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -4004,7 +3989,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:petezah | Scramjet | 56 |
+> | Proxy/Games | GDB:petezah | Scramjet | 21 |
 
 > [!IMPORTANT]
 > PetZah does not have CAPTCHA support. Websites that require human verification (like YouTube) will not work or display properly.
@@ -4028,12 +4013,8 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://gcore.jsdelivr.net/gh/homeworkpractive/svg@acfa607/pizza.svg | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://fastly.jsdelivr.net/gh/homeworkpractive/svg@acfa607/pizza.svg | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/homeworkpractive/svg@acfa607/pizza.svg | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://123movie.sbs/verify | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://cdn.jsdelivr.net/gh/lyra-proxy/Pete-learning@main/index.svg | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://fastly.jsdelivr.net/gh/homeworkpractive/svg/pizza.svg | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://acalun.sbs/ | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://af7p3.sbs/ | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://aflect.sbs/ | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/obamamegagon/linkmaker@main/petezahedu.svg?1 | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://fastly.jsdelivr.net/gh/obamamegagon/linkmaker@main/petezahedu.svg?1 | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/obamamegagon/linkmaker@main/petezahedu.svg?1 | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -4102,38 +4083,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://fastly.jsdelivr.net/gh/obamamegagon/linkmaker@main/petezahedu.svg?17 | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/obamamegagon/linkmaker@main/petezahedu.svg?17 | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://petezah-cdns.b-cdn.net/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://petah.apexflightacademy.com/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://peatzah.cobos.mx/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://bulls.best.govt.hu/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://petezah.solidaritysafaris.com/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://petezah.tribeoftwo.com/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://auroramingle.cfd/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://awsedrftg.sbs/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://azino777-baee.sbs/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://azino777-baeq.sbs/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://azino777-fola.sbs/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://azino777-jola.sbs/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://choperascabodefrio.com.ar/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://bilgi.cyou/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://bioskopkeren.bond/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://bobevanslistenssmg.cfd/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://boywho.cyou/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://buctic.cfd/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://businessjobs.info/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://businessschool.cc/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://cafergot.sbs/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://cdnpro.cyou/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://cials.cfd/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://cillin.cfd/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://chill.geo-sistemas.com.ar/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://math.horan.id.au/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://ask-her-out.lakeballs.fi/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://oh.laundry.com.ar/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://student-7e4dd03871.sunny.lat/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://student-25972c3512.meowd.rest/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://student-f18ac0c936.sunny.lat/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://student-21861cd6d0.meowd.rest/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://student-1d81804e1d.sunny.lat/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 
 # 🕳️ Rift
 > [!NOTE]
@@ -5113,11 +5063,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://s3.amazonaws.com/quizzone/index.html | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://s3.amazonaws.com/quizdesk/index.html | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://s3.amazonaws.com/notekit/index.html | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://keensite4601.whenagentsrule.org/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://crispstudy7681.whenagentsrule.org/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://primemind8821.whenagentsrule.org/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://freshroom8438.whenagentsrule.org/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://deeplearn9323.whenagentsrule.org/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://mathkit.s3.amazonaws.com/index.html | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://mathkit.s3.us-east-1.amazonaws.com/index.html | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://mathkit.s3.dualstack.us-east-1.amazonaws.com/index.html | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -5129,26 +5074,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://s3.dualstack.us-east-1.amazonaws.com/mathkit/index.html | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://s3-external-1.amazonaws.com/mathkit/index.html | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://s3-external-2.amazonaws.com/mathkit/index.html | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jzkkm.mediatriumph.com | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://hefuf.drbijaytamang.com.np/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://zkqa.pce-cihazlari.com.tr/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://nar.lpkcintakeluarga.co.id/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://mdrrc.ninehells.com/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rfb.seemaparajuli.com.np/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://higic.doremusiclessons.com/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gmoog.veterinarianativa.cl/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rda.priamaakcia.sk/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://spfs.infocommthailand.com/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://fcar.gsxpress.com.my/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://dzkm.iz.rs/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://nzqz.z-imaging.com/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://duuo.cnstefancelmare.ro/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://hsek.broshan.com.np/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://euhf.blogs.or.id/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://vab.scrapitsoftware.com/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://yzi.pittentrepreneur.com/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://lsy.cardiovillamercedes.com.ar/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://zvu.jacqandwillwentupthehill.com/ | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 
 # 🔷 Celestial
 > [!NOTE]
@@ -5167,23 +5092,18 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | libcurl, epoxy, wisp, tor, captcha | Scramjet, Ultraviolet | 31 |
+> | Proxy/Games | libcurl, epoxy, wisp, tor, captcha | Scramjet, Ultraviolet | 25 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://ethostulsa.org/ | 4/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://proportiongrass.org/index/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://teamtomlin.com/index/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://urbanmma.com/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://sleepwouldbenice.org/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://forestrywolf.org/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://eepresearch.org/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://regulationseat.org/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://bridalmegamall.com/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://chapternap.org/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://sixsevensleep.org/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://sleepsixsevensleep.org/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://grassglue.org/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://booksofseals.org/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://sleepeepsleepeep.org/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://johnbingofelden.org/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -5191,7 +5111,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://productsifter.org/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://ihaventsleptfortwodays.space/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://finishthought.xyz/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://masterstep.org/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://videoplayerviewer.com/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://sixseventimesfour.space/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://ireallyneedeep.org/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -5799,9 +5718,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://cdn.jsdelivr.net/gh/username9927282/svg@main/svg.svg?12 | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://cdn.kpores.ru/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://more-cdn.b-cdn.net/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://d3dp8z66fthyrc.cloudfront.net/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://app.nexvoltepcbd.com/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://noahs-tutoring.drbijaytamang.com.np | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 
 # 🧡 Nexora
 > [!NOTE]
@@ -6819,7 +6736,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://cdn.jsdelivr.net/gh/obamamegagon/linkmaker@main/DuckMath.svg?1019 | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://cdn.jsdelivr.net/gh/obamamegagon/linkmaker@main/DuckMath.svg?1020 | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://shorturl.at/T0Vty | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://shorturl.at/DEVyN | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://shorturl.at/Bc9YX | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://compact.link/KJSSH | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | Y | https://breezy-canyon-9e8r.view.miinideck.com/duckmath-F3v1QuQ4VqaxL8HCtygVZ7dzKBVQ3134 | 12/10/2026 | N/A | duck | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -6876,19 +6792,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://alern.schoools.homes | 5/22/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://calcjsluu.vocations.pics | 5/22/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://74.208.202.111.nip.io | 5/22/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
-# 🌕 Luna
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | Proxy/Games | tab-cloak | Ultraviolet | 4 |
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-| | https://haven-learning.dikpalkc.com.np/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://essay-writing.govt.hu/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://essay-writing-test.govt.hu/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://learning-help-edu.edu.metropolitanstaffingsolutions.com/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 
 # 🧊 Arctic
 > [!NOTE]
@@ -7695,8 +7598,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://quantil.jsdelivr.net/gh/dxg-links/Dxglinkdrop@main/arctic.svg?2 | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://originfastly.jsdelivr.net/gh/dxg-links/Dxglinkdrop@main/arctic.svg?2 | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://testingcf.jsdelivr.net/gh/dxg-links/Dxglinkdrop@main/arctic.svg?2 | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://unpkg.com/dxg-links/Dxglinkdrop/arctic.svg?1 | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://unpkg.com/dxg-links/Dxglinkdrop/arctic.svg?2 | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://15cc9a59.edu-4gv.pages.dev/Linklet/Arctic-001.svg | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://15cc9a59.edu-4gv.pages.dev/Linklet/Arctic-002.svg | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://15cc9a59.edu-4gv.pages.dev/Linklet/Arctic-003.svg | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -8641,30 +8542,9 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | wisp, epoxy, libcurl, user-agent | Unknown | 977 |
+> | Proxy/Games | wisp, epoxy, libcurl, user-agent | Unknown | 953 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
-| | https://awidjawjfofaaa.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://fsdoifasfiao.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://cherriisgood.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://cherribestproxy.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://hi.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://theselinksarntthatgoodtho.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://awdawkpdiawa.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://awifjafjaoifa.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://awdjawofiaofia.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://awfijawpireia.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://rawoprrrrawirpoeiwafazzz.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://rawrwoariapwriaw.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://cnameonly.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://infinityfreeisactuallypeakbutnotfast.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://educationforall.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://education1.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://clever.com.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://securly.com.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://lightspeedsystems.com.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://lightspeedsystems.coma.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://fortiguardsucks.educationlearningcollege.lovestoblog.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://cdn.esm.sh/gh/samhines6969-dotcom/ada/here9.html | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://raw.esm.sh/gh/samhines6969-dotcom/ada/here9.html | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://cdn.esm.sh/gh/samhines6969-dotcom/hihihihi/here3.html | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -8842,9 +8722,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://storage.googleapis.com/mathlearning/links/svg-main_98/index.svg | 8/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://storage.googleapis.com/mathlearning/links/svg-main_99/index.svg | 8/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://storage.googleapis.com/mathlearning/links/svg-main_100/index.svg | 8/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://gscsoccer.com/ | 8/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://gscsoccer.net/ | 8/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://gscsoccer.store/ | 8/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://storage.googleapis.com/mathlearning/cherrilinks/svg-main_1/index.svg | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://storage.googleapis.com/mathlearning/cherrilinks/svg-main_2/index.svg | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://storage.googleapis.com/mathlearning/cherrilinks/svg-main_3/index.svg | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -10002,7 +9879,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | Unknown | Scramjet, Ultraviolet | 21 |
+> | Proxy/Games | Unknown | Scramjet, Ultraviolet | 20 |
 > [!IMPORTANT]
 > proxies dont work
 
@@ -10015,7 +9892,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://bestspark.bielenberg.id.au | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://bestspark.buf2.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://bestspark.krepche.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://bestspark.worldmicroscope.com | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://bestspark.cafemeridiano.com.br | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://bestspark.freshmilk.co.za | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://bestspark.gparente.net.br | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -10039,7 +9915,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | GDB:gn-math, GDB:unblockedzone, GDB:noahs-tutoring, GDB:luminsdk, GDB:ultimate-game-stash, GDB:elite-games, GDB:Seraph, GDB:chicken-kings-vault | N/A | 365 |
+> | Games | GDB:gn-math, GDB:unblockedzone, GDB:noahs-tutoring, GDB:luminsdk, GDB:ultimate-game-stash, GDB:elite-games, GDB:Seraph, GDB:chicken-kings-vault | N/A | 363 |
 > [!IMPORTANT]
 > if you see a block screen it's likely fake, wait a few seconds and it will disappear
 
@@ -10097,7 +9973,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://raw.esm.sh/youareabadapple@1.0.0/assets/index.html | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://esm.sh/youareabadapple@1.0.0/assets/index.html | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://unpkg.com/youareabadapple@1.0.0/assets/index.html | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.onmicrosoft.cn/gh/googleaccountuser/myfirstrepo@master/windows10background.svg | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsd.onmicrosoft.cn/gh/googleaccountuser/myfirstrepo/windows10background.svg | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsd.onmicrosoft.cn/combine/gh/googleaccountuser/myfirstrepo@latest/windows10background.svg | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsd.onmicrosoft.cn/combine/gh/googleaccountuser/myfirstrepo@main/windows10background.svg | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -10188,7 +10063,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://esm.sh/iamhungryrn@1.0.0/index.html | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://raw.esm.sh/sonsonsahur@1.0.0/index.html | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://cdn.esm.sh/schoolwork@1.0.0/index.html | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://esm.sh/classroomwork@1.0.0/index.html | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://raw.esm.sh/classroomwork@1.0.0/index.html | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://esm.sh/classlesson@1.0.0/index.html | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://cdn.esm.sh/classlesson@1.0.0/index.html | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -10503,7 +10377,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | epoxy, bare, tab-cloak, panic, captcha | Ultraviolet, Scramjet | 20 |
+> | Proxy/Games | epoxy, bare, tab-cloak, panic, captcha | Ultraviolet, Scramjet | 19 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -10516,7 +10390,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://voya.bielenberg.id.au/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://voya.buf2.com/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://voya.krepche.com/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://voya.worldmicroscope.com/ | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://voyavcsa.localcito.com | 8/11/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://schoolmath.berugy.hu | 8/11/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://hunter.berugy.hu/ | 8/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -10535,7 +10408,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | libcurl, epoxy | Scramjet | 1428 |
+> | Proxy/Games | libcurl, epoxy | Scramjet | 1427 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://catclass.brtk.eu | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11575,7 +11448,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://rawcdn.githack.com/task4z/classroom-15x/main/images/3c85abb1a1/logo.svg | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsd.onmicrosoft.cn/gh/task4z/classroom-15x/images/3c85abb1a1/logo.svg | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://cdn.jsdmirror.com/gh/task4z/classroom-15x/images/3c85abb1a1/logo.svg | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://zaka13.firebaseapp.com/work | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://objectstorage.eu-amsterdam-1.oraclecloud.com/n/axzqmye6oppx/b/catask4z/o/index.html | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://objectstorage.eu-amsterdam-1.oraclecloud.com/n/axzqmye6oppx/b/cat4z/o/index.html | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://ns514995.ip-167-114-208.net/ | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12245,7 +12117,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://raw.esm.sh/gh/robindabank1989/task4z-catclass-rtn9o@main/cdn/v0001/task4z-catclass.svg | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/robindabank1989/task4z-catclass-rtn9o@main/cdn/v0001/app.svg | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.esm.sh/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdeliver.us/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net.cn/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.statically.io/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12253,7 +12124,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsdelivr.cdn.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.esm.sh/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12261,9 +12131,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://cdn.staticdelivr.com/gh/task4z/classroom-15x/aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.githack.com/task4z/classroom-15x/aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://rawcdn.githack.com/task4z/classroom-15x/aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd-proxy.ygxz.in/gh/task4z/classroom-15x/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.esm.sh/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdeliver.us/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net.cn/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.statically.io/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12271,7 +12139,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsdelivr.cdn.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.esm.sh/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12279,11 +12146,9 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://cdn.staticdelivr.com/gh/task4z/classroom-15x/aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.githack.com/task4z/classroom-15x/aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://rawcdn.githack.com/task4z/classroom-15x/aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd-proxy.ygxz.in/gh/task4z/classroom-15x/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://script.google.com/macros/s/AKfycbyACzDXCUqCxu8q0nEWFvx_tyK3bWdHM1_mVRvmk5aBE6x70P6gMaDThjZmz6xspHUy/exec?id=fvDXQA1049 | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://script.google.com/macros/s/AKfycbyACzDXCUqCxu8q0nEWFvx_tyK3bWdHM1_mVRvmk5aBE6x70P6gMaDThjZmz6xspHUy/exec?id=x6nwg71301 | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.esm.sh/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdeliver.us/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net.cn/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.statically.io/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12291,7 +12156,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsdelivr.cdn.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.esm.sh/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12300,7 +12164,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://raw.githack.com/task4z/classroom-15x/5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://rawcdn.githack.com/task4z/classroom-15x/5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.esm.sh/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdeliver.us/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net.cn/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.statically.io/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12308,7 +12171,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsdelivr.cdn.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.esm.sh/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12324,7 +12186,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | tab-cloak, GDB:gn-math | Scramjet, Ultraviolet, Tor | 62 |
+> | Proxy/Games | tab-cloak, GDB:gn-math | Scramjet, Ultraviolet, Tor | 61 |
 > [!IMPORTANT]
 > site has fake nasa popup, wait a few seconds and it should disappear
 >
@@ -12384,7 +12246,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://fastly.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040134223/ce6c831002f1a456.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040134223/ce6c831002f1a456.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://testingcf.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040134223/ce6c831002f1a456.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://weslack.govt.hu/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://script.google.com/macros/s/AKfycbzAWnqB7x6fI-zIw1YH1gxij_3TlCT_FdMo3Q7ClBYPcLlpOLBn7pTZqftKcAtTBsf9lw/exec?id=1000&key=1000 | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://script.google.com/macros/s/AKfycbzAWnqB7x6fI-zIw1YH1gxij_3TlCT_FdMo3Q7ClBYPcLlpOLBn7pTZqftKcAtTBsf9lw/exec?id=1001&key=1001 | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://script.google.com/macros/s/AKfycbzAWnqB7x6fI-zIw1YH1gxij_3TlCT_FdMo3Q7ClBYPcLlpOLBn7pTZqftKcAtTBsf9lw/exec?id=1002&key=1002 | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12550,7 +12411,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | - | N/A | 33 |
+> | Games | - | N/A | 32 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://cdn.imageurlgenerator.com/uploads/ca803644-49df-4030-81fc-6fe1748033c6.svg | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12637,7 +12498,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://cdn.jsdelivr.net/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/b6731b7bbc3fbb10.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://whatthesigmund.govt.hu/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://hf5948e.eclipsecastello.net/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://hf37beb.gsemma.com/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://h6b9916.crazyboulder.org/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://blooketassets.s3.us-east-2.amazonaws.com/index.html | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://rawcdn.githack.com/devmidnightst/r8k3mqp/main/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12648,64 +12508,14 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | tab-cloak, panic | Scramjet, Ultraviolet | 48 |
+> | Proxy/Games | tab-cloak, panic | Scramjet, Ultraviolet | 2 |
 > [!IMPORTANT]
 > popups and ads in the bottom left
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
-| | https://keep.confiarriendo.cl/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://enter.agrointegral.cl/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://location.ronginbari.com/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://enter.srivaishnavam.org.au/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://chanka-stores.chanka.com/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://social.50friends.com.mx/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://apis.extratechsolutions.com/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://seize.mounthoodlodges.com/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://s.api.rabsacca.com/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://gecko.geckobungalow.com/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://orchid.orchid-idea.com/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://gecko.lauriemillotte.com/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://vitrual-ideas.tippyturtle.com/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://leach.contraprivatizacao.com.br/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://aven.avenuecarriagecrossing.com/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://igu.govt.hu/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://short.shor.ch/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://fried.silvaharo.com/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://software.cnstefancelmare.ro/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://software.sundby.com/ | 8/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newdropsdaily.granular.com.au/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newdropsdaily.50friends.com.mx/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newdropsdaily.alcrb.ru/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newdropsdaily.avenuecarriagecrossing.com/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newdropsdaily.streetdirectory.sg/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newdropsdaily.cefsk.ca/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newdropsdaily.axsetubal.pt/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newdropsdaily.airlinemeals.net/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newdropsdaily.unibutton.com/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newdropsdaily.networkguru.com/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://newdropsdaily.bostoncareercounselor.com/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newdropsdaily.cafemeridiano.com.br/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newdropsdaily.astervoip.com.ar/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newdropsdaily.cmyk-studio.com/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newdropsdaily.gifga.com/ | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://summerschooleducation.cfd/ | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://tinyurl.com/rasssssss | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://alicechuhazel.topmoto.pl | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://muffinsinfo4school.iiiii.info | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://zyfchessstudying.govt.hu | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://appeal.tozsugianto.com/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://eta.tozsugianto.com/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jzxgm.tozsugianto.com/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jpkf.myk.sh/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://axx.myk.sh/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://vxdws.myk.sh/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://uysa.myk.sh/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://zkivg.myk.sh/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://l.formandotec.com/ | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://wow1.fifetli.blog/ | 11/28/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://xylora.runs-on.dev/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://xylora.vexr.dev/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/mayhem221-tech/xy@main/educationalseniors.svg?submission_id=60446243750&module_item_id=306083581275&user_id=1492&download=1 | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/mayhem221-tech/xy@main/educationalseniors.svg?id=2&key=2 | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/mayhem221-tech/xy@main/educationalseniors.svg?usp=drive_web&authuser=7265239&resourcekey=QbwRcxSdy&id=3 | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -13007,7 +12817,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | - | - | 271 |
+> | Proxy/Games | - | - | 270 |
 > [!IMPORTANT]
 > proxy is slow + links suck and are blocked instantly
 
@@ -13090,7 +12900,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://verygood.scarboroughgymelites.ca/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://verygood.majoitus.ee/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://verygood.hotel-am-brillantengrund.at/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://verygood.tozsugianto.com/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://verygood.consuladoinn.com/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://verygood.tribeoftwo.com/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://verygood.wib.ro/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -13339,7 +13148,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://mcnhzmoznd.maxmir.ru/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://pmgoqoyawx.cartes.cl/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://dphebcbbcd.edbask.net/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://nhfudawpdm.railway.web.id/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://taqmvabqhg.oldsouthmarlinclub.com/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://ohlczvrewi.geckobungalow.com/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://nerwfusnfj.jbworks.com/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -15868,14 +15676,12 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://bullpxbklol.s3.amazonaws.com/logo.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://s3.us-east-1.amazonaws.com/bullpxbklol/logo.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://bull.education.drbijaytamang.com.np | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://milky-for-bull.drbijaytamang.com.np | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://bull.doremusiclessons.com | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 
 # 🪐 Galaxy
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | epoxy, libcurl, bare, GDB:selenite | Scramjet, Ultraviolet | 52 |
+> | Proxy/Games | epoxy, libcurl, bare, GDB:selenite | Scramjet, Ultraviolet | 50 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -15903,7 +15709,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://edu.pce-cihazlari.com.tr/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://edu.priamaakcia.sk/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://aura.elmirador360.com/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://aura.emtbiceland.is/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://saber.gluecksratgeber.info | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://aura.sdao.me/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://aura.11thcircle.com/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -15912,7 +15717,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://aura.dineshbala.com.np/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://aura.actsministries.org/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://aura.garethmusic.com/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://aura.kinesaludlaserena.cl/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://aura.mutsuura.com/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://aura.propertyshots.net/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://beta.7dejunio.com.ar/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -15962,21 +15766,11 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | http://ztmvwoetwp.cardiobasel.ch/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://vmvfhkjuus.lczipper.com/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://ibumwlrqzz.lakeballs.fi/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gg.mariojorge.pt/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gg.pittentrepreneur.com/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gg.priamaakcia.sk/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gg.sunny-screw.com/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gg.znajdzprzodka.pl/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gg.astrodestin.ro/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gg.fotograflar.com/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gg.hospitaldelninodif.gob.mx/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gg.patf.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gg.sanditours.si/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gg.cobos.mx/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gg.lotusshipping.com/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gg.premnewar.com.np/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gg.rebol.info/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://gg.vlaves.bg/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gg.bbs.io/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gg.champagnewishesandrvdreams.com/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gg.contem.bz/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -15995,7 +15789,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://fastly.jsdelivr.net/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://testingcf.jsdelivr.net/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://cdn.jsdelivr.us/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -16004,19 +15797,15 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.duolaa.top/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.bili33.top/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsdelivr.qaq.qa/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsdelivr.aby.pub/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsdelivr.topthink.com/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.yizex.cn/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://code.webcache.cn/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://esm.sh/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.esm.sh/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.esm.sh/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net.cn/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsdelivr.cdn.net/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd-proxy.ygxz.in/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.statically.io/gh/seattleschools/media/c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.staticdelivr.com/gh/seattleschools/media/c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.githack.com/seattleschools/media/c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -16608,7 +16397,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy | tab-cloak | - | 79 |
+> | Proxy | tab-cloak | - | 78 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -16692,7 +16481,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://quantil.jsdelivr.net/gh/dorianhagar506-coder/megadrop-wdasdu@main/1-learning-005847b5039fb2c8f4515165e0d79a17-9-de0l.svg | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://taxes.govt.hu/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://xn--sg4a9a4a5j3i.govt.hu/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://neverdackdownneverwhat.govt.hu/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/Firemon303Real/nyx-sf34n@main/assets/v0001/nyx.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://fastly.jsdelivr.net/gh/Firemon303Real/nyx-sf34n@main/assets/v0001/nyx.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/Firemon303Real/nyx-sf34n@main/assets/v0001/nyx.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -18357,7 +18145,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://d3kua6r3wlxxjl.cloudfront.net/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d3ibccrnysoogk.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://fastly.jsdelivr.net/gh/achroma-ubg/svg@latest/index.svg?h=q35imxcn5w | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://f4dx0pfyt90.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d2qnew7cdplgdu.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://delightful-grass-02f7a2a0f.4.azurestaticapps.net/app.html?h=ayimmf96oy | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://lrqakfyhovf5.objectstorage.uk-london-1.oci.customer-oci.com/n/lrqakfyhovf5/b/learn-maths-7k2/o/app.html?h=jf6r2q8p0r | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -18365,51 +18152,32 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://alazrfxrn28.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d2b4cttsht5mgv.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/achroma-ubg/svg@latest/index.svg?h=jmy0wncil2 | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://u6zjkgzuuvq.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d2f40kvw3cjif7.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://4fgly565xra.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d9h2fwbwkr8h.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://kbavm9gvtss.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://p8jqzoerlyc.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://dlobaeybcelhg.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://lzaip4bmadu.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://dh6ilmeoglmn1.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://blwg6laiu6a.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d2wrgv73b8q5r2.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://i1japu338e8.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://dk6ijbdjs7v13.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://qnoxqifgbqs.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d17nx4g3fstbb9.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://iqucbpajdzi.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d182tful7jn2eq.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jycfmbk1r3q.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d2qoh9xq1neos5.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://7rwhroalw5k.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d19rpxbov1cm40.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://d6xzeodnax8.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://7tzsoe9e4b4.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d17bjo1w105jgx.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://ijiv2rk33mq.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d3j2fw3nov9m2w.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://dtv4i5fuw7r64.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d3pipexg0xx7ql.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d2lsurvbs0iffa.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d203jn76sunzng.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d30qtox6ouy7dv.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://ak7nvbswvzo.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d1kex5co58tux1.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://nh90bzt5nv0.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d2smlxs3unap8j.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d2ni7xwyjd8dbi.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d194ygvymppici.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d1who5suafkckf.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://fastly.jsdelivr.net/gh/achroma-ubg/svg@latest/index.svg?h=hc6nnm5gqr | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://iu1wyjq93i8.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://delightful-grass-02f7a2a0f.4.azurestaticapps.net/app.html?h=sayrfq9zox | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d2yxzf1jqcjimt.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/achroma-ubg/svg@latest/index.svg?h=eif9ur53xr | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://tropic-dory-3d39.here.now/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://rapid-ritual-g9s4.here.now/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://fastly.jsdelivr.net/gh/achroma-ubg/svg@latest/index.svg?h=nb2y9jbhef | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://blue-flower-093ff020f.8.azurestaticapps.net/app.html?h=kge1pqnrx5 | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://lrqakfyhovf5.objectstorage.uk-london-1.oci.customer-oci.com/n/lrqakfyhovf5/b/learn-maths-7k2/o/app.html?h=vh43itan6m | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -18452,7 +18220,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://cdn.rawgit.com/achroma-ubg/svg/main/index.svg?h=f55xnmvech | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/achroma-ubg/svg@latest/index.svg?h=0prkaemql2 | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://fastly.jsdelivr.net/gh/achroma-ubg/svg@latest/index.svg?h=z2j69rpzyv | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://kj9djqa9huk.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://black-sky-082927e0f.3.azurestaticapps.net/app.html?h=bu91dtax5b | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://lrqakfyhovf5.objectstorage.uk-london-1.oci.customer-oci.com/n/lrqakfyhovf5/b/learn-maths-7k2/o/app.html?h=2gu76mf981 | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://script.google.com/macros/s/AKfycbxkvm5Z7IpIqAqXZAwEQKbWITysRmzY-QJqG8I6BJk1XW2VQGp5Hkke8BCUqa9E8vUHkA/exec?h=g8hdgbmtn3 | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -18497,44 +18264,18 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | - | - | 50 |
+> | pending | - | - | 24 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
-| | https://help-me-learn.govt.hu/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://learn-help-me.govt.hu/ | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://learninghelp.edu.pulsaudio.ro/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://ddfg.pulsaudio.ro/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://wefr.pulsaudio.ro/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://learning.clever.nondestructivetesting.ca/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://ixl.edu.nondestructivetesting.ca/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://superlearning.edu.streetdirectory.sg/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://cleverlearning.edu.nextcomm.com.ar/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://government.usa.gov.gov.nextcomm.com.ar/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://imps.rusticrivergear.com/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://newstudyguied.rusticrivergear.com/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://xyalora.rusticrivergear.com/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://cleverlearning.org.edu.sanjayparajuli.com.np/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://educational.edu.sanjayparajuli.com.np/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://supermath.org.sanjayparajuli.com.np/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://bullbestyoutuber.solidaritysafaris.com | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://w.to.bull.solidaritysafaris.com | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://learninghelp.c-abogados.com.ar/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://clever.ixl.learning.gov.nextcomm.com.ar/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://megalearning.nextcomm.com.ar/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://revault.nextcomm.com.ar/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://learninghelp.gmk.cl/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://learninghelp.n43.pw/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://learninghelp.lakeballs.fi/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://learninghelp.truefruit.tw/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://learninghelp.edu.truefruit.tw/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://learninghelp.sanjayparajuli.com.np/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://learninghelp.alte.ca/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://learninghelp.mindboggle.us/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://learninghelp.tribeoftwo.com/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://didyoumissme.dila.cl/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://theynotlikeus.dila.cl/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://imback.nextcomm.com.ar/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://learninghelp.nextcomm.com.ar/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
