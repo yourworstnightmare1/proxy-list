@@ -643,6 +643,40 @@ function firebaseTokenAudienceOk(env, audRaw) {
   return false;
 }
 
+function firebaseWebApiKey(env) {
+  return String(
+    (env && (env.FIREBASE_WEB_API_KEY || env.FIREBASE_API_KEY)) || FIREBASE_WEB_API_KEY_FALLBACK || ""
+  ).trim();
+}
+
+/**
+ * Fallback when tokeninfo rejects a still-valid Firebase ID token.
+ * Identity Toolkit lookup is the supported check for Firebase Auth ID tokens.
+ */
+async function lookupFirebaseIdToken(env, token) {
+  const apiKey = firebaseWebApiKey(env);
+  if (!apiKey) return null;
+  const res = await fetch(
+    "https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=" + encodeURIComponent(apiKey),
+    {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ idToken: token }),
+    }
+  );
+  if (!res.ok) return null;
+  const data = await res.json();
+  const user = data && Array.isArray(data.users) ? data.users[0] : null;
+  if (!user) return null;
+  const uid = String(user.localId || "").trim();
+  if (!uid) return null;
+  const providers = Array.isArray(user.providerUserInfo) ? user.providerUserInfo : [];
+  const providerIds = providers.map((p) => String((p && p.providerId) || ""));
+  if (!providerIds.length && !user.email) return null;
+  if (providerIds.includes("password") && user.emailVerified !== true) return null;
+  return { uid, email: String(user.email || "") };
+}
+
 async function verifyFirebaseIdToken(env, rawToken) {
   const token = String(rawToken || "").trim();
   if (!token) return null;
@@ -650,25 +684,33 @@ async function verifyFirebaseIdToken(env, rawToken) {
     const tip = await fetch(
       "https://oauth2.googleapis.com/tokeninfo?id_token=" + encodeURIComponent(token)
     );
-    if (!tip.ok) return null;
-    const info = await tip.json();
-    const uid = String(info.user_id || info.sub || "").trim();
-    if (!uid) return null;
-    if (!firebaseTokenAudienceOk(env, info.aud)) return null;
-    // Reject anonymous Firebase sessions (sign_in_provider not always on tokeninfo).
-    const firebaseClaim = info.firebase;
-    if (firebaseClaim && typeof firebaseClaim === "object") {
-      const provider = String(firebaseClaim.sign_in_provider || "");
-      if (provider === "anonymous") return null;
-      // Password accounts must verify email ownership (tokeninfo uses string "true"/"false").
-      if (provider === "password") {
-        const verified = info.email_verified === true || String(info.email_verified) === "true";
-        if (!verified) return null;
+    if (tip.ok) {
+      const info = await tip.json();
+      const uid = String(info.user_id || info.sub || "").trim();
+      if (uid && firebaseTokenAudienceOk(env, info.aud)) {
+        // Reject anonymous Firebase sessions (sign_in_provider not always on tokeninfo).
+        const firebaseClaim = info.firebase;
+        let rejected = false;
+        if (firebaseClaim && typeof firebaseClaim === "object") {
+          const provider = String(firebaseClaim.sign_in_provider || "");
+          if (provider === "anonymous") rejected = true;
+          // Password accounts must verify email ownership (tokeninfo uses string "true"/"false").
+          if (provider === "password") {
+            const verified = info.email_verified === true || String(info.email_verified) === "true";
+            if (!verified) rejected = true;
+          }
+        }
+        if (!rejected) return { uid, email: String(info.email || "") };
+        return null;
       }
     }
-    return { uid, email: String(info.email || "") };
   } catch (err) {
     console.error("verify_firebase_id_token", err);
+  }
+  try {
+    return await lookupFirebaseIdToken(env, token);
+  } catch (err) {
+    console.error("lookup_firebase_id_token", err);
     return null;
   }
 }
@@ -3488,23 +3530,11 @@ async function handleSubmissionsSync(request, env) {
   const m = /^Bearer\s+(.+)$/i.exec(auth);
   if (!m) return json({ ok: false, error: "missing_token" }, 401);
 
-  let uid = "";
-  try {
-    const tip = await fetch(
-      "https://oauth2.googleapis.com/tokeninfo?id_token=" + encodeURIComponent(m[1].trim())
-    );
-    if (!tip.ok) return json({ ok: false, error: "invalid_token" }, 401);
-    const info = await tip.json();
-    uid = String(info.user_id || info.sub || "");
-    if (!firebaseTokenAudienceOk(env, info.aud)) {
-      return json({ ok: false, error: "wrong_audience" }, 401);
-    }
-  } catch (err) {
-    console.error("submissions_sync_token", err);
-    return json({ ok: false, error: "token_check_failed" }, 401);
+  const user = await verifyFirebaseIdToken(env, m[1].trim());
+  if (!user || !user.uid) {
+    return json({ ok: false, error: "invalid_token" }, 401);
   }
-
-  if (!uid || !isSubmissionAdminUid(env, uid)) {
+  if (!isSubmissionAdminUid(env, user.uid)) {
     return json({ ok: false, error: "forbidden" }, 403);
   }
 

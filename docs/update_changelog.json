@@ -2,6 +2,12 @@
   "_note": "Archived site update notices. Regenerate history with: python3 scripts/build_update_changelog.py",
   "entries": [
     {
+      "version": "v9.2.1",
+      "revision": "r325",
+      "released": "December 18, 2026",
+      "update_notice": "### Fixed\n- Fixed a bug that caused contributed links to not submit when approved through the admin panel"
+    },
+    {
       "version": "v9.2",
       "revision": "r325",
       "released": "December 18, 2026",

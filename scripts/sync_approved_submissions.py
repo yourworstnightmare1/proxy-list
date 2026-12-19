@@ -503,8 +503,17 @@ def main() -> int:
             skipped += 1
             continue
         if sub.get("publishedToList") and not args.include_published:
-            skipped += 1
-            continue
+            # Still re-add if the URL never made it into list.md (flag can be stale).
+            url_preview = normalize_url(str(sub.get("url") or ""))
+            already = (
+                url_preview in existing
+                or url_preview.rstrip("/") in existing
+                or (url_preview + "/") in existing
+            )
+            if already or not url_preview.startswith("http"):
+                skipped += 1
+                continue
+            print(f"published flag set but missing from list.md, re-adding: {url_preview}")
         url = normalize_url(str(sub.get("url") or ""))
         if not url.startswith("http"):
             print(f"skip invalid url: {url!r}")

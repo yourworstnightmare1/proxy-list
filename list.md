@@ -1,6 +1,6 @@
 # Proxy List
 > [!NOTE]
-> v9.2 | Released: December 18, 2026
+> v9.2.1 | Released: December 18, 2026
 > r325 | Last Updated: December 18, 2026
 > Total onsite links: 20930 (18952 sorted + 1978 unsorted)\
 > https://yourworstnightmare1.github.io/proxy-list/
@@ -35,13 +35,8 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 
 ## Update Notice
 
-### New
-- Added nearly 3000 links and hopefully getting around to redoing filter data for all links
-- Optimized Cloudflare to try to prevent statistics data from breaking
-- Optimized UI for small screens and mobile devices to make the site better to use
-- Added fallback for when main API fails
-- Improved "Hide CDN Links" filtering
-- Added "Hide God Links" which hides low-detection links from the list
+### Fixed
+- Fixed a bug that caused contributed links to not submit when approved through the admin panel
 
 # 💜 Selenite
 > [!NOTE]

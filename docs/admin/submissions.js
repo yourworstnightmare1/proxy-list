@@ -244,35 +244,44 @@
         ""
       );
     try {
-      var token = currentUser && (await currentUser.getIdToken());
-      if (!token) {
-        return { ok: false, error: "missing_token" };
+      async function postSync(forceRefresh) {
+        var token = currentUser && (await currentUser.getIdToken(!!forceRefresh));
+        if (!token) {
+          return { ok: false, error: "missing_token", status: 401 };
+        }
+        var res = await fetch(base + "/api/submissions/sync", {
+          method: "POST",
+          headers: {
+            Authorization: "Bearer " + token,
+            "Content-Type": "application/json",
+          },
+          body: "{}",
+        });
+        var data = {};
+        try {
+          data = await res.json();
+        } catch (_) {
+          data = {};
+        }
+        return { res: res, data: data };
       }
-      var res = await fetch(base + "/api/submissions/sync", {
-        method: "POST",
-        headers: {
-          Authorization: "Bearer " + token,
-          "Content-Type": "application/json",
-        },
-        body: "{}",
-      });
-      var data = {};
-      try {
-        data = await res.json();
-      } catch (_) {
-        data = {};
+      var first = await postSync(false);
+      if (first.error) return first;
+      if (first.res.status === 401) {
+        first = await postSync(true);
+        if (first.error) return first;
       }
-      if (!res.ok) {
+      if (!first.res.ok) {
         return {
           ok: false,
-          error: data.error || "http_" + res.status,
-          status: res.status,
+          error: first.data.error || "http_" + first.res.status,
+          status: first.res.status,
         };
       }
       return {
         ok: true,
-        queued: !!data.queued,
-        warning: data.warning || "",
+        queued: !!first.data.queued,
+        warning: first.data.warning || "",
       };
     } catch (err) {
       return {
