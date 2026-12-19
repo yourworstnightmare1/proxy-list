@@ -314,26 +314,53 @@
     (function () {
       function parseClientPlatform(ua) {
         ua = String(ua || (typeof navigator !== "undefined" ? navigator.userAgent : "") || "");
+        var touchPoints =
+          typeof navigator !== "undefined" ? Number(navigator.maxTouchPoints || 0) : 0;
+        // iPadOS 13+ can report as Macintosh with touch.
+        var ipadOsDesktopUa = /\bMacintosh\b/i.test(ua) && touchPoints > 1;
+        var isIpad = /\biPad\b/i.test(ua) || ipadOsDesktopUa;
+        // Android tablets typically omit "Mobile"; phones include it.
+        var isAndroidTablet =
+          /\bAndroid\b/i.test(ua) && !/\bMobile\b/i.test(ua);
+        var isTablet =
+          isIpad ||
+          isAndroidTablet ||
+          /\b(Tablet|Silk)\b/i.test(ua);
+        // Fallback: large touch screens (iPad Pro sims sometimes omit iPad tokens).
+        if (!isTablet && touchPoints > 1) {
+          try {
+            var shortSide = Math.min(
+              Number(screen.width || 0),
+              Number(screen.height || 0)
+            );
+            if (shortSide >= 600) isTablet = true;
+          } catch (_) {}
+        }
+
         var android = ua.match(/\bAndroid[ \/](\d+(?:\.\d+)*)/i);
         if (!android && /\bAndroid\b/i.test(ua)) android = ["Android", ""];
         if (android) {
-          return { os: "android", version: android[1] || "", isMobile: true };
+          return {
+            os: "android",
+            version: android[1] || "",
+            isMobile: true,
+            isTablet: isTablet,
+          };
         }
         var iosToken = /\b(?:iPhone|iPad|iPod)\b/i.test(ua);
-        // iPadOS 13+ can report as Macintosh with touch.
-        var ipadOsDesktopUa =
-          /\bMacintosh\b/i.test(ua) &&
-          typeof navigator !== "undefined" &&
-          Number(navigator.maxTouchPoints || 0) > 1;
         if (iosToken || ipadOsDesktopUa) {
           var ios = ua.match(/\bOS (\d+)[_.](\d+)(?:[_.](\d+))?/i);
           var ver = "";
           if (ios) {
             ver = ios[1] + "." + ios[2] + (ios[3] ? "." + ios[3] : "");
           }
-          return { os: "ios", version: ver, isMobile: true };
+          return { os: "ios", version: ver, isMobile: true, isTablet: isTablet };
         }
-        return { os: "desktop", version: "", isMobile: false };
+        return { os: "desktop", version: "", isMobile: false, isTablet: false };
+      }
+      function formFactorForPlatform(platform) {
+        if (!platform || !platform.isMobile) return "desktop";
+        return platform.isTablet ? "tablet" : "phone";
       }
       window.__proxyListParseClientPlatform = parseClientPlatform;
       try {
@@ -346,10 +373,16 @@
         var device =
           devicePref === "desktop" || devicePref === "mobile"
             ? devicePref
-            : platform.isMobile
-              ? "mobile"
-              : "desktop";
+            : platform.isTablet
+              ? "desktop"
+              : platform.isMobile
+                ? "mobile"
+                : "desktop";
         document.documentElement.setAttribute("data-device", device);
+        document.documentElement.setAttribute(
+          "data-form-factor",
+          formFactorForPlatform(platform)
+        );
         document.documentElement.setAttribute("data-os", platform.os);
         if (platform.version) {
           document.documentElement.setAttribute("data-os-version", platform.version);
@@ -366,7 +399,14 @@
       } catch (_) {
         document.documentElement.setAttribute("data-theme", "dark");
         var fallback = parseClientPlatform();
-        document.documentElement.setAttribute("data-device", fallback.isMobile ? "mobile" : "desktop");
+        document.documentElement.setAttribute(
+          "data-device",
+          fallback.isTablet ? "desktop" : fallback.isMobile ? "mobile" : "desktop"
+        );
+        document.documentElement.setAttribute(
+          "data-form-factor",
+          formFactorForPlatform(fallback)
+        );
         document.documentElement.setAttribute("data-os", fallback.os);
         if (fallback.version) {
           document.documentElement.setAttribute("data-os-version", fallback.version);
@@ -381,7 +421,7 @@
   <script src="site-hold.js"></script>
   <script src="sentry-init.js"></script>
   <!-- External CSS/JS: inline <style>/<script> make Ultraviolet + wisp-js hang while rewriting HTML. -->
-  <link rel="stylesheet" href="site.css?v=featured-hq" />
+  <link rel="stylesheet" href="site.css?v=sysinfo-os-sort-1" />
   <!-- Dynamic scripts do not block HTML parse. List boot only needs data-loader + purify + app.js. -->
   <script>
     (function () {
@@ -403,7 +443,7 @@
         } catch (err) {
           window.__proxyListDataPromise = Promise.reject(err);
         }
-        add("app.js?v=email-verify-2", function () {});
+        add("app.js?v=hide-god-links-1", function () {});
       });
       [
         "featured-photos.js?v=featured-hq",
@@ -429,7 +469,7 @@
             if (mirror) debug = !!JSON.parse(mirror).debugMode;
           }
         }
-        if (debug) add("debug-overlays.js", function () {});
+        if (debug) add("debug-overlays.js?v=debug-mono-1", function () {});
       } catch (_) {}
     })();
   </script>
@@ -452,7 +492,15 @@
   <script>
     (function () {
       try {
-        if (document.documentElement.getAttribute("data-device") !== "mobile") {
+        var device = document.documentElement.getAttribute("data-device");
+        var form = document.documentElement.getAttribute("data-form-factor");
+        var wide =
+          Math.min(
+            Number(window.innerWidth || 0),
+            Number(screen.width || 0) || Number(window.innerWidth || 0)
+          ) >= 600;
+        // Landscape gate is phone-only; tablets and desktop can stay in portrait.
+        if (device !== "mobile" || form === "tablet" || form === "desktop" || wide) {
           document.body.classList.remove("orientation-locked");
         }
       } catch (_) {}
@@ -625,6 +673,11 @@
         <div class="match-mode" style="margin-top:0.5rem;">
           <label title="CDN links (also commonly refered to as CDN slop in the UBG community) are mass-produced links using CDN domains like s3.amazonaws.com, scripts.google.com, and others. These are known to have problems or restrictions that regular domains don't have with the advantage of being blocked much less often, and many users would prefer to not view them at all to lessen clutter.">
             <input type="checkbox" id="hideCdnLinksCb" /> Hide CDN Links
+          </label>
+        </div>
+        <div class="match-mode" style="margin-top:0.35rem;">
+          <label title="Hides links hosted under low-detection sites (known as god links in the UBG community as they tend to stay unblocked much longer than most normal domain links). These links have similar issues to CDN links that regular domains don't have.">
+            <input type="checkbox" id="hideGodLinksCb" /> Hide God Links
           </label>
         </div>
       </fieldset>
@@ -1074,7 +1127,7 @@
           </div>
           <div class="settings-field">
             <label for="settingsChunkSizeSelect">Render Load Per Chunk</label>
-            <p class="settings-desc" id="settingsChunkSizeDesc">Amount of links loaded each time you scroll the list. Lowering this can significantly improve performance and increase system memory available.</p>
+            <p class="settings-desc" id="settingsChunkSizeDesc">Amount of links loaded each time you scroll the list. Lowering this can significantly improve performance and increase system memory available. Auto uses Low on iPhones older than iPhone 11.</p>
             <select id="settingsChunkSizeSelect" aria-label="Render load per chunk">
               <option value="auto">Auto</option>
               <option value="very_low">Very Low (10 links)</option>
@@ -1250,6 +1303,22 @@
               <p class="settings-desc">Export your user agent and site host data.</p>
               <button class="btn" id="debugExportUaHostBtn" type="button">Export</button>
             </div>
+            <div class="settings-field" id="settingsReportedSystemInfoField">
+              <span class="settings-label">Reported System Info</span>
+              <p class="settings-desc">
+                Displays your system info below. This is not submitted to public statistics unless you have
+                opted-into collection of hardware data.
+              </p>
+              <dl class="settings-sysinfo" id="settingsReportedSystemInfo">
+                <div><dt>Current UA</dt><dd id="settingsSysinfoUa">—</dd></div>
+                <div><dt>OS</dt><dd id="settingsSysinfoOs">—</dd></div>
+                <div><dt>OS Version</dt><dd id="settingsSysinfoOsVersion">—</dd></div>
+                <div><dt>Browser</dt><dd id="settingsSysinfoBrowser">—</dd></div>
+                <div><dt>RAM Size</dt><dd id="settingsSysinfoRam">—</dd></div>
+                <div><dt>CPU Cores</dt><dd id="settingsSysinfoCores">—</dd></div>
+                <div><dt>CPU Architecture</dt><dd id="settingsSysinfoArch">—</dd></div>
+              </dl>
+            </div>
             <div class="settings-field">
               <label for="settingsDebugFirebaseApiSelect">Enable Firebase API</label>
               <p class="settings-desc">
@@ -1400,6 +1469,25 @@
       </div>
       <div class="summary-footer">
         <button class="btn btn-primary" id="mobileAutoResizeOkBtn" type="button">OK</button>
+      </div>
+    </section>
+  </div>
+  <div class="summary-backdrop external-proxy-notice-backdrop" id="externalProxyNoticeBackdrop" aria-hidden="true">
+    <section class="summary-modal" role="dialog" aria-modal="true" aria-labelledby="externalProxyNoticeTitle" style="width:min(460px,100%)">
+      <div class="summary-head">
+        <h2 class="summary-title" id="externalProxyNoticeTitle">Important Notice</h2>
+      </div>
+      <div class="summary-body">
+        <p class="summary-muted">
+          NEVER sign into any personal account on any web proxy on this site as we cannot guarantee that your data or accounts are safe as most of these links aren&apos;t hosted by the official providers and are hosted externally by 3rd-parties.
+        </p>
+        <label class="check external-proxy-notice-check" for="externalProxyNoticeNever">
+          <input type="checkbox" id="externalProxyNoticeNever" />
+          <span>Never show this again</span>
+        </label>
+      </div>
+      <div class="summary-footer">
+        <button class="btn btn-primary" id="externalProxyNoticeOkBtn" type="button" disabled>OK</button>
       </div>
     </section>
   </div>

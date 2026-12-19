@@ -11,8 +11,18 @@
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
-    // All routes through the Worker so SITE_OFFLINE can gate static assets.
-    "run_worker_first": true
+    // Only invoke the Worker for dynamic routes. Everything else (HTML, JS, CSS,
+    // data.json, images) is served as free static assets and does not count toward
+    // Worker request limits. When flipping SITE_OFFLINE to "1", temporarily set
+    // this back to true so the offline gate can block non-allowlisted assets.
+    "run_worker_first": [
+      "/api",
+      "/api/*",
+      "/__/auth",
+      "/__/auth/*",
+      "/__/firebase",
+      "/__/firebase/*"
+    ]
   },
   "compatibility_flags": [
     "nodejs_compat"

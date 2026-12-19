@@ -2,6 +2,10 @@
  * Site-wide maintenance / security-hold gate.
  * When env.SITE_OFFLINE is "1", only admins (signed unlock cookie or Bearer) and
  * login/auth allowlisted paths may reach the rest of the site.
+ *
+ * Offline gating only sees requests that hit the Worker. With selective
+ * assets.run_worker_first (API + auth helpers), set run_worker_first back to
+ * true for the duration of a hold so HTML/JS/data.json stay blocked.
  */
 
 import { isSubmissionAdminUid, submissionAdminUidList } from "./auth-api.js";

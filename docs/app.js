@@ -151,13 +151,15 @@
     let hideBlockedBySelectedFilter = false;
     let hideLinksWithoutLensCheck = false;
     let hideCdnLinks = false;
+    let hideGodLinks = false;
     let failingLinks = {};
     let failThreshold = 3;
     let useFirebaseClicks = false;
     let firebaseDb = null;
     /** Realtime DB: session nodes under presence/ (fallback if Worker count unavailable). */
     const PRESENCE_STALE_MS = 3 * 60 * 1000;
-    const PRESENCE_HEARTBEAT_MS = 60 * 1000;
+    // 90s keeps the live count fresh without doubling Worker requests vs 60s.
+    const PRESENCE_HEARTBEAT_MS = 90 * 1000;
     let firebasePresenceDb = null;
     let activeSessionsCount = null;
     /** Live count from the Cloudflare Worker (works without Firebase / inside web proxies). */
@@ -178,6 +180,9 @@
     const LS_LIST_FILTERS_KEY = "proxyList_list_filters_v1";
     const LS_SIDEBAR_COLLAPSED_KEY = "proxyList_sidebar_collapsed_v1";
     const LS_MOBILE_AUTO_RESIZE_NOTICE_KEY = "proxyList_mobile_auto_resize_notice_v1";
+    const LS_EXTERNAL_PROXY_NOTICE_KEY = "proxyList_external_proxy_notice_v1";
+    const SS_EXTERNAL_PROXY_NOTICE_KEY = "proxyList_external_proxy_notice_session_v1";
+    const EXTERNAL_PROXY_NOTICE_OK_DELAY_MS = 2000;
     const IDB_APP_SETTINGS_DB = "proxyListSettings";
     const IDB_APP_SETTINGS_STORE = "appSettings";
     const TABLE_CHUNK_DEFAULT = 80;
@@ -300,6 +305,43 @@
       return null;
     }
 
+    function readAppleGpuFamilyNumber() {
+      try {
+        const canvas = document.createElement("canvas");
+        const gl =
+          canvas.getContext("webgl") || canvas.getContext("experimental-webgl");
+        if (!gl) return null;
+        const ext = gl.getExtension("WEBGL_debug_renderer_info");
+        if (!ext) return null;
+        const renderer = String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) || "");
+        const m = renderer.match(/\bApple\s+A(\d+)\s+GPU\b/i);
+        if (m) return Number(m[1]);
+      } catch (_) {}
+      return null;
+    }
+
+    /** True for iPhone hardware older than iPhone 11 (A12 / pre-A13 class). */
+    function isIphoneOlderThan11() {
+      const platform = parseClientPlatform();
+      if (!platform || platform.os !== "ios" || platform.isTablet) return false;
+      const gpu = readAppleGpuFamilyNumber();
+      // iPhone 11 introduced A13. A12 and earlier are older than that generation.
+      if (gpu != null && Number.isFinite(gpu) && gpu > 0 && gpu <= 12) return true;
+      let shortSide = 0;
+      let longSide = 0;
+      try {
+        shortSide = Math.min(Number(screen.width || 0), Number(screen.height || 0));
+        longSide = Math.max(Number(screen.width || 0), Number(screen.height || 0));
+      } catch (_) {}
+      // Exclusive pre-iPhone X / Plus sizes (not shared with iPhone 11+).
+      if (shortSide > 0 && shortSide <= 320 && longSide > 0 && longSide <= 568) return true;
+      if (shortSide === 414 && longSide === 736) return true;
+      // Classic 6/7/8 / SE (2nd/3rd) logical size. When GPU is masked as "Apple GPU",
+      // treat this class as constrained and prefer the low auto chunk preset.
+      if (gpu == null && shortSide === 375 && longSide === 667) return true;
+      return false;
+    }
+
     function chunkPresetFromRam(gb) {
       if (gb == null) return "medium";
       if (gb <= 2) return "low";
@@ -309,7 +351,10 @@
 
     function resolvedRenderLoadPerChunk() {
       const v = appSettings.renderLoadPerChunk || "auto";
-      if (v === "auto") return chunkPresetFromRam(estimatedDeviceMemoryGb());
+      if (v === "auto") {
+        if (isIphoneOlderThan11()) return "low";
+        return chunkPresetFromRam(estimatedDeviceMemoryGb());
+      }
       return v;
     }
 
@@ -357,33 +402,61 @@
         return window.__proxyListParseClientPlatform(ua);
       }
       const raw = String(ua != null ? ua : navigator.userAgent || "");
+      const touchPoints = Number(navigator.maxTouchPoints || 0);
+      const ipadOsDesktopUa = /\bMacintosh\b/i.test(raw) && touchPoints > 1;
+      const isIpad = /\biPad\b/i.test(raw) || ipadOsDesktopUa;
+      const isAndroidTablet = /\bAndroid\b/i.test(raw) && !/\bMobile\b/i.test(raw);
+      let isTablet = isIpad || isAndroidTablet || /\b(Tablet|Silk)\b/i.test(raw);
+      if (!isTablet && touchPoints > 1) {
+        try {
+          const shortSide = Math.min(
+            Number(screen.width || 0),
+            Number(screen.height || 0)
+          );
+          if (shortSide >= 600) isTablet = true;
+        } catch (_) {}
+      }
       const android = raw.match(/\bAndroid[ \/](\d+(?:\.\d+)*)/i);
       if (android || /\bAndroid\b/i.test(raw)) {
-        return { os: "android", version: android ? android[1] : "", isMobile: true };
+        return {
+          os: "android",
+          version: android ? android[1] : "",
+          isMobile: true,
+          isTablet: isTablet,
+        };
       }
       const iosToken = /\b(?:iPhone|iPad|iPod)\b/i.test(raw);
-      const ipadOsDesktopUa =
-        /\bMacintosh\b/i.test(raw) && Number(navigator.maxTouchPoints || 0) > 1;
       if (iosToken || ipadOsDesktopUa) {
         const ios = raw.match(/\bOS (\d+)[_.](\d+)(?:[_.](\d+))?/i);
         const version = ios
           ? ios[1] + "." + ios[2] + (ios[3] ? "." + ios[3] : "")
           : "";
-        return { os: "ios", version: version, isMobile: true };
+        return { os: "ios", version: version, isMobile: true, isTablet: isTablet };
       }
-      return { os: "desktop", version: "", isMobile: false };
+      return { os: "desktop", version: "", isMobile: false, isTablet: false };
+    }
+
+    function formFactorForPlatform(platform) {
+      if (!platform || !platform.isMobile) return "desktop";
+      return platform.isTablet ? "tablet" : "phone";
     }
 
     function resolveDeviceSizing(devicePref) {
       const pref = devicePref || appSettings.deviceSizing || "auto";
       if (pref === "desktop" || pref === "mobile") return pref;
-      return parseClientPlatform().isMobile ? "mobile" : "desktop";
+      const platform = parseClientPlatform();
+      // Tablets have enough width for the desktop table/sidebar; mobile sizing
+      // crushes multi-column rows (overlapping text) in portrait.
+      if (platform.isTablet) return "desktop";
+      return platform.isMobile ? "mobile" : "desktop";
     }
 
     function applyDeviceSizingSetting(device) {
       const platform = parseClientPlatform();
       const next = resolveDeviceSizing(device);
+      const formFactor = formFactorForPlatform(platform);
       document.documentElement.setAttribute("data-device", next);
+      document.documentElement.setAttribute("data-form-factor", formFactor);
       document.documentElement.setAttribute("data-os", platform.os);
       if (platform.version) {
         document.documentElement.setAttribute("data-os-version", platform.version);
@@ -391,8 +464,20 @@
         document.documentElement.removeAttribute("data-os-version");
       }
       if (document.body) {
-        if (next === "mobile") document.body.classList.add("orientation-locked");
-        else document.body.classList.remove("orientation-locked");
+        // Portrait landscape-gate is for phones only; tablets can stay upright.
+        let wideViewport = false;
+        try {
+          wideViewport =
+            Math.min(
+              Number(window.innerWidth || 0),
+              Number(screen.width || 0) || Number(window.innerWidth || 0)
+            ) >= 600;
+        } catch (_) {}
+        if (next === "mobile" && !platform.isTablet && !wideViewport) {
+          document.body.classList.add("orientation-locked");
+        } else {
+          document.body.classList.remove("orientation-locked");
+        }
       }
     }
 
@@ -432,6 +517,91 @@
       if (!bd) return;
       bd.classList.remove("open");
       bd.setAttribute("aria-hidden", "true");
+    }
+
+    let externalProxyNoticeWaiters = [];
+    let externalProxyNoticeOkTimer = null;
+
+    function hasAckedExternalProxyNotice() {
+      try {
+        if (localStorage.getItem(LS_EXTERNAL_PROXY_NOTICE_KEY) === "1") return true;
+      } catch (_) {}
+      try {
+        if (sessionStorage.getItem(SS_EXTERNAL_PROXY_NOTICE_KEY) === "1") return true;
+      } catch (_) {}
+      return false;
+    }
+
+    function isExternalProxyNoticeOpen() {
+      const bd = $("externalProxyNoticeBackdrop");
+      return !!(bd && bd.classList.contains("open"));
+    }
+
+    function openExternalProxyNotice() {
+      const bd = $("externalProxyNoticeBackdrop");
+      if (!bd) return;
+      bd.classList.add("open");
+      bd.setAttribute("aria-hidden", "false");
+      const never = $("externalProxyNoticeNever");
+      if (never) never.checked = false;
+      const ok = $("externalProxyNoticeOkBtn");
+      if (ok) {
+        ok.disabled = true;
+        if (externalProxyNoticeOkTimer) {
+          clearTimeout(externalProxyNoticeOkTimer);
+          externalProxyNoticeOkTimer = null;
+        }
+        externalProxyNoticeOkTimer = setTimeout(() => {
+          ok.disabled = false;
+          externalProxyNoticeOkTimer = null;
+          if (typeof ok.focus === "function") ok.focus();
+        }, EXTERNAL_PROXY_NOTICE_OK_DELAY_MS);
+      }
+    }
+
+    function closeExternalProxyNotice() {
+      const bd = $("externalProxyNoticeBackdrop");
+      if (!bd) return;
+      bd.classList.remove("open");
+      bd.setAttribute("aria-hidden", "true");
+      if (externalProxyNoticeOkTimer) {
+        clearTimeout(externalProxyNoticeOkTimer);
+        externalProxyNoticeOkTimer = null;
+      }
+    }
+
+    function resolveExternalProxyNotice(proceed) {
+      const waiters = externalProxyNoticeWaiters.slice();
+      externalProxyNoticeWaiters = [];
+      closeExternalProxyNotice();
+      for (const resolve of waiters) {
+        try {
+          resolve(!!proceed);
+        } catch (_) {}
+      }
+    }
+
+    function dismissExternalProxyNotice() {
+      const never = $("externalProxyNoticeNever");
+      const persist = !!(never && never.checked);
+      try {
+        sessionStorage.setItem(SS_EXTERNAL_PROXY_NOTICE_KEY, "1");
+      } catch (_) {}
+      if (persist) {
+        try {
+          localStorage.setItem(LS_EXTERNAL_PROXY_NOTICE_KEY, "1");
+        } catch (_) {}
+      }
+      resolveExternalProxyNotice(true);
+    }
+
+    /** Gate open/copy until the external-proxy safety notice is acknowledged. */
+    function ensureExternalProxyNotice() {
+      if (hasAckedExternalProxyNotice()) return Promise.resolve(true);
+      return new Promise((resolve) => {
+        externalProxyNoticeWaiters.push(resolve);
+        if (!isExternalProxyNoticeOpen()) openExternalProxyNotice();
+      });
     }
 
     function maybeShowMobileAutoResizeNotice() {
@@ -582,6 +752,7 @@
 
     function isWelcomeTourCompactViewport() {
       if (document.documentElement.getAttribute("data-device") === "mobile") return true;
+      if (document.documentElement.getAttribute("data-form-factor") === "phone") return true;
       try {
         return !!(window.matchMedia && window.matchMedia("(max-width: 840px), (max-height: 560px)").matches);
       } catch (_) {
@@ -589,11 +760,72 @@
       }
     }
 
+    function welcomeTourShouldShowVideo() {
+      // Phones / mobile sizing: skip tour videos (bandwidth + vertical space).
+      if (document.documentElement.getAttribute("data-device") === "mobile") return false;
+      if (document.documentElement.getAttribute("data-form-factor") === "phone") return false;
+      try {
+        if (window.matchMedia && window.matchMedia("(max-height: 560px)").matches) return false;
+      } catch (_) {}
+      return true;
+    }
+
+    function syncWelcomeTourVideoVisibility() {
+      const show = welcomeTourShouldShowVideo();
+      document.documentElement.classList.toggle("welcome-tour-no-video", !show);
+      const wrap = document.querySelector(".welcome-tour-video-wrap");
+      if (wrap) {
+        wrap.hidden = !show;
+        wrap.style.display = show ? "" : "none";
+      }
+      return show;
+    }
+
+    function isWelcomeTourPhoneLikeViewport() {
+      const root = document.documentElement;
+      if (root.getAttribute("data-device") === "mobile") return true;
+      if (root.getAttribute("data-form-factor") === "phone") return true;
+      try {
+        if (window.matchMedia && window.matchMedia("(max-height: 500px)").matches) return true;
+      } catch (_) {}
+      return Number(window.innerHeight || 0) > 0 && Number(window.innerHeight || 0) <= 500;
+    }
+
+    function applyWelcomeTourStepModalSize(modal, compact) {
+      if (!modal) return;
+      const desc = $("welcomeTourDesc");
+      const phoneLike = isWelcomeTourPhoneLikeViewport();
+      if (!compact) {
+        modal.style.removeProperty("max-height");
+        modal.style.removeProperty("width");
+        modal.style.removeProperty("min-height");
+        modal.style.removeProperty("height");
+        if (desc) desc.hidden = false;
+        return;
+      }
+      const h = Math.max(1, Number(window.innerHeight || 0));
+      const w = Math.max(1, Number(window.innerWidth || 0));
+      // Short landscape phones: title + actions only so the spotlight stays visible.
+      if (desc) desc.hidden = !!phoneLike;
+      const maxH = phoneLike
+        ? Math.max(72, Math.min(96, Math.round(h * 0.22)))
+        : Math.max(140, Math.min(200, Math.round(h * 0.38)));
+      const maxW = phoneLike
+        ? Math.min(300, Math.round(w * 0.78))
+        : Math.min(400, Math.round(w * 0.9));
+      modal.style.setProperty("max-height", maxH + "px", "important");
+      modal.style.setProperty("width", maxW + "px", "important");
+      modal.style.setProperty("min-height", "0", "important");
+    }
+
     function placeWelcomeTourStepModal() {
       const bd = $("welcomeTourBackdrop");
       if (!bd || !bd.classList.contains("welcome-tour-backdrop--step")) return;
-      const compact = isWelcomeTourCompactViewport();
+      const compact = isWelcomeTourCompactViewport() || isWelcomeTourPhoneLikeViewport();
       document.documentElement.classList.toggle("welcome-tour-compact", compact);
+      syncWelcomeTourVideoVisibility();
+      const modal = bd.querySelector(".welcome-tour-modal");
+      applyWelcomeTourStepModalSize(modal, compact);
       const target = document.querySelector(".welcome-tour-highlight");
       let top = false;
       if (compact && target) {
@@ -617,14 +849,31 @@
 
     function clearWelcomeTourHighlights() {
       clearTimeout(welcomeTourPlacementTimer);
-      document.documentElement.classList.remove("welcome-tour-spotlighting", "welcome-tour-compact");
+      document.documentElement.classList.remove(
+        "welcome-tour-spotlighting",
+        "welcome-tour-compact",
+        "welcome-tour-no-video"
+      );
       document.querySelectorAll(".welcome-tour-highlight").forEach((el) => {
         el.classList.remove("welcome-tour-highlight", "welcome-tour-highlight--secondary");
       });
       const bd = $("welcomeTourBackdrop");
       const modal = bd && bd.querySelector(".welcome-tour-modal");
       if (bd) bd.classList.remove("welcome-tour-backdrop--step", "welcome-tour-backdrop--top");
-      if (modal) modal.classList.remove("welcome-tour-modal--step");
+      if (modal) {
+        modal.classList.remove("welcome-tour-modal--step");
+        modal.style.removeProperty("max-height");
+        modal.style.removeProperty("width");
+        modal.style.removeProperty("min-height");
+        modal.style.removeProperty("height");
+      }
+      const desc = $("welcomeTourDesc");
+      if (desc) desc.hidden = false;
+      const wrap = document.querySelector(".welcome-tour-video-wrap");
+      if (wrap) {
+        wrap.hidden = false;
+        wrap.style.display = "";
+      }
     }
 
     function applyWelcomeTourHighlights(selectors) {
@@ -764,7 +1013,11 @@
       }
       if (nextBtn) nextBtn.textContent = index >= steps.length - 1 ? "Finish" : "Next";
       if (backBtn) backBtn.disabled = false;
-      loadWelcomeTourVideo(welcomeTourVideoFileCandidates(item.id));
+      if (syncWelcomeTourVideoVisibility()) {
+        loadWelcomeTourVideo(welcomeTourVideoFileCandidates(item.id));
+      } else {
+        stopWelcomeTourVideo();
+      }
       applyWelcomeTourHighlights(item.highlight);
     }
 
@@ -1612,7 +1865,14 @@
     function formatProviderCell(provider, githubUrl) {
       const text = String(provider || "");
       const shown = appSettings.renderEmojis === false ? stripEmojisFromText(text) : text;
-      return escapeHtml(shown) + formatProviderGithubLink(githubUrl);
+      return (
+        '<span class="provider-cell-inner">' +
+        '<span class="provider-cell-name">' +
+        escapeHtml(shown) +
+        "</span>" +
+        formatProviderGithubLink(githubUrl) +
+        "</span>"
+      );
     }
 
     function showAppToast(message) {
@@ -1779,6 +2039,104 @@
       return Object.assign({}, appSettings);
     }
 
+    function formatReportedRamLabel(ram) {
+      const raw = String(ram || "").trim().toLowerCase();
+      if (!raw || raw === "unknown") return "Not reported";
+      if (raw === "under_1gb") return "< 1 GB";
+      if (raw === "32gb+") return "32 GB+";
+      const m = raw.match(/^(\d+)gb$/);
+      if (m) return m[1] + " GB";
+      return String(ram);
+    }
+
+    function formatReportedArchLabel(arch) {
+      const a = String(arch || "").trim().toLowerCase();
+      if (!a || a === "unknown") return "Not reported";
+      if (a === "arm64" || a === "aarch64") return "ARM64";
+      if (a === "arm") return "ARM";
+      if (a === "x64" || a === "amd64" || a === "x86_64") return "x64";
+      if (a === "x86" || a === "ia32") return "x86";
+      return String(arch);
+    }
+
+    function formatReportedOsLabel(os) {
+      const key = String(os || "").trim().toLowerCase();
+      const labels = {
+        windows: "Windows",
+        macos: "macOS",
+        ios: "iOS",
+        android: "Android",
+        chromeos: "Chrome OS",
+        linux: "Linux",
+        other: "Other",
+      };
+      return labels[key] || (key ? String(os) : "Not reported");
+    }
+
+    function formatReportedBrowserLabel(browser) {
+      const key = String(browser || "").trim().toLowerCase();
+      const labels = {
+        chrome: "Chrome",
+        edge: "Edge",
+        safari: "Safari",
+        firefox: "Firefox",
+        opera: "Opera",
+        brave: "Brave",
+        samsung: "Samsung Internet",
+        other: "Other",
+      };
+      return labels[key] || (key ? String(browser) : "Not reported");
+    }
+
+    function refreshReportedSystemInfo() {
+      const root = $("settingsReportedSystemInfo");
+      if (!root) return;
+      const setText = (id, value) => {
+        const el = $(id);
+        if (el) el.textContent = value || "—";
+      };
+      let ua = "—";
+      try {
+        ua = String(navigator.userAgent || "").trim() || "—";
+      } catch (_) {}
+      setText("settingsSysinfoUa", ua);
+
+      let info = null;
+      try {
+        if (
+          typeof window.ProxyListPresence !== "undefined" &&
+          typeof window.ProxyListPresence.getPlatformInfo === "function"
+        ) {
+          info = window.ProxyListPresence.getPlatformInfo();
+        }
+      } catch (_) {
+        info = null;
+      }
+      if (!info || typeof info !== "object") {
+        setText("settingsSysinfoOs", "—");
+        setText("settingsSysinfoOsVersion", "—");
+        setText("settingsSysinfoBrowser", "—");
+        setText("settingsSysinfoRam", "—");
+        setText("settingsSysinfoCores", "—");
+        setText("settingsSysinfoArch", "—");
+        return;
+      }
+      const osVer = String(info.osVersion || "").trim();
+      setText("settingsSysinfoOs", formatReportedOsLabel(info.os));
+      setText(
+        "settingsSysinfoOsVersion",
+        !osVer || osVer === "unknown" ? "Not reported" : osVer
+      );
+      setText("settingsSysinfoBrowser", formatReportedBrowserLabel(info.browser));
+      setText("settingsSysinfoRam", formatReportedRamLabel(info.ram));
+      const cores = String(info.cores || "").trim();
+      setText(
+        "settingsSysinfoCores",
+        !cores || cores === "unknown" ? "Not reported" : cores
+      );
+      setText("settingsSysinfoArch", formatReportedArchLabel(info.arch));
+    }
+
     function syncSettingsFormFromState() {
       const themeSel = $("settingsThemeSelect");
       if (themeSel) themeSel.value = appSettings.theme || "dark";
@@ -1799,6 +2157,9 @@
       const debugCullSel = $("settingsDebugCullingTestSelect");
       if (debugCullSel) debugCullSel.value = appSettings.debugCullingTest === true ? "enabled" : "disabled";
       syncDebugExtraSettingsVisibility();
+      refreshReportedSystemInfo();
+      // UA-CH platform hints may resolve after first paint.
+      window.setTimeout(refreshReportedSystemInfo, 400);
       const actionSel = $("settingsLinkActionSelect");
       if (actionSel) actionSel.value = appSettings.linkSelectionAction || "summary";
       const notesSel = $("settingsAdditionalNotesSelect");
@@ -2124,6 +2485,7 @@
       hideBlockedBySelectedFilter = false;
       hideLinksWithoutLensCheck = false;
       hideCdnLinks = false;
+      hideGodLinks = false;
       listSortMode = LINK_SORT_DEFAULT;
       try {
         localStorage.setItem(LS_LINK_LIST_SORT_KEY, listSortMode);
@@ -2160,6 +2522,7 @@
       const action = appSettings.linkSelectionAction || "summary";
       if (action === "open") {
         if (!confirmMalwareAction(link, "open")) return;
+        if (!(await ensureExternalProxyNotice())) return;
         if (isJsDelivrUrl(link)) {
           openJsDelivrPicker(link);
           return;
@@ -2170,6 +2533,7 @@
       }
       if (action === "copy") {
         if (!confirmMalwareAction(link, "copy")) return;
+        if (!(await ensureExternalProxyNotice())) return;
         if (isJsDelivrUrl(link)) {
           openJsDelivrPicker(link, "copy");
           return;
@@ -3031,6 +3395,7 @@
         hideBlocked: !!hideBlockedBySelectedFilter,
         hideUnchecked: !!hideLinksWithoutLensCheck,
         hideCdnLinks: !!hideCdnLinks,
+        hideGodLinks: !!hideGodLinks,
         search: $("q") ? String($("q").value || "") : "",
         providers: selectedIn("providerTags"),
         categories: selectedIn("categoryTags"),
@@ -3050,6 +3415,7 @@
         hideBlocked: !!hideBlockedBySelectedFilter,
         hideUnchecked: !!hideLinksWithoutLensCheck,
         hideCdnLinks: !!hideCdnLinks,
+        hideGodLinks: !!hideGodLinks,
         search: $("q") ? String($("q").value || "") : "",
         providers: selectedIn("providerTags"),
         categories: selectedIn("categoryTags"),
@@ -3099,6 +3465,7 @@
         hideBlockedBySelectedFilter = !!settings.hideBlocked;
         hideLinksWithoutLensCheck = !!settings.hideUnchecked;
         hideCdnLinks = !!settings.hideCdnLinks;
+        hideGodLinks = !!settings.hideGodLinks;
         const filterSel = $("filterSelect");
         if (filterSel) filterSel.value = selectedGnMathFilter;
         updateSelectedFilterUI();
@@ -3433,6 +3800,7 @@
         hideBlockedBySelectedFilter = !!settings.hideBlocked;
         hideLinksWithoutLensCheck = !!settings.hideUnchecked;
         hideCdnLinks = !!settings.hideCdnLinks;
+        hideGodLinks = !!settings.hideGodLinks;
         const filterSel = $("filterSelect");
         if (filterSel) filterSel.value = selectedGnMathFilter;
         updateSelectedFilterUI();
@@ -4576,7 +4944,7 @@
     }
 
     function sleepMs(ms) {
-      return new Promise((resolve) => setTimeout(resolve, ms));
+      return new Promise((resolve) => setTimeout(resolve, Math.max(0, Number(ms) || 0)));
     }
 
     async function parallelFirestoreDocGets(collectionName, docIds, onEach) {
@@ -4633,13 +5001,25 @@
               if (tok) headers.Authorization = "Bearer " + tok;
             }
           } catch (_) {}
-          const res = await fetch(window.ProxyListPresence.apiUrl("/api/link-ratings/get"), {
-            method: "POST",
-            headers,
-            body: JSON.stringify({ urls: batch }),
-            mode: "cors",
-          });
-          if (!res.ok) continue;
+          let res = null;
+          for (let attempt = 0; attempt < 3; attempt++) {
+            try {
+              res = await fetch(window.ProxyListPresence.apiUrl("/api/link-ratings/get"), {
+                method: "POST",
+                headers,
+                body: JSON.stringify({ urls: batch }),
+                mode: "cors",
+              });
+            } catch (_) {
+              res = null;
+            }
+            if (res && (res.status === 429 || res.status === 503) && attempt < 2) {
+              await sleepMs(500 * Math.pow(2, attempt) + Math.floor(Math.random() * 200));
+              continue;
+            }
+            break;
+          }
+          if (!res || !res.ok) continue;
           const data = await res.json();
           if (!(data && data.ok && data.ratings && typeof data.ratings === "object")) continue;
           const workerVia = String(data.via || "");
@@ -4868,6 +5248,7 @@
       const dis = blocked ? " disabled aria-disabled=\"true\"" : "";
       const titleExtra = blocked ? " (suspended — ratings disabled)" : "";
       return (
+        '<span class="link-rating-inner">' +
         '<button type="button" class="rating-vote-btn' +
         upOn +
         '" data-link-rating-vote="1" data-link-rating-url="' +
@@ -4897,7 +5278,7 @@
         escapeHtml(String(up)) +
         "/" +
         escapeHtml(String(down)) +
-        "</span>"
+        "</span></span>"
       );
     }
 
@@ -5456,6 +5837,38 @@
       return n;
     }
 
+    let presencePingFailStreak = 0;
+    let presenceActivePollStop = null;
+
+    function applyWorkerActiveCount(n) {
+      if (n == null || !Number.isFinite(n) || n < 0) return;
+      workerActiveSessionsCount = n;
+      updateActiveUsersDisplay();
+    }
+
+    function ensurePresenceActivePolling() {
+      if (presenceActivePollStop) return;
+      if (
+        typeof window.ProxyListPresence === "undefined" ||
+        typeof window.ProxyListPresence.startActiveCountPolling !== "function"
+      ) {
+        return;
+      }
+      // Fallback only: Scramjet/UV hosts often drop keepalive POSTs; GET still works.
+      presenceActivePollStop = window.ProxyListPresence.startActiveCountPolling(
+        applyWorkerActiveCount,
+        PRESENCE_HEARTBEAT_MS
+      );
+    }
+
+    function stopPresenceActivePolling() {
+      if (!presenceActivePollStop) return;
+      try {
+        presenceActivePollStop();
+      } catch (_) {}
+      presenceActivePollStop = null;
+    }
+
     function presencePingToWorker(force) {
       if (typeof window.ProxyListPresence === "undefined") return;
       const user = typeof firebase !== "undefined" && firebase.auth ? firebase.auth().currentUser : null;
@@ -5476,11 +5889,16 @@
         displayName: displayName,
         force: !!force,
       }).then(function (data) {
-        if (!data || data.ok === false) return;
-        const n = Number(data.active);
-        if (Number.isFinite(n) && n >= 0) {
-          workerActiveSessionsCount = n;
-          updateActiveUsersDisplay();
+        if (data && data.ok !== false && data.skipped !== true) {
+          presencePingFailStreak = 0;
+          stopPresenceActivePolling();
+          const n = Number(data.active);
+          if (Number.isFinite(n) && n >= 0) applyWorkerActiveCount(n);
+          return;
+        }
+        if (!data || data.ok === false) {
+          presencePingFailStreak += 1;
+          if (presencePingFailStreak >= 2) ensurePresenceActivePolling();
         }
       });
     }
@@ -5493,24 +5911,6 @@
       presenceWorkerPingTimer = setInterval(function () {
         presencePingToWorker(false);
       }, PRESENCE_HEARTBEAT_MS);
-      function applyWorkerActive(n) {
-        if (n == null || !Number.isFinite(n) || n < 0) return;
-        workerActiveSessionsCount = n;
-        updateActiveUsersDisplay();
-      }
-      if (
-        typeof window.ProxyListPresence !== "undefined" &&
-        typeof window.ProxyListPresence.startActiveCountPolling === "function"
-      ) {
-        // Poll GET /api/presence-active on an interval so Scramjet/UV hosts that
-        // drop keepalive POSTs still show a live count.
-        window.ProxyListPresence.startActiveCountPolling(applyWorkerActive, PRESENCE_HEARTBEAT_MS);
-      } else if (
-        typeof window.ProxyListPresence !== "undefined" &&
-        typeof window.ProxyListPresence.fetchActiveCount === "function"
-      ) {
-        void window.ProxyListPresence.fetchActiveCount().then(applyWorkerActive);
-      }
       window.addEventListener("proxy-list-hardware-consent", function (ev) {
         try {
           if (ev && ev.detail && ev.detail.value === "enabled") presencePingToWorker(true);
@@ -5519,12 +5919,12 @@
     }
 
     function presenceHeartbeat() {
+      // RTDB only — Worker pings run on presenceWorkerPingTimer to avoid 2× /api/presence-ping.
       if (presenceSessionRef) {
         presenceSessionRef
           .update({ ts: firebase.database.ServerValue.TIMESTAMP })
           .catch(function () {});
       }
-      presencePingToWorker(false);
     }
 
     function startPresenceTracking() {
@@ -5735,25 +6135,37 @@
                   }
                 }, 250)
               : null;
-          let res;
+          let res = null;
           try {
-            res = await fetch(
-              sharedApiAvailable
-                ? window.ProxyListPresence.apiUrl("/api/link-clicks/get")
-                : "./api/link-clicks/get",
-              {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({ urls: displayUrls }),
-              mode: "cors",
-              signal: controller ? controller.signal : undefined,
+            for (let attempt = 0; attempt < 3; attempt++) {
+              if (!stillGoing()) break;
+              try {
+                res = await fetch(
+                  sharedApiAvailable
+                    ? window.ProxyListPresence.apiUrl("/api/link-clicks/get")
+                    : "./api/link-clicks/get",
+                  {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ urls: displayUrls }),
+                    mode: "cors",
+                    signal: controller ? controller.signal : undefined,
+                  }
+                );
+              } catch (_) {
+                res = null;
               }
-            );
+              if (res && (res.status === 429 || res.status === 503) && attempt < 2) {
+                await sleepMs(500 * Math.pow(2, attempt) + Math.floor(Math.random() * 200));
+                continue;
+              }
+              break;
+            }
           } finally {
             if (abortTimer) clearInterval(abortTimer);
           }
           if (!stillGoing()) return map;
-          if (!res.ok) continue;
+          if (!res || !res.ok) continue;
           const data = await res.json();
           if (!stillGoing()) return map;
           if (!(data && data.ok && data.counts && typeof data.counts === "object")) continue;
@@ -5855,6 +6267,7 @@
       } catch (_) {}
       return { at: 0, docs: null };
     })();
+    let mostOpenedFallbackRetryTimer = null;
 
     function setTopOpenedDocsCache(docs) {
       topOpenedDocsCache = { at: Date.now(), docs };
@@ -5943,37 +6356,52 @@
     }
 
     async function fetchTopOpenedFromFirestore(limit) {
-      if (topOpenedDocsCache.docs && Date.now() - topOpenedDocsCache.at < TOP_OPENS_CACHE_MS) {
-        return topOpenedDocsCache.docs;
+      const stale = Array.isArray(topOpenedDocsCache.docs) ? topOpenedDocsCache.docs : null;
+      if (stale && Date.now() - topOpenedDocsCache.at < TOP_OPENS_CACHE_MS) {
+        return stale;
       }
       const cap = Math.max(1, Math.min(limit, 50));
-      let workerAnswered = false;
-      try {
-        const res = await fetch(
-          typeof window.ProxyListPresence !== "undefined" && window.ProxyListPresence.apiUrl
-            ? window.ProxyListPresence.apiUrl("/api/top-opens")
-            : "./api/top-opens",
-          { mode: "cors" }
-        );
-        if (res.ok) {
-          const data = await res.json();
-          if (data && data.ok) workerAnswered = true;
-          if (data && data.ok && Array.isArray(data.links) && data.links.length) {
-            const docs = data.links
-              .map((x) => ({
-                url: x && x.url != null ? String(x.url).trim() : "",
-                count: Number(x && x.count),
-              }))
-              .filter((x) => x.url && Number.isFinite(x.count) && x.count > 0)
-              .slice(0, cap);
-            if (docs.length) {
-              setTopOpenedDocsCache(docs);
-              return docs;
+      const url =
+        typeof window.ProxyListPresence !== "undefined" && window.ProxyListPresence.apiUrl
+          ? window.ProxyListPresence.apiUrl("/api/top-opens")
+          : "./api/top-opens";
+      // Local python:8790 has no Worker; apiUrl points at workers.dev. Multiple sims on one
+      // IP often hit edge 429 / transient failures — retry and keep any stale disk list.
+      for (let attempt = 0; attempt < 4; attempt++) {
+        try {
+          const res = await fetch(url, { mode: "cors", cache: "no-cache" });
+          if (res.status === 429 || res.status === 503) {
+            if (attempt < 3) {
+              await sleepMs(600 * Math.pow(2, attempt) + Math.floor(Math.random() * 250));
+              continue;
+            }
+            break;
+          }
+          if (res.ok) {
+            const data = await res.json();
+            if (data && data.ok && Array.isArray(data.links) && data.links.length) {
+              const docs = data.links
+                .map((x) => ({
+                  url: x && x.url != null ? String(x.url).trim() : "",
+                  count: Number(x && x.count),
+                }))
+                .filter((x) => x.url && Number.isFinite(x.count) && x.count > 0)
+                .slice(0, cap);
+              if (docs.length) {
+                setTopOpenedDocsCache(docs);
+                return docs;
+              }
             }
           }
+        } catch (_) {
+          if (attempt < 3) {
+            await sleepMs(600 * Math.pow(2, attempt) + Math.floor(Math.random() * 250));
+            continue;
+          }
         }
-      } catch (_) {}
-      return topOpenedDocsCache.docs || [];
+        break;
+      }
+      return stale || [];
     }
 
     function popularLinksFallbackCandidates(links, byNorm) {
@@ -6209,6 +6637,15 @@
       );
       setHtml(thead, linkTableTheadRowHtml());
       setHtml(tbody, finalPicked.map(({ row, count }) => buildRowTrHtml(row, count)).join(""));
+      ensureTableScrollHintsWired();
+      // Cold devices (empty disk cache) that hit Worker/edge rate limits fall back to
+      // popular_links with 0 opens. Retry once so stats catch up without a manual reload.
+      if (usingPopularFallback && !mostOpenedFallbackRetryTimer) {
+        mostOpenedFallbackRetryTimer = setTimeout(() => {
+          mostOpenedFallbackRetryTimer = null;
+          void renderMostOpenedForList(links);
+        }, 4000);
+      }
     }
 
     function uniq(arr) {
@@ -7888,12 +8325,43 @@
       ) {
         return true;
       }
-      if (hostEndsWith(host, "jsdmirror.com") || hostHasDnsLabel(host, "jsdmirror")) return true;
+      if (
+        hostEndsWith(host, "jsdmirror.com") ||
+        hostEndsWith(host, "jsdmirror.cn") ||
+        hostHasDnsLabel(host, "jsdmirror")
+      ) {
+        return true;
+      }
       if (hostEndsWith(host, "googleusercontent.com")) return true;
+      if (hostEndsWith(host, "githubusercontent.com")) return true;
       if (host === "storage.cloud.google.com" || hostEndsWith(host, "storage.cloud.google.com")) {
         return true;
       }
       if (host === "jsd.cdn.zzko.cn" || hostEndsWith(host, "jsd.cdn.zzko.cn")) return true;
+      // Common unofficial jsDelivr / GitHub raw mirrors used in mass CDN batches.
+      if (
+        host === "jsd.proxy.aks.moe" ||
+        host === "jsd-proxy.ygxz.in" ||
+        host === "jsd.onmicrosoft.cn" ||
+        host === "cdn.onmicrosoft.cn" ||
+        host === "jsd.nmmsl.top" ||
+        host === "jsd.duolaa.top" ||
+        host === "cdn.bili33.top" ||
+        host === "jsdelivr.codeqihan.com" ||
+        host === "jsdelivr.qaq.qa" ||
+        host === "jsdelivr.aby.pub" ||
+        host === "jsdelivr.topthink.com" ||
+        host === "jsd.yizex.cn" ||
+        host === "code.webcache.cn" ||
+        hostEndsWith(host, "jsdelivr.us") ||
+        hostEndsWith(host, "jsdelivr.cdn.net")
+      ) {
+        return true;
+      }
+      if (hostEndsWith(host, "azionedge.net")) return true;
+      if (hostEndsWith(host, "rawgit.com")) return true;
+      if (hostEndsWith(host, "here.now")) return true;
+      if (hostEndsWith(host, "customer-oci.com")) return true;
       if (hostEndsWith(host, "pages.dev")) return true;
       if (hostEndsWith(host, "workers.dev")) return true;
       if (hostEndsWith(host, "azurestaticapps.net")) return true;
@@ -7901,6 +8369,18 @@
       if (hostEndsWith(host, "firebaseapp.com")) return true;
       if (hostEndsWith(host, "surge.sh")) return true;
       if (hostEndsWith(host, "digitaloceanspaces.com")) return true;
+      return false;
+    }
+
+    /** Low-detection "god link" hosts (Blooket / Quizizz / Wayground / CodeHS, etc.). */
+    function isGodHostedLink(urlStr) {
+      const host = hostnameFromLink(urlStr);
+      if (!host) return false;
+      if (hostEndsWith(host, "blooket.com")) return true;
+      if (hostEndsWith(host, "quizizz.com")) return true;
+      if (hostEndsWith(host, "wayground.com")) return true;
+      if (hostEndsWith(host, "codehs.com")) return true;
+      if (hostEndsWith(host, "codehs.me")) return true;
       return false;
     }
 
@@ -7916,6 +8396,7 @@
         if (hideBlockedBySelectedFilter && isBlockedBySelectedFilter(row.link)) return false;
         if (applyHideUnchecked && !linkHasParsableLensCheck(row.link)) return false;
         if (hideCdnLinks && isCdnHostedLink(row.link)) return false;
+        if (hideGodLinks && isGodHostedLink(row.link)) return false;
         const folderNormSet = opts && opts.folderNormSet;
         if (folderNormSet) {
           const norm = normalizeUrlKeyForClicks(row.link);
@@ -7950,6 +8431,7 @@
         if (hideBlockedBySelectedFilter && isBlockedBySelectedFilter(row.link)) return false;
         if (applyHideUnchecked && !linkHasParsableLensCheck(row.link)) return false;
         if (hideCdnLinks && isCdnHostedLink(row.link)) return false;
+        if (hideGodLinks && isGodHostedLink(row.link)) return false;
         for (const group of ["providerTags", "categoryTags", "protocolTags", "capTags"]) {
           if (group === exclude) continue;
           if (!rowMatchesGroup(row, group, selections[group], mode)) return false;
@@ -8178,7 +8660,9 @@
     /**
      * Rows wrap to different heights, so `start * rowH` padding never matches the rows it
      * replaces. Without this, every repaint nudges rows under the pointer (clicks land on
-     * the neighbouring row's rating buttons). Re-pin the anchor row to its old position.
+     * the neighbouring row's rating buttons). Re-pin the anchor row via scroll — never by
+     * mutating the virtual top pad. Shrinking that pad desyncs scroll→window math and
+     * blanks the list after scrolling back up (viewport lands in the bottom pad).
      */
     function restoreVirtualTableAnchor(st, anchor) {
       if (!anchor || !st) return;
@@ -8187,11 +8671,7 @@
       if (offset < 0 || offset >= rows.length) return;
       const delta = (rows[offset].getBoundingClientRect().top - anchor.top) / getDebugCullingScale();
       if (Math.abs(delta) < 0.5) return;
-      const padTd = st.tbody.querySelector("tr.virtual-pad-top > td");
-      if (!padTd) return;
-      const nextPad = (parseFloat(padTd.style.height) || 0) - delta;
-      padTd.style.height = Math.max(0, nextPad) + "px";
-      if (nextPad < 0) window.scrollBy(0, -nextPad);
+      window.scrollBy(0, delta);
     }
 
     function captureLinkRowAnchor(tbody) {
@@ -8218,10 +8698,103 @@
       if (!anchor || !anchor.row.isConnected) return;
       const delta = (anchor.row.getBoundingClientRect().top - anchor.top) / getDebugCullingScale();
       if (Math.abs(delta) < 0.5) return;
-      const padTd = tbody.querySelector("tr.virtual-pad-top > td");
-      const pad = padTd ? parseFloat(padTd.style.height) || 0 : 0;
-      if (padTd && pad - delta >= 0) padTd.style.height = pad - delta + "px";
-      else window.scrollBy(0, delta);
+      // Keep virtual top pad canonical (start * rowH). Pad tweaks blank the list on scroll.
+      window.scrollBy(0, delta);
+    }
+
+    /** True if any painted data row intersects the viewport below the sticky header. */
+    function virtualWindowVisibleInViewport(st) {
+      const rows = virtualTableDataRows(st.tbody);
+      if (!rows.length) return false;
+      const table = st.tbody.closest("table");
+      const thead = table && table.querySelector("thead");
+      const minY = Math.max(0, thead ? thead.getBoundingClientRect().bottom : 0);
+      const maxY = window.innerHeight;
+      for (let i = 0; i < rows.length; i++) {
+        const rect = rows[i].getBoundingClientRect();
+        if (rect.bottom > minY + 1 && rect.top < maxY - 1) return true;
+      }
+      return false;
+    }
+
+    /**
+     * If the painted window missed the viewport (usually after pad/scroll desync),
+     * shift start so rows land under the sticky header and repaint once.
+     */
+    function resyncVirtualWindowIfBlank(st) {
+      if (!st || st._resyncing) return;
+      if (virtualWindowVisibleInViewport(st)) return;
+      const rows = virtualTableDataRows(st.tbody);
+      if (!rows.length) return;
+      const table = st.tbody.closest("table");
+      const thead = table && table.querySelector("thead");
+      const minY = Math.max(0, thead ? thead.getBoundingClientRect().bottom : 0);
+      const maxY = window.innerHeight;
+      const rowH = Math.max(1, virtualTableRowHeight(st));
+      const firstTop = rows[0].getBoundingClientRect().top;
+      const lastBottom = rows[rows.length - 1].getBoundingClientRect().bottom;
+      let shift = 0;
+      if (lastBottom <= minY) {
+        shift = Math.ceil((minY - lastBottom) / rowH) + 1;
+      } else if (firstTop >= maxY) {
+        shift = -(Math.ceil((firstTop - maxY) / rowH) + 1);
+      } else {
+        return;
+      }
+      const visibleCount = Math.max(1, st.windowEnd - st.windowStart);
+      let start = Math.max(0, st.windowStart + shift);
+      let end = Math.min(st.filtered.length, start + visibleCount);
+      if (end - start < visibleCount) start = Math.max(0, end - visibleCount);
+      if (start === st.windowStart && end === st.windowEnd) return;
+      st._resyncing = true;
+      try {
+        st.windowStart = -1;
+        st.windowEnd = -1;
+        paintVirtualTableWindowAt(st, start, end, null);
+      } finally {
+        st._resyncing = false;
+      }
+    }
+
+    function paintVirtualTableWindowAt(st, start, end, anchor) {
+      st.windowStart = start;
+      st.windowEnd = end;
+      const rowH = virtualTableRowHeight(st);
+      const topPad = start * rowH;
+      const bottomPad = Math.max(0, (st.filtered.length - end) * rowH);
+      const slice = st.filtered.slice(start, end);
+      const rowsHtml = slice
+        .map((r, i) => buildRowTrHtml(r, undefined, folderRowOptsAt(start + i)))
+        .join("");
+      const html =
+        '<tr class="virtual-pad-top" aria-hidden="true"><td colspan="8" style="height:' +
+        topPad +
+        'px"></td></tr>' +
+        rowsHtml +
+        '<tr class="virtual-pad-bottom" aria-hidden="true"><td colspan="8" style="height:' +
+        bottomPad +
+        'px"></td></tr>';
+      setHtml(st.tbody, html);
+      if (!st.rowHeightMeasured) {
+        const sample = st.tbody.querySelector("tr:not(.virtual-pad-top):not(.virtual-pad-bottom)");
+        if (sample && sample.offsetHeight > 0) {
+          const measured = sample.offsetHeight;
+          if (measured > TABLE_ROW_HEIGHT) {
+            st.rowHeight = measured;
+            st.rowHeightMeasured = true;
+            paintVirtualTableWindow(true, anchor);
+            return;
+          }
+          st.rowHeightMeasured = true;
+        }
+      }
+      restoreVirtualTableAnchor(st, anchor);
+      refineVirtualTableRowHeight(st);
+      if (!st._resyncing) resyncVirtualWindowIfBlank(st);
+      if (shouldLoadLinkClicks()) {
+        void refreshClickCellsForSlice(slice, 0, { silent: true, virtualSlice: true });
+      }
+      notifyEmbedHeight();
     }
 
     /** Measure once from the first painted window, then lock — ongoing averaging
@@ -8263,43 +8836,12 @@
         end = st.filtered.length;
         start = Math.max(0, end - visibleCount);
       }
-      if (!force && st.windowStart === start && st.windowEnd === end) return;
-      st.windowStart = start;
-      st.windowEnd = end;
-      const topPad = start * rowH;
-      const bottomPad = Math.max(0, (st.filtered.length - end) * rowH);
-      const slice = st.filtered.slice(start, end);
-      const rowsHtml = slice
-        .map((r, i) => buildRowTrHtml(r, undefined, folderRowOptsAt(start + i)))
-        .join("");
-      const html =
-        '<tr class="virtual-pad-top" aria-hidden="true"><td colspan="8" style="height:' +
-        topPad +
-        'px"></td></tr>' +
-        rowsHtml +
-        '<tr class="virtual-pad-bottom" aria-hidden="true"><td colspan="8" style="height:' +
-        bottomPad +
-        'px"></td></tr>';
-      setHtml(st.tbody, html);
-      if (!st.rowHeightMeasured) {
-        const sample = st.tbody.querySelector("tr:not(.virtual-pad-top):not(.virtual-pad-bottom)");
-        if (sample && sample.offsetHeight > 0) {
-          const measured = sample.offsetHeight;
-          if (measured > TABLE_ROW_HEIGHT) {
-            st.rowHeight = measured;
-            st.rowHeightMeasured = true;
-            paintVirtualTableWindow(true, anchor);
-            return;
-          }
-          st.rowHeightMeasured = true;
-        }
+      if (!force && st.windowStart === start && st.windowEnd === end) {
+        // Same index window can still be blank if a prior pad tweak desynced layout.
+        if (!virtualWindowVisibleInViewport(st)) resyncVirtualWindowIfBlank(st);
+        return;
       }
-      restoreVirtualTableAnchor(st, anchor);
-      refineVirtualTableRowHeight(st);
-      if (shouldLoadLinkClicks()) {
-        void refreshClickCellsForSlice(slice, 0, { silent: true, virtualSlice: true });
-      }
-      notifyEmbedHeight();
+      paintVirtualTableWindowAt(st, start, end, anchor);
     }
 
     function virtualTableRowHeight(st) {
@@ -8393,6 +8935,207 @@
       return null;
     }
 
+    let tableScrollHintWired = false;
+
+    function ensureTableChunkShell(wrap) {
+      if (!wrap || !wrap.parentNode) return null;
+      if (wrap.parentNode.classList && wrap.parentNode.classList.contains("table-chunk-shell")) {
+        return wrap.parentNode;
+      }
+      const shell = document.createElement("div");
+      shell.className = "table-chunk-shell";
+      wrap.parentNode.insertBefore(shell, wrap);
+      shell.appendChild(wrap);
+      return shell;
+    }
+
+    function findTableScrollHint(shell) {
+      if (!shell) return null;
+      try {
+        const kids = shell.children || [];
+        for (let i = 0; i < kids.length; i++) {
+          if (kids[i] && kids[i].classList && kids[i].classList.contains("table-scroll-hint-right")) {
+            return kids[i];
+          }
+        }
+      } catch (_) {}
+      // Hint may be parked on body while fixed (iOS overflow ancestors break fixed).
+      try {
+        const parked = document.querySelectorAll(".table-scroll-hint-right.is-body-fixed");
+        for (let i = 0; i < parked.length; i++) {
+          if (parked[i] && parked[i].__tableScrollShell === shell) return parked[i];
+        }
+      } catch (_) {}
+      return null;
+    }
+
+    function clearTableScrollHintFixed(hint, shell) {
+      if (!hint) return;
+      hint.classList.remove("is-fixed-visible", "is-body-fixed");
+      hint.style.position = "";
+      hint.style.top = "";
+      hint.style.left = "";
+      hint.style.right = "";
+      hint.style.bottom = "";
+      hint.style.width = "";
+      hint.style.height = "";
+      hint.style.transform = "";
+      hint.style.opacity = "";
+      hint.style.zIndex = "";
+      const icon = hint.querySelector(".table-scroll-hint-icon");
+      if (icon) {
+        icon.style.position = "";
+        icon.style.top = "";
+        icon.style.right = "";
+        icon.style.left = "";
+        icon.style.transform = "";
+        icon.style.margin = "";
+      }
+      const home = shell || hint.__tableScrollShell;
+      if (home && hint.parentNode !== home) {
+        try { home.appendChild(hint); } catch (_) {}
+      }
+    }
+
+    function positionTableScrollHintFixed(wrap, shell, hint) {
+      if (!wrap || !shell || !hint) return;
+      const rect = wrap.getBoundingClientRect();
+      const vh = Number(window.innerHeight || document.documentElement.clientHeight || 0);
+      const vw = Number(window.innerWidth || document.documentElement.clientWidth || 0);
+      const top = Math.max(0, rect.top);
+      const bottom = Math.min(vh, rect.bottom);
+      const height = bottom - top;
+      if (height < 28 || rect.right <= 0 || rect.left >= vw) {
+        clearTableScrollHintFixed(hint, shell);
+        hint.style.opacity = "0";
+        return;
+      }
+      // Park on body so iOS Safari cannot retarget fixed to an overflow ancestor.
+      hint.__tableScrollShell = shell;
+      hint.classList.add("is-body-fixed", "is-fixed-visible");
+      if (hint.parentNode !== document.body) {
+        try { document.body.appendChild(hint); } catch (_) {}
+      }
+      const rightInset = Math.max(0, vw - rect.right);
+      hint.style.position = "fixed";
+      hint.style.top = top + "px";
+      hint.style.left = "auto";
+      hint.style.right = rightInset + "px";
+      hint.style.bottom = "auto";
+      hint.style.width = "2.6rem";
+      hint.style.height = height + "px";
+      hint.style.opacity = "1";
+      hint.style.zIndex = "40";
+      const icon = hint.querySelector(".table-scroll-hint-icon");
+      if (icon) {
+        icon.style.position = "absolute";
+        icon.style.top = "50%";
+        icon.style.right = "0.25rem";
+        icon.style.left = "auto";
+        icon.style.transform = "translateY(-50%)";
+        icon.style.margin = "0";
+        icon.style.display = "block";
+        icon.style.visibility = "visible";
+        icon.style.opacity = "1";
+      }
+    }
+
+    function updateTableScrollHint(wrap) {
+      if (!wrap || !wrap.classList || !wrap.classList.contains("table-chunk-wrap")) return;
+      const shell = ensureTableChunkShell(wrap);
+      if (!shell) return;
+      let hint = findTableScrollHint(shell);
+      if (!hint) {
+        hint = document.createElement("div");
+        hint.className = "table-scroll-hint-right";
+        hint.setAttribute("aria-hidden", "true");
+        hint.__tableScrollShell = shell;
+        // Hard-coded stroke (not currentColor) + larger path so the chevron
+        // stays visible after body-park / theme quirks on iOS WebKit.
+        hint.innerHTML =
+          '<svg class="table-scroll-hint-icon" viewBox="0 0 24 40" width="22" height="36" aria-hidden="true" focusable="false">' +
+          '<path d="M7 4l13 16L7 36" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>' +
+          "</svg>";
+        shell.appendChild(hint);
+      }
+      const table = wrap.querySelector("table");
+      const viewW = Math.max(1, Number(wrap.clientWidth || shell.clientWidth || 0));
+      const contentW = Math.max(
+        Number(wrap.scrollWidth || 0),
+        table ? Number(table.scrollWidth || 0) : 0,
+        table ? Number(table.offsetWidth || 0) : 0
+      );
+      const maxScroll = Math.max(0, contentW - viewW);
+      const remaining = maxScroll - (wrap.scrollLeft || 0);
+      const show = maxScroll > 8 && remaining > 8;
+      shell.classList.toggle("is-scrollable-right", show);
+      if (show) positionTableScrollHintFixed(wrap, shell, hint);
+      else clearTableScrollHintFixed(hint, shell);
+    }
+
+    function refreshAllTableScrollHints() {
+      document.querySelectorAll(".table-chunk-wrap").forEach((wrap) => updateTableScrollHint(wrap));
+    }
+
+    function scheduleTableScrollHintRefresh() {
+      refreshAllTableScrollHints();
+      try {
+        window.requestAnimationFrame(() => {
+          refreshAllTableScrollHints();
+          window.setTimeout(refreshAllTableScrollHints, 120);
+          window.setTimeout(refreshAllTableScrollHints, 450);
+        });
+      } catch (_) {
+        window.setTimeout(refreshAllTableScrollHints, 120);
+      }
+    }
+
+    function ensureTableScrollHintsWired() {
+      document.querySelectorAll(".table-chunk-wrap").forEach((wrap) => {
+        if (wrap.dataset.scrollHintWired === "1") {
+          updateTableScrollHint(wrap);
+          return;
+        }
+        wrap.dataset.scrollHintWired = "1";
+        wrap.addEventListener(
+          "scroll",
+          () => {
+            updateTableScrollHint(wrap);
+          },
+          { passive: true }
+        );
+        try {
+          if (typeof ResizeObserver !== "undefined") {
+            const ro = new ResizeObserver(() => updateTableScrollHint(wrap));
+            ro.observe(wrap);
+            const table = wrap.querySelector("table");
+            if (table) ro.observe(table);
+          }
+        } catch (_) {}
+        updateTableScrollHint(wrap);
+      });
+      // Always re-check the main list wrap explicitly (Most opened is easy to
+      // notice; the regular list can miss the first layout pass).
+      const mainWrap =
+        document.querySelector("#mainLinksTableWrap") ||
+        document.querySelector("#tableWrap .table-chunk-wrap");
+      if (mainWrap) updateTableScrollHint(mainWrap);
+      scheduleTableScrollHintRefresh();
+      if (!tableScrollHintWired) {
+        tableScrollHintWired = true;
+        window.addEventListener("resize", () => {
+          window.requestAnimationFrame(refreshAllTableScrollHints);
+        });
+        window.addEventListener(
+          "scroll",
+          () => {
+            window.requestAnimationFrame(refreshAllTableScrollHints);
+          },
+          { passive: true }
+        );
+      }
+    }
+
     /** @param fixedClickCount if set, skips async click refresh for this row */
     function buildRowTrHtml(r, fixedClickCount, rowOpts) {
       const fro = rowOpts || {};
@@ -8421,10 +9164,11 @@
             ? '<td class="click-cell">—</td>'
             : '<td class="click-cell" data-click-url="' + escapeAttr(r.link) + '">…</td>';
       const ratingCell = ratingCellTdHtml(r.link);
+      const categoryText = canonicalCategory(r.category);
       return (
         "<tr><td>" +
         formatProviderCell(r.provider, r.github_url) +
-        '</td><td class="link-cell">' +
+        '</td><td class="link-cell"><span class="link-cell-inner">' +
         buildSaveLinkButtonHtml(r.link) +
         folderToolsHtml +
         '<a href="' +
@@ -8435,12 +9179,14 @@
         escapeAttr(r.link) +
         '">' +
         escapeHtml(r.link) +
-        "</a></td>" +
+        "</a></span></td>" +
         clickCell +
         ratingCell +
-        "<td>" +
-        escapeHtml(canonicalCategory(r.category)) +
-        "</td><td>" +
+        '<td class="link-category-cell" title="' +
+        escapeAttr(categoryText) +
+        '"><span class="link-category-inner">' +
+        escapeHtml(categoryText) +
+        "</span></td><td>" +
         formatTags(r.capability_tags) +
         "</td><td>" +
         formatTags(r.protocol_tags) +
@@ -8969,6 +9715,7 @@
         );
         reportContentLoadingProgress(90, "Building table…");
         setupTableVirtualScroll(filtered);
+        ensureTableScrollHintsWired();
         notifyEmbedHeight();
         if (shouldLoadLinkClicks()) {
           const st = tableVirtualState;
@@ -9001,6 +9748,7 @@
 
       reportContentLoadingProgress(90, "Building table…");
       setupTableInfiniteScroll(filtered, initial);
+      ensureTableScrollHintsWired();
       notifyEmbedHeight();
       if (shouldLoadLinkClicks()) {
         void refreshClickCellsForSlice(firstChunk, 0, { silent: true });
@@ -9063,6 +9811,7 @@
       const hideBtn = $("hideBlockedBtn");
       const hideUncheckedBtn = $("hideUncheckedBtn");
       const hideCdnCb = $("hideCdnLinksCb");
+      const hideGodCb = $("hideGodLinksCb");
       const settingsHideBtn = $("settingsHideBlockedBtn");
       const settingsHideUncheckedBtn = $("settingsHideUncheckedBtn");
       const settingsFilterSel = $("settingsFilterSelect");
@@ -9085,6 +9834,7 @@
         else hideUncheckedBtn.classList.remove("btn-active");
       }
       if (hideCdnCb) hideCdnCb.checked = !!hideCdnLinks;
+      if (hideGodCb) hideGodCb.checked = !!hideGodLinks;
       if (settingsHideBtn) {
         settingsHideBtn.textContent = "Hide blocked links: " + (hideBlockedBySelectedFilter ? "On" : "Off");
         if (hideBlockedBySelectedFilter) settingsHideBtn.classList.add("btn-active");
@@ -9902,6 +10652,7 @@
         btn.addEventListener("click", async () => {
           const modeAtClick = jsDelivrPickerMode;
           const out = swapJsDelivrHost(jsDelivrPickerBaseUrl, opt.host);
+          if (!(await ensureExternalProxyNotice())) return;
           try {
             localStorage.setItem(JSDELIVR_PREF_STORAGE, opt.host);
           } catch (_) {}
@@ -10180,7 +10931,6 @@
       if (/proxy connections fully operational/i.test(t)) return "notice-alert-success";
       if (/canary branch coming soon/i.test(t)) return "notice-alert-info";
       if (/link ratings back up/i.test(t)) return "notice-alert-info";
-      if (/develop for proxies with ease/i.test(t)) return "notice-alert-info";
       if (/errors with link clicks and ratings/i.test(t)) return "notice-alert-warning";
       return "";
     }
@@ -11119,6 +11869,7 @@
           hideBlockedBySelectedFilter = false;
           hideLinksWithoutLensCheck = false;
           hideCdnLinks = false;
+          hideGodLinks = false;
           updateSelectedFilterUI();
           if (moProvSel) {
             moProvSel.value = "";
@@ -11187,17 +11938,18 @@
         const summaryCloseBtn = $("summaryCloseBtn");
         if (summaryCloseBtn) summaryCloseBtn.addEventListener("click", closeSummary);
         const summaryOpenBtn = $("summaryOpenBtn");
-        if (summaryOpenBtn) summaryOpenBtn.addEventListener("click", (ev) => {
+        if (summaryOpenBtn) summaryOpenBtn.addEventListener("click", async (ev) => {
+          ev.preventDefault();
           const link = safeHttpUrl(ev.currentTarget.getAttribute("href") || "");
           if (!link) return;
-          if (!confirmMalwareAction(link, "open")) {
-            ev.preventDefault();
+          if (!confirmMalwareAction(link, "open")) return;
+          if (!(await ensureExternalProxyNotice())) return;
+          if (isJsDelivrUrl(link)) {
+            openJsDelivrPicker(link);
             return;
           }
-          if (isJsDelivrUrl(link)) {
-            ev.preventDefault();
-            openJsDelivrPicker(link);
-          }
+          void recordLinkClick(link);
+          window.open(link, "_blank", "noopener,noreferrer");
         });
         const summaryCopyBtn = $("summaryCopyBtn");
         if (summaryCopyBtn) summaryCopyBtn.addEventListener("click", async (ev) => {
@@ -11205,6 +11957,7 @@
           const link = safeHttpUrl((btn && btn.dataset && btn.dataset.link) || "");
           if (!link) return;
           if (!confirmMalwareAction(link, "copy")) return;
+          if (!(await ensureExternalProxyNotice())) return;
           if (isJsDelivrUrl(link)) {
             openJsDelivrPicker(link, "copy");
             return;
@@ -11296,6 +12049,13 @@
         onEl("hideCdnLinksCb", "change", (ev) => {
           const t = ev && ev.target;
           hideCdnLinks = !!(t && t.checked);
+          updateSelectedFilterUI();
+          scheduleRenderFromPageContext();
+          scheduleUserProfileWrite();
+        });
+        onEl("hideGodLinksCb", "change", (ev) => {
+          const t = ev && ev.target;
+          hideGodLinks = !!(t && t.checked);
           updateSelectedFilterUI();
           scheduleRenderFromPageContext();
           scheduleUserProfileWrite();
@@ -11659,6 +12419,14 @@
             if (ev.target === mobileAutoResizeBackdrop) dismissMobileAutoResizeNotice();
           });
         }
+        const externalProxyNoticeOkBtn = $("externalProxyNoticeOkBtn");
+        if (externalProxyNoticeOkBtn) {
+          externalProxyNoticeOkBtn.addEventListener("click", () => {
+            if (externalProxyNoticeOkBtn.disabled) return;
+            dismissExternalProxyNotice();
+          });
+        }
+        // Backdrop click does not dismiss — user must acknowledge with OK.
         const jsDelivrBd = $("jsDelivrBackdrop");
         if (jsDelivrBd) {
           jsDelivrBd.addEventListener("click", (ev) => {

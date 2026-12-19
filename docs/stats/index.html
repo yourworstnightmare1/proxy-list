@@ -467,6 +467,30 @@
     }
     .os-version-search-row {
       margin-top: 0.15rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem 0.65rem;
+    }
+    .os-version-search-row input[type="search"] {
+      flex: 1 1 12rem;
+      min-width: 10rem;
+    }
+    .os-version-sort-label {
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .os-version-search-row select {
+      flex: 0 1 16rem;
+      min-width: 12rem;
+      font: inherit;
+      font-size: 0.85rem;
+      padding: 0.4rem 0.5rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
     }
     .os-version-group-meta {
       color: var(--muted);
@@ -1451,8 +1475,9 @@
           <section class="card">
             <h2>OS versions</h2>
             <p class="hint">
-              Reported builds grouped by operating system. Search any version; each group lists its
-              newest reported build. Scroll inside a group to see every version.
+              Reported builds grouped by operating system. Search any version, or sort by newest /
+              oldest release or by heartbeat volume. Linux is shown as a single aggregate (no
+              per-version list).
             </p>
             <div class="provider-search-row os-version-search-row">
               <input
@@ -1462,6 +1487,13 @@
                 autocomplete="off"
                 aria-label="Search OS versions"
               />
+              <label class="os-version-sort-label" for="osVersionSortSelect">Sort</label>
+              <select id="osVersionSortSelect" aria-label="Sort OS versions">
+                <option value="newest">Newest Recorded Release</option>
+                <option value="heartbeats">Most Heartbeats</option>
+                <option value="uniques">Most Unique Heartbeats</option>
+                <option value="oldest">Oldest Recorded Release</option>
+              </select>
             </div>
             <div class="os-version-groups is-loading" id="usersOsVersionGroups" aria-busy="true">
               <section class="os-version-group" aria-hidden="true">
@@ -1670,6 +1702,6 @@
   <script src="../firebase-config.local.js"></script>
   <script src="../firebase-auth-ready.js"></script>
   <script src="../presence-client.js"></script>
-  <script src="./stats.js?v=tz-local"></script>
+  <script src="./stats.js?v=os-version-sort-1"></script>
 </body>
 </html>

@@ -268,17 +268,43 @@
       white-space: nowrap;
       font-size: 0.8rem;
       vertical-align: middle;
+      overflow: hidden;
+      overflow-wrap: normal;
+      word-break: normal;
+    }
+    .link-rating-inner {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.12rem;
+      flex-wrap: nowrap;
+      white-space: nowrap;
+      max-width: 100%;
     }
     .link-rating-cell .rating-score {
       display: inline-block;
       min-width: 1.35rem;
-      margin: 0 0.15rem;
+      margin: 0 0.1rem;
       text-align: center;
       color: var(--muted);
       font-variant-numeric: tabular-nums;
+      flex: 0 0 auto;
+    }
+    .link-category-cell {
+      white-space: nowrap;
+      overflow: hidden;
+      overflow-wrap: normal;
+      word-break: normal;
+      vertical-align: middle;
+      max-width: 0;
+    }
+    .link-category-inner {
+      display: block;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
     .rating-vote-btn {
-      padding: 0.1rem 0.32rem;
+      padding: 0.1rem 0.28rem;
       border: 1px solid var(--border);
       border-radius: 4px;
       background: #141414;
@@ -287,6 +313,7 @@
       line-height: 1.2;
       vertical-align: middle;
       color: var(--text);
+      flex: 0 0 auto;
     }
     .rating-vote-btn:disabled {
       opacity: 0.45;
@@ -859,6 +886,10 @@
         border-right: none;
         border-bottom: 1px solid var(--border);
       }
+    }
+    html[data-device="mobile"] .sidebar-actions a[href="./embed.html"],
+    html[data-form-factor="phone"] .sidebar-actions a[href="./embed.html"] {
+      display: none !important;
     }
     html[data-device="mobile"] .sidebar-column {
       position: static;
@@ -1556,12 +1587,6 @@
       font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
       font-size: 0.86em;
       line-height: 1.35;
-      display: inline-block;
-      max-width: calc(100% - 1.85rem);
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-      vertical-align: middle;
       word-break: normal;
       overflow-wrap: normal;
     }
@@ -1814,6 +1839,9 @@
     }
     .table-chunk-wrap {
       position: relative;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
       /* overflow-x alone coerces overflow-y to auto (CSS overflow), which can
          trap wheel/touch over the table. Explicit non-visible Y keeps horizontal
          scroll without a vertical scrollport fighting window scrolling. */
@@ -1821,39 +1849,157 @@
       overflow-y: hidden;
       -webkit-overflow-scrolling: touch;
     }
+    #tableWrap {
+      max-width: 100%;
+      min-width: 0;
+    }
+    .table-chunk-shell {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+    }
+    .table-scroll-hint-right {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: 2.6rem;
+      /* Vignette can span the full table; the chevron is body-parked + fixed
+         to the visible wrap rect so it cannot sit mid-list off-screen. */
+      display: block;
+      padding-right: 0.15rem;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.18s ease;
+      background: linear-gradient(
+        to right,
+        rgba(10, 10, 10, 0) 0%,
+        rgba(10, 10, 10, 0.55) 38%,
+        rgba(10, 10, 10, 0.92) 100%
+      );
+      z-index: 4;
+    }
+    html[data-theme="light"] .table-scroll-hint-right {
+      background: linear-gradient(
+        to right,
+        rgba(248, 248, 248, 0) 0%,
+        rgba(248, 248, 248, 0.55) 38%,
+        rgba(248, 248, 248, 0.94) 100%
+      );
+    }
+    .table-chunk-shell.is-scrollable-right > .table-scroll-hint-right,
+    .table-scroll-hint-right.is-fixed-visible,
+    .table-scroll-hint-right.is-body-fixed {
+      opacity: 1 !important;
+    }
+    .table-scroll-hint-right .table-scroll-hint-icon {
+      position: absolute;
+      top: 50%;
+      right: 0.25rem;
+      display: block !important;
+      width: 22px;
+      height: 36px;
+      transform: translateY(-50%);
+      color: #fff;
+      filter: drop-shadow(0 0 5px rgba(0, 0, 0, 1));
+      opacity: 1 !important;
+      visibility: visible !important;
+      pointer-events: none;
+    }
+    html[data-theme="light"] .table-scroll-hint-right .table-scroll-hint-icon {
+      color: #111;
+      filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.95));
+    }
+    html[data-theme="light"] .table-scroll-hint-right.is-body-fixed .table-scroll-hint-icon path {
+      stroke: #111;
+    }
     .table-chunk-wrap > table {
-      min-width: 52rem;
+      min-width: 56rem;
     }
     /* Keep column widths stable while the virtual list swaps rows; auto layout
-       reflowed the whole table as longer URLs/ratings entered the viewport. */
-    #mainLinksTableWrap > table {
+       reflowed the whole table as longer URLs/ratings entered the viewport.
+       Use max(100%, 56rem) so iPad/tablet portrait scrolls horizontally instead
+       of crushing fixed columns (which caused overlapping cell text). */
+    #mainLinksTableWrap > table,
+    #mostOpenedTableMount > table {
       table-layout: fixed;
-      width: 100%;
+      width: max(100%, 56rem);
+      min-width: 56rem;
     }
-    #mainLinksTableWrap th:nth-child(1) { width: 12%; }
-    #mainLinksTableWrap th:nth-child(2) { width: 26%; }
-    #mainLinksTableWrap th:nth-child(3) { width: 6%; }
-    #mainLinksTableWrap th:nth-child(4) { width: 9%; }
-    #mainLinksTableWrap th:nth-child(5) { width: 11%; }
-    #mainLinksTableWrap th:nth-child(6) { width: 13%; }
-    #mainLinksTableWrap th:nth-child(7) { width: 12%; }
-    #mainLinksTableWrap th:nth-child(8) { width: 11%; }
-    #mainLinksTableWrap td {
+    #mainLinksTableWrap th:nth-child(1),
+    #mostOpenedTableMount th:nth-child(1) { width: 13%; }
+    #mainLinksTableWrap th:nth-child(2),
+    #mostOpenedTableMount th:nth-child(2) { width: 28%; }
+    #mainLinksTableWrap th:nth-child(3),
+    #mostOpenedTableMount th:nth-child(3) { width: 6%; }
+    #mainLinksTableWrap th:nth-child(4),
+    #mostOpenedTableMount th:nth-child(4) { width: 11%; }
+    #mainLinksTableWrap th:nth-child(5),
+    #mostOpenedTableMount th:nth-child(5) { width: 10%; }
+    #mainLinksTableWrap td.link-rating-cell,
+    #mostOpenedTableMount td.link-rating-cell,
+    #mainLinksTableWrap td.link-category-cell,
+    #mostOpenedTableMount td.link-category-cell {
+      overflow: hidden;
+      overflow-wrap: normal;
+      word-break: normal;
+      white-space: nowrap;
+    }
+    #mainLinksTableWrap th:nth-child(6),
+    #mostOpenedTableMount th:nth-child(6) { width: 12%; }
+    #mainLinksTableWrap th:nth-child(7),
+    #mostOpenedTableMount th:nth-child(7) { width: 11%; }
+    #mainLinksTableWrap th:nth-child(8),
+    #mostOpenedTableMount th:nth-child(8) { width: 11%; }
+    #mainLinksTableWrap td,
+    #mostOpenedTableMount td {
+      overflow: hidden;
       overflow-wrap: break-word;
     }
-    #mainLinksTableWrap td.link-cell {
+    #mainLinksTableWrap td.link-cell,
+    #mostOpenedTableMount td.link-cell,
+    td.link-cell {
       overflow: hidden;
       max-width: 0;
       white-space: nowrap;
+      vertical-align: middle;
     }
-    #mainLinksTableWrap td.link-cell a.link-url {
-      display: inline-block;
-      max-width: calc(100% - 1.85rem);
+    .link-cell-inner {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      min-width: 0;
+      max-width: 100%;
+    }
+    .link-cell-inner .save-link-btn,
+    .link-cell-inner .folder-row-tools {
+      flex: 0 0 auto;
+    }
+    .link-cell-inner a.link-url,
+    #mainLinksTableWrap td.link-cell a.link-url,
+    #mostOpenedTableMount td.link-cell a.link-url,
+    td.link-cell a.link-url {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: block;
+      max-width: none;
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
       overflow-wrap: normal;
       word-break: normal;
+    }
+    .provider-cell-inner {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.15rem 0.4rem;
+      max-width: 100%;
+    }
+    .provider-cell-name {
+      min-width: 0;
+      overflow-wrap: anywhere;
     }
     .table-load-sentinel {
       height: 16px;
@@ -1922,6 +2068,28 @@
     }
     .summary-backdrop.random-link-backdrop {
       z-index: 37;
+    }
+    .summary-backdrop.external-proxy-notice-backdrop {
+      z-index: 38;
+    }
+    .external-proxy-notice-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      margin: 0.85rem 0 0;
+      font-size: 0.9rem;
+      line-height: 1.3;
+      cursor: pointer;
+      color: var(--muted, #9aa7b5);
+    }
+    .external-proxy-notice-check input {
+      margin-top: 0.15rem;
+      flex-shrink: 0;
+    }
+    .btn-primary:disabled,
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
     }
     .summary-backdrop.welcome-tour-backdrop {
       z-index: 40;
@@ -2008,25 +2176,120 @@
     }
     html.welcome-tour-compact .summary-backdrop.welcome-tour-backdrop.welcome-tour-backdrop--step {
       justify-content: center;
-      padding: 0.5rem;
+      padding: 0.3rem;
     }
     html.welcome-tour-compact .summary-modal.welcome-tour-modal.welcome-tour-modal--step {
-      width: min(560px, 100%);
-      max-height: 46vh;
+      width: min(400px, 90vw);
+      max-height: min(38vh, 38svh, 200px);
     }
     html.welcome-tour-compact .welcome-tour-modal--step .summary-head {
-      padding: 0.55rem 0.8rem;
+      padding: 0.35rem 0.55rem;
+      gap: 0.35rem;
+    }
+    html.welcome-tour-compact .welcome-tour-modal--step .summary-title {
+      font-size: 0.84rem;
+      line-height: 1.2;
+    }
+    html.welcome-tour-compact .welcome-tour-modal--step .welcome-tour-step-label {
+      font-size: 0.68rem;
     }
     html.welcome-tour-compact .welcome-tour-modal--step .welcome-tour-body {
-      gap: 0.55rem;
-      padding: 0.65rem 0.8rem 0.75rem;
+      gap: 0.3rem;
+      padding: 0.35rem 0.55rem 0.45rem;
+    }
+    html.welcome-tour-compact .welcome-tour-modal--step .welcome-tour-desc {
+      font-size: 0.74rem;
+      line-height: 1.3;
     }
     html.welcome-tour-compact .welcome-tour-modal--step .welcome-tour-actions {
       margin-top: 0;
+      gap: 0.3rem;
+    }
+    html.welcome-tour-compact .welcome-tour-modal--step .welcome-tour-actions .btn {
+      font-size: 0.74rem;
+      padding: 0.22rem 0.48rem;
+    }
+    html.welcome-tour-no-video .welcome-tour-video-wrap,
+    html[data-device="mobile"] .welcome-tour-video-wrap,
+    html[data-form-factor="phone"] .welcome-tour-video-wrap {
+      display: none !important;
+    }
+    /* Short landscape / phone viewports: keep the step card small enough for the spotlight. */
+    @media (max-height: 500px) {
+      .summary-modal.welcome-tour-modal.welcome-tour-modal--step {
+        width: min(300px, 78vw) !important;
+        max-height: min(96px, 22svh, 22vh) !important;
+        min-height: 0 !important;
+      }
+      .welcome-tour-modal--step .welcome-tour-video-wrap,
+      .welcome-tour-modal--step .welcome-tour-desc {
+        display: none !important;
+      }
+      .welcome-tour-modal--step .summary-head {
+        padding: 0.22rem 0.45rem !important;
+        border-bottom: none;
+      }
+      .welcome-tour-modal--step .summary-title {
+        font-size: 0.78rem !important;
+      }
+      .welcome-tour-modal--step .welcome-tour-step-label {
+        font-size: 0.65rem !important;
+      }
+      .welcome-tour-modal--step .welcome-tour-body {
+        gap: 0.2rem !important;
+        padding: 0.2rem 0.45rem 0.3rem !important;
+      }
+      .welcome-tour-modal--step .welcome-tour-actions .btn {
+        font-size: 0.68rem !important;
+        padding: 0.16rem 0.4rem !important;
+      }
+    }
+    /* Phones / mobile sizing: keep the step card small enough to leave the spotlight visible. */
+    html[data-device="mobile"] .summary-modal.welcome-tour-modal.welcome-tour-modal--step,
+    html[data-form-factor="phone"] .summary-modal.welcome-tour-modal.welcome-tour-modal--step {
+      width: min(300px, 78vw) !important;
+      max-height: min(96px, 22svh, 22vh) !important;
+      min-height: 0 !important;
+    }
+    html[data-device="mobile"] .welcome-tour-modal--step .welcome-tour-desc,
+    html[data-form-factor="phone"] .welcome-tour-modal--step .welcome-tour-desc {
+      display: none !important;
+    }
+    html[data-device="mobile"] .welcome-tour-modal--step .summary-head,
+    html[data-form-factor="phone"] .welcome-tour-modal--step .summary-head {
+      padding: 0.22rem 0.45rem !important;
+      border-bottom: none;
+    }
+    html[data-device="mobile"] .welcome-tour-modal--step .summary-title,
+    html[data-form-factor="phone"] .welcome-tour-modal--step .summary-title {
+      font-size: 0.78rem !important;
+      line-height: 1.15 !important;
+    }
+    html[data-device="mobile"] .welcome-tour-modal--step .welcome-tour-body,
+    html[data-form-factor="phone"] .welcome-tour-modal--step .welcome-tour-body {
+      gap: 0.2rem !important;
+      padding: 0.2rem 0.45rem 0.3rem !important;
+    }
+    html[data-device="mobile"] .welcome-tour-modal--step .welcome-tour-actions .btn,
+    html[data-form-factor="phone"] .welcome-tour-modal--step .welcome-tour-actions .btn {
+      font-size: 0.68rem !important;
+      padding: 0.16rem 0.4rem !important;
     }
     @media (max-height: 560px) {
       html.welcome-tour-compact .welcome-tour-modal--step .welcome-tour-video-wrap {
-        display: none;
+        display: none !important;
+      }
+      html.welcome-tour-compact .summary-modal.welcome-tour-modal.welcome-tour-modal--step {
+        width: min(360px, 88vw);
+        max-height: min(150px, 32svh, 32vh);
+      }
+      html.welcome-tour-compact .welcome-tour-modal--step .welcome-tour-desc {
+        font-size: 0.72rem;
+        line-height: 1.25;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
       }
     }
     html.welcome-tour-spotlighting .sidebar-column {
@@ -2640,6 +2903,27 @@
       overflow: hidden;
       text-overflow: ellipsis;
     }
+    /* Phones / short landscape: keep Quick Search on the left so it does not
+       collide with the link-check countdown + Back to top cluster on the right. */
+    @media (max-width: 900px), (max-height: 520px) {
+      .quick-search-palette-hint {
+        left: 0.65rem;
+        right: auto;
+        transform: none;
+        max-width: min(14.5rem, calc(100vw - 12rem));
+        bottom: 0.75rem;
+        padding: 0.35rem 0.75rem;
+        font-size: 0.72rem;
+      }
+    }
+    html[data-device="mobile"] .quick-search-palette-hint,
+    html[data-form-factor="phone"] .quick-search-palette-hint {
+      left: 0.55rem;
+      right: auto;
+      transform: none;
+      max-width: min(14.25rem, calc(100vw - 11.5rem));
+      bottom: 0.7rem;
+    }
     .quick-search-palette-hint kbd {
       display: inline-flex;
       align-items: center;
@@ -2976,6 +3260,68 @@
       background: var(--bg);
       color: var(--text);
     }
+    .settings-sysinfo {
+      margin: 0.35rem 0 0;
+      padding: 0.55rem 0.65rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      font-size: 0.78rem;
+      line-height: 1.35;
+    }
+    .settings-sysinfo > div {
+      display: grid;
+      grid-template-columns: 7.5rem minmax(0, 1fr);
+      gap: 0.35rem 0.65rem;
+      align-items: start;
+    }
+    .settings-sysinfo dt {
+      margin: 0;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .settings-sysinfo dd {
+      margin: 0;
+      color: var(--text);
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.74rem;
+    }
+    /* Small phones: emphasize the control value; quiet the helper copy. */
+    @media (max-width: 900px) and (max-height: 500px), (max-width: 700px) {
+      .settings-field label,
+      .settings-field .settings-label {
+        font-size: 0.98rem;
+      }
+      .settings-field .settings-desc {
+        font-size: 0.72rem;
+        line-height: 1.3;
+      }
+      .settings-field select {
+        font-size: 1rem;
+        padding: 0.5rem 0.6rem;
+      }
+    }
+    html[data-device="mobile"] .settings-field label,
+    html[data-device="mobile"] .settings-field .settings-label,
+    html[data-form-factor="phone"] .settings-field label,
+    html[data-form-factor="phone"] .settings-field .settings-label {
+      font-size: 0.98rem;
+    }
+    html[data-device="mobile"] .settings-field .settings-desc,
+    html[data-form-factor="phone"] .settings-field .settings-desc {
+      font-size: 0.72rem;
+      line-height: 1.3;
+    }
+    html[data-device="mobile"] .settings-field select,
+    html[data-form-factor="phone"] .settings-field select {
+      font-size: 1rem;
+      padding: 0.5rem 0.6rem;
+    }
     .date-format-row {
       display: flex;
       align-items: center;
@@ -3112,7 +3458,10 @@
       max-width: 28ch;
       line-height: 1.5;
     }
-    @media (orientation: portrait) {
+    /* Portrait landscape-gate: phone-sized viewports only.
+       Tablets in portrait are typically ≥600px CSS wide (iPad mini+), so they
+       stay usable upright even if UA form-factor detection is wrong/stale. */
+    @media (orientation: portrait) and (max-width: 599px) {
       html[data-device="mobile"] .orientation-warning { display: flex; }
       html[data-device="mobile"] body.orientation-locked {
         overflow: hidden;
@@ -3120,6 +3469,18 @@
       }
       html[data-device="mobile"] body.orientation-locked > :not(.orientation-warning) {
         display: none !important;
+      }
+    }
+    html[data-form-factor="tablet"] .orientation-warning,
+    html[data-form-factor="desktop"] .orientation-warning {
+      display: none !important;
+    }
+    /* Tablets / wide portrait: never show the rotate gate (UA-independent). */
+    @media (min-width: 600px) {
+      .orientation-warning { display: none !important; }
+      body.orientation-locked {
+        overflow: auto;
+        height: auto;
       }
     }
     /* Embedded in another site (?embed=1) */

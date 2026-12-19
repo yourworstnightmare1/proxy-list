@@ -47,6 +47,7 @@
     clickYearly: null,
     usersSpan: "7d",
     osVersionQuery: "",
+    osVersionSort: "newest",
     providerLinksSpan: "all",
     providerOpensSpan: "1m",
     providerOpensSeries: null,
@@ -3220,20 +3221,38 @@
     return ver.indexOf(q) !== -1 || raw.indexOf(q) !== -1 || family.indexOf(q) !== -1;
   }
 
+  function rerenderOsVersionGroups() {
+    var totals = (state.presenceOs && state.presenceOs.totals) || [];
+    var uniqueSum = 0;
+    totals.forEach(function (row) {
+      uniqueSum += osRowCount(row);
+    });
+    renderOsVersionGroups(totals, uniqueSum);
+  }
+
   function wireOsVersionSearch() {
     var input = $("osVersionSearch");
-    if (!input || input.dataset.wired === "1") return;
-    input.dataset.wired = "1";
-    if (state.osVersionQuery) input.value = state.osVersionQuery;
-    input.addEventListener("input", function () {
-      state.osVersionQuery = String(input.value || "");
-      var totals = (state.presenceOs && state.presenceOs.totals) || [];
-      var uniqueSum = 0;
-      totals.forEach(function (row) {
-        uniqueSum += osRowCount(row);
+    if (input && input.dataset.wired !== "1") {
+      input.dataset.wired = "1";
+      if (state.osVersionQuery) input.value = state.osVersionQuery;
+      input.addEventListener("input", function () {
+        state.osVersionQuery = String(input.value || "");
+        rerenderOsVersionGroups();
       });
-      renderOsVersionGroups(totals, uniqueSum);
-    });
+    }
+    var sortSel = $("osVersionSortSelect");
+    if (sortSel && sortSel.dataset.wired !== "1") {
+      sortSel.dataset.wired = "1";
+      if (state.osVersionSort) sortSel.value = state.osVersionSort;
+      sortSel.addEventListener("change", function () {
+        var v = String(sortSel.value || "newest");
+        if (v !== "newest" && v !== "oldest" && v !== "heartbeats" && v !== "uniques") {
+          v = "newest";
+        }
+        state.osVersionSort = v;
+        rerenderOsVersionGroups();
+      });
+    }
   }
 
   async function loadPresenceOs() {
@@ -3358,6 +3377,42 @@
     return av.localeCompare(bv, undefined, { numeric: true, sensitivity: "base" });
   }
 
+  function compareOsVersionsBySort(a, b, mode) {
+    var sort = String(mode || "newest");
+    var av = String((a && a.osVersion) || "");
+    var bv = String((b && b.osVersion) || "");
+    var au = isUnknownOsVersion(av);
+    var bu = isUnknownOsVersion(bv);
+    if (sort === "heartbeats") {
+      var ah = Number(a && a.heartbeats) || 0;
+      var bh = Number(b && b.heartbeats) || 0;
+      if (bh !== ah) return bh - ah;
+      return compareOsVersions(a, b);
+    }
+    if (sort === "uniques") {
+      var aq = Number(a && a.uniqueVisitors) || 0;
+      var bq = Number(b && b.uniqueVisitors) || 0;
+      if (bq !== aq) return bq - aq;
+      return compareOsVersions(a, b);
+    }
+    // newest / oldest — unknown versions always last
+    if (au && bu) return 0;
+    if (au) return 1;
+    if (bu) return -1;
+    var cmp = String(av).localeCompare(String(bv), undefined, { numeric: true, sensitivity: "base" });
+    return sort === "oldest" ? cmp : -cmp;
+  }
+
+  function linuxGroupMatchesQuery(group, query) {
+    var q = String(query || "")
+      .trim()
+      .toLowerCase();
+    if (!q) return true;
+    return osFamilyLabel(group && group.os)
+      .toLowerCase()
+      .indexOf(q) !== -1;
+  }
+
   function renderOsVersionGroups(totals, uniqueSum) {
     var wrap = $("usersOsVersionGroups");
     if (!wrap) return;
@@ -3393,16 +3448,36 @@
       return;
     }
     var query = state.osVersionQuery || "";
+    var sortMode = state.osVersionSort || "newest";
     var visible = ordered
       .map(function (group) {
-        var rows = group.rows.slice().sort(compareOsVersions);
+        if (String(group.os) === "linux") {
+          return {
+            group: group,
+            rows: [],
+            matched: [],
+            latest: "",
+            aggregateOnly: true,
+            show: linuxGroupMatchesQuery(group, query),
+          };
+        }
+        var rows = group.rows.slice().sort(function (a, b) {
+          return compareOsVersionsBySort(a, b, sortMode);
+        });
         var matched = rows.filter(function (row) {
           return osVersionMatchesQuery(row, group.os, query);
         });
-        return { group: group, rows: rows, matched: matched, latest: latestOsVersion(group.os, group.rows) };
+        return {
+          group: group,
+          rows: rows,
+          matched: matched,
+          latest: latestOsVersion(group.os, group.rows),
+          aggregateOnly: false,
+          show: matched.length > 0,
+        };
       })
       .filter(function (item) {
-        return item.matched.length > 0;
+        return !!item.show;
       });
     if (!visible.length) {
       wrap.innerHTML =
@@ -3414,10 +3489,53 @@
         var group = item.group;
         var rows = item.matched;
         var latest = item.latest;
+        var isLinux = !!item.aggregateOnly;
         var versionWord = group.rows.length === 1 ? "version" : "versions";
-        var versionMeta = query.trim()
-          ? formatInt(rows.length) + " of " + formatInt(group.rows.length) + " " + versionWord
-          : formatInt(group.rows.length) + " " + versionWord;
+        var metaHtml = isLinux
+          ? '<span class="num">' +
+            formatInt(group.uniqueVisitors) +
+            " users</span>" +
+            '<span class="num">' +
+            formatInt(group.heartbeats) +
+            " heartbeats</span>" +
+            '<span class="num">' +
+            formatInt(group.uniqueVisitors) +
+            " unique</span>" +
+            '<span class="num">' +
+            formatSharePct(group.count, uniqueSum) +
+            " of total</span>"
+          : "<span>" +
+            (query.trim()
+              ? formatInt(rows.length) + " of " + formatInt(group.rows.length) + " " + versionWord
+              : formatInt(group.rows.length) + " " + versionWord) +
+            "</span>" +
+            '<span class="num">' +
+            formatInt(group.uniqueVisitors) +
+            " users</span>" +
+            '<span class="num">' +
+            formatSharePct(group.count, uniqueSum) +
+            "</span>";
+        var listHtml = isLinux
+          ? ""
+          : '<div class="os-version-group-list" tabindex="0">' +
+            '<table><thead><tr><th>Version</th><th class="num">Uniques</th><th class="num">Heartbeats</th><th class="num">Share</th></tr></thead><tbody>' +
+            rows
+              .map(function (row) {
+                var n = osRowCount(row);
+                return (
+                  "<tr><td>" +
+                  escapeHtml(osVersionLabel(row.osVersion)) +
+                  '</td><td class="num">' +
+                  formatInt(row.uniqueVisitors) +
+                  '</td><td class="num">' +
+                  formatInt(row.heartbeats) +
+                  '</td><td class="num">' +
+                  formatSharePct(n, uniqueSum) +
+                  "</td></tr>"
+                );
+              })
+              .join("") +
+            "</tbody></table></div>";
         return (
           '<section class="os-version-group">' +
           '<div class="os-version-group-head">' +
@@ -3429,40 +3547,15 @@
           '<span class="os-version-group-name">' +
           escapeHtml(osFamilyLabel(group.os)) +
           "</span>" +
-          (latest
+          (!isLinux && latest
             ? '<span class="os-version-group-latest">Latest ' + escapeHtml(latest) + "</span>"
             : "") +
           "</span></span>" +
           '<span class="os-version-group-meta">' +
-          "<span>" +
-          versionMeta +
-          "</span>" +
-          '<span class="num">' +
-          formatInt(group.uniqueVisitors) +
-          " users</span>" +
-          '<span class="num">' +
-          formatSharePct(group.count, uniqueSum) +
-          "</span>" +
+          metaHtml +
           "</span></div>" +
-          '<div class="os-version-group-list" tabindex="0">' +
-          '<table><thead><tr><th>Version</th><th class="num">Uniques</th><th class="num">Heartbeats</th><th class="num">Share</th></tr></thead><tbody>' +
-          rows
-            .map(function (row) {
-              var n = osRowCount(row);
-              return (
-                "<tr><td>" +
-                escapeHtml(osVersionLabel(row.osVersion)) +
-                '</td><td class="num">' +
-                formatInt(row.uniqueVisitors) +
-                '</td><td class="num">' +
-                formatInt(row.heartbeats) +
-                '</td><td class="num">' +
-                formatSharePct(n, uniqueSum) +
-                "</td></tr>"
-              );
-            })
-            .join("") +
-          "</tbody></table></div></section>"
+          listHtml +
+          "</section>"
         );
       })
       .join("");

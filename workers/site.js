@@ -73,6 +73,7 @@
  *   GET  /api/github/extras
  *
  * When SITE_OFFLINE=1, non-admins only reach the offline page + login/auth paths.
+ * (Requires assets.run_worker_first=true while offline so static files are gated too.)
  *
  * /__/auth/* and /__/firebase/* → reverse-proxy to the Firebase Auth helper host
  *   so signInWithRedirect works when authDomain is this Worker origin (avoids
@@ -217,7 +218,7 @@ export default {
       return cors(new Response(null, { status: 204 }));
     }
     if (url.pathname === "/api/click-stats/daily" && (request.method === "GET" || request.method === "POST")) {
-      return handleClickStatsDaily(request, env);
+      return handleClickStatsDaily(request, env, ctx);
     }
     if (url.pathname === "/api/click-stats/daily" && request.method === "OPTIONS") {
       return cors(new Response(null, { status: 204 }));
@@ -1177,10 +1178,12 @@ async function d1DailyCountsForHashes(env, lookback, hashes) {
   for (let i = 0; i < hashes.length; i += 80) {
     const chunk = hashes.slice(i, i + 80);
     const placeholders = chunk.map(() => "?").join(",");
+    // Filter by hash first so migration 0006 (hash, date) index can seek per hash
+    // instead of scanning every row in the date window.
     const rows = await env.DB.prepare(
-      `SELECT date, hash, count FROM click_daily WHERE date >= ? AND hash IN (${placeholders})`
+      `SELECT date, hash, count FROM click_daily WHERE hash IN (${placeholders}) AND date >= ?`
     )
-      .bind(ids[0], ...chunk)
+      .bind(...chunk, ids[0])
       .all();
     for (const row of (rows && rows.results) || []) {
       const date = String(row.date);
@@ -1381,7 +1384,19 @@ async function mergeClickDailyCountsWithFirestore(env, days, hashes) {
   });
 }
 
-async function handleClickStatsDaily(request, env) {
+const CLICK_DAILY_HASHES_CACHE_TTL_SEC = 600;
+
+/**
+ * Edge cache key for POST /api/click-stats/daily with a hash list. The stats page
+ * re-posts the same hash set on every chart refresh; without this each repeat
+ * re-reads click_daily from D1 (counts against the free-tier row-read quota).
+ */
+async function clickDailyHashesCacheRequest(lookback, hashes) {
+  const digest = await sha256Hex(`${lookback}|${[...hashes].sort().join(",")}`);
+  return new Request(`https://click-stats.proxy-list.internal/daily-hashes/${digest}`);
+}
+
+async function handleClickStatsDaily(request, env, ctx) {
   if (!preferD1Stats(env)) {
     return json({ ok: true, via: "none", days: [] });
   }
@@ -1407,13 +1422,28 @@ async function handleClickStatsDaily(request, env) {
   }
   try {
     if (hashes.length) {
+      const cacheReq = await clickDailyHashesCacheRequest(lookback, hashes);
+      const cached = await caches.default.match(cacheReq);
+      if (cached) return cached;
+
       let days = await d1DailyCountsForHashes(env, lookback, hashes);
       try {
         days = await mergeClickDailyCountsWithFirestore(env, days, hashes);
       } catch (err) {
         console.error("click_stats_daily_fs_merge_failed", err);
       }
-      return json({ ok: true, via: "d1", days });
+      const out = cors(
+        new Response(JSON.stringify({ ok: true, via: "d1", days }), {
+          headers: {
+            "Content-Type": "application/json; charset=utf-8",
+            "Cache-Control": `public, max-age=${CLICK_DAILY_HASHES_CACHE_TTL_SEC}`,
+          },
+        })
+      );
+      const put = caches.default.put(cacheReq, out.clone());
+      if (ctx && typeof ctx.waitUntil === "function") ctx.waitUntil(put);
+      else await put;
+      return out;
     }
     let days = await d1DailyTotals(env, lookback);
     try {

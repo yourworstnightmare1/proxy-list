@@ -138,7 +138,8 @@
       max-width: 28ch;
       line-height: 1.5;
     }
-    @media (max-width: 768px) and (orientation: portrait) {
+    /* Phone-sized portrait only — tablets (typically ≥600px CSS width) stay usable upright. */
+    @media (max-width: 599px) and (orientation: portrait) {
       .orientation-warning { display: flex; }
       body.orientation-locked {
         overflow: hidden;

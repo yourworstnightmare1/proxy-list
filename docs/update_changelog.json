@@ -2,6 +2,12 @@
   "_note": "Archived site update notices. Regenerate history with: python3 scripts/build_update_changelog.py",
   "entries": [
     {
+      "version": "v9.2",
+      "revision": "r325",
+      "released": "December 18, 2026",
+      "update_notice": "### New\n- Added nearly 3000 links and hopefully getting around to redoing filter data for all links\n- Optimized Cloudflare to try to prevent statistics data from breaking\n- Optimized UI for small screens and mobile devices to make the site better to use\n- Added fallback for when main API fails\n- Improved \"Hide CDN Links\" filtering\n- Added \"Hide God Links\" which hides low-detection links from the list"
+    },
+    {
       "version": "v9.1",
       "revision": "r324",
       "released": "December 06, 2026",
