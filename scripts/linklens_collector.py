@@ -42,6 +42,12 @@ TIMED_OUT_LINE_RE = re.compile(
     r"(?:⏱️\s*)?(?:timed\s*out|timeout|warning)\s*$",
     re.IGNORECASE,
 )
+# gn-math error lines, e.g. **Qustodio** Error - ⚠️ report to breadbb
+ERROR_WARNING_LINE_RE = re.compile(
+    r"^\s*(?:\*\*)?(?:[^\w\s]+\s*)?([^*()\n]+?)(?:\*\*)?(?:\s*\((.*?)\))?\s*"
+    r"(?:error\b.*|(?:⚠️|⚠).*)\s*$",
+    re.IGNORECASE,
+)
 IBOSS_PROVIDER_RE = re.compile(r"^\s*iboss\s*$", re.IGNORECASE)
 
 
@@ -281,6 +287,21 @@ def parse_provider_lines(text: str) -> tuple[list[dict[str, str]], dict[str, int
                     "icon": "⚠️",
                 }
             )
+            continue
+        err = ERROR_WARNING_LINE_RE.match(line)
+        if err:
+            name = clean_field(err.group(1))
+            category = clean_field(err.group(2) or "Unknown")
+            if name:
+                summary["warning"] += 1
+                providers.append(
+                    {
+                        "provider": name,
+                        "category": category,
+                        "status": "warning",
+                        "icon": "⚠️",
+                    }
+                )
     return providers, summary
 
 
@@ -334,6 +355,7 @@ def reparse_linklens_from_raw_excerpts(path: Path) -> tuple[int, int]:
         providers, summary = parse_provider_lines(raw)
         if not providers:
             continue
+        providers, summary = finalize_providers(str(entry.get("domain") or ""), providers)
         total = summary["blocked"] + summary["unblocked"] + summary["warning"]
         entry["providers"] = providers
         entry["summary"] = {**summary, "total": total}
