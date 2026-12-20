@@ -1,8 +1,16 @@
 {
-  "checked_at": "2026-12-20T16:46:11Z",
-  "checked_at_display": "2026-12-20 16:46 UTC",
+  "checked_at": "2026-12-20T21:03:47Z",
+  "checked_at_display": "2026-12-20 21:03 UTC",
   "added_count": 0,
-  "removed_count": 0,
+  "removed_count": 7,
   "added_links": [],
-  "removed_links": []
+  "removed_links": [
+    "https://fl.casaskrater.cl",
+    "https://solver.zubex.net",
+    "https://zip.xzolx.org",
+    "https://flver.calebx.org",
+    "https://juice.evadulce.com",
+    "https://spare.tridecap.cl",
+    "https://flver.myk.sh"
+  ]
 }
