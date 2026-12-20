@@ -3,8 +3,8 @@
   "entries": [
     {
       "version": "v9.2.1",
-      "revision": "r325",
-      "released": "December 18, 2026",
+      "revision": "r326",
+      "released": "December 20, 2026",
       "update_notice": "### Fixed\n- Fixed a bug that caused contributed links to not submit when approved through the admin panel"
     },
     {
