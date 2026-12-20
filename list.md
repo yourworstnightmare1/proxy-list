@@ -1,7 +1,7 @@
 # Proxy List
 > [!NOTE]
 > v9.2.1 | Released: December 18, 2026
-> r327 | Last Updated: December 20, 2026
+> r328 | Last Updated: December 20, 2026
 > Total onsite links: 20930 (18952 sorted + 1978 unsorted)\
 > https://yourworstnightmare1.github.io/proxy-list/
 <br>
@@ -15678,7 +15678,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://s3.dualstack.us-east-1.amazonaws.com/bullpxbklol/index.html | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://bullpxbklol.s3.amazonaws.com/logo.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://s3.us-east-1.amazonaws.com/bullpxbklol/logo.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://bull.education.drbijaytamang.com.np | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 
 # 🪐 Galaxy
 > [!NOTE]
