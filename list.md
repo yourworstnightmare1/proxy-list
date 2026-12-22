@@ -56,7 +56,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | captcha | Scramjet | 63 |
+> | Proxy/Games | captcha | Scramjet | 71 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -136,7 +136,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | GDB:gn-math | N/A | 206 |
+> | Games | GDB:gn-math | N/A | 2081 |
 
 > [!IMPORTANT]
 > if the link loads a page saying "user gn-math is blocked" or no games appear on screen, you are using an old version of gn-math that no longer works, please use another link. i also recommend reporting this on our GitHub issues page to prevent other users from running into this issue -> https://github.com/yourworstnightmare1/proxy-list/issues
@@ -2229,7 +2229,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | captcha, GDB:frogies-arcade | Ultraviolet | 25 |
+> | Proxy/Games | captcha, GDB:frogies-arcade | Ultraviolet | 83 |
 
 > [!IMPORTANT]
 > on some networks, the proxy will load a white screen or an ultraviolet error page, if this happens try using another link as that is known to fix this issue
@@ -2463,7 +2463,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | epoxy, libcurl, GDB:gn-math | Scramjet, Ultraviolet, Eclipse | 8 |
+> | Proxy/Games | epoxy, libcurl, GDB:gn-math | Scramjet, Ultraviolet, Eclipse | 55 |
 
 > [!IMPORTANT]
 > Nebulo does not have CAPTCHA support. Websites that require human verification (like YouTube) will not work or display properly.
@@ -2530,7 +2530,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | epoxy, libcurl, wisp, GDB:space | Scramjet, Ultraviolet | 18 |
+> | Proxy/Games | epoxy, libcurl, wisp, GDB:space | Scramjet, Ultraviolet | 22 |
 
 > [!IMPORTANT]
 > some space links have a similar problem like daydream where it will be very slow for some reason. if you are on a link and nothing loads or loads very slowly, try another link and make sure that if it is a jsdelivr domain, you choose the fastest option based on your location.
@@ -2564,7 +2564,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:luminsdk | Scramjet, Ultraviolet | 443 |
+> | Proxy/Games | GDB:luminsdk | Scramjet, Ultraviolet | 639 |
 > [!IMPORTANT]
 > site has a bunch of ad popup windows, you can close these. it's recommended you use uBlock Origin to view this site without those popups
 
@@ -3214,7 +3214,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:truffled | Scramjet | 243 |
+> | Proxy/Games | GDB:truffled | Scramjet | 334 |
 
 > [!IMPORTANT]
 > when visiting truffled on a google script (script.google.com) domain, the proxy likely won't work. most games are unaffected
@@ -3573,7 +3573,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | wisp, GDB:dogeub | Scramjet, Ultraviolet | 140 |
+> | Proxy/Games | wisp, GDB:dogeub | Scramjet, Ultraviolet | 238 |
 
 > [!IMPORTANT]
 > when visiting dogeub on a google script (script.google.com) domain, the proxy won't load and if it does it's just a white screen. most games are unaffected
@@ -3823,7 +3823,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | wisp, GDB:lucide | Scramjet, Ultraviolet | 19 |
+> | Proxy/Games | wisp, GDB:lucide | Scramjet, Ultraviolet | 26 |
 
 > [!IMPORTANT]
 > Lunar does not have CAPTCHA support. Websites that require human verification (like YouTube) will not work or display properly.
@@ -3988,7 +3988,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:petezah | Scramjet | 21 |
+> | Proxy/Games | GDB:petezah | Scramjet | 88 |
 
 > [!IMPORTANT]
 > PetZah does not have CAPTCHA support. Websites that require human verification (like YouTube) will not work or display properly.
@@ -4504,7 +4504,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | captcha, tab-cloak, GDB:gn-math, GDB:duckmath | - | 77 |
+> | Proxy/Games | captcha, tab-cloak, GDB:gn-math, GDB:duckmath | - | 163 |
 
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
@@ -4716,7 +4716,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:gn-math, GDB:Seraph | unknown | 49 |
+> | Proxy/Games | GDB:gn-math, GDB:Seraph | unknown | 63 |
 
 > [!IMPORTANT]
 > StudyHub does not have CAPTCHA support. Websites that require human verification (like YouTube) will not work or display properly.
@@ -4791,7 +4791,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy | tab-cloak, panic | Ultraviolet, Rammerhead | 24 |
+> | Proxy | tab-cloak, panic | Ultraviolet, Rammerhead | 28 |
 > [!IMPORTANT]
 > if you were looking for ford links, ford no longer exists and all of its links are now strawberri links
 
@@ -4830,7 +4830,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | unknown | unknown | 5 |
+> | Proxy/Games | unknown | unknown | 7 |
 
 > [!IMPORTANT]
 > for some reason the developers put a 4 tab limit on free users (3 if you have adblock, 8+ if you pay). if you need multitasking use another proxy
@@ -4857,7 +4857,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:utopia | Ultraviolet | 16 |
+> | Proxy/Games | GDB:utopia | Ultraviolet | 20 |
 > [!IMPORTANT]
 > this site uses highly detectable domains, very likely all of these are blocked for you
 
@@ -4888,7 +4888,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | captcha, GDB:lucide | Scramjet | 166 |
+> | Proxy/Games | captcha, GDB:lucide | Scramjet | 179 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -5137,7 +5137,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | GDB:gn-math | N/A | 90 |
+> | Games | GDB:gn-math | N/A | 363 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -5509,7 +5509,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:gn-math, GDB:elite-games, GDB:ultimate-game-stash, GDB:Seraph, GDB:chicken-kings-vault | unknown | 66 |
+> | Proxy/Games | GDB:gn-math, GDB:elite-games, GDB:ultimate-game-stash, GDB:Seraph, GDB:chicken-kings-vault | unknown | 67 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -5585,7 +5585,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | tab-cloak, GDB:noahs-tutoring | N/A | 126 |
+> | Games | tab-cloak, GDB:noahs-tutoring | N/A | 127 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -5732,7 +5732,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | captcha, GDB:duckmath, GDB:totally-science | N/A | 993 |
+> | Games | captcha, GDB:duckmath, GDB:totally-science | N/A | 1038 |
 
 > [!IMPORTANT]
 > if you are prompted to download an svg/html file, download it as it contains the website since this site mainly uses singlefile over individual domains for distribution
@@ -6794,7 +6794,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | unknown | unknown | 80 |
+> | Proxy/Games | unknown | unknown | 970 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -7795,7 +7795,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | unknown | unknown | 79 |
+> | Proxy/Games | unknown | unknown | 171 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -8019,7 +8019,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | wisp, epoxy, libcurl | Scramjet, Tor | 394 |
+> | Proxy/Games | wisp, epoxy, libcurl | Scramjet, Tor | 495 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://interesting-articles.pages.dev | 5/22/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -8522,7 +8522,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | - | Eclipse | 1 |
+> | Proxy/Games | - | Eclipse | 4 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -8537,7 +8537,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | wisp, epoxy, libcurl, user-agent | Unknown | 953 |
+> | Proxy/Games | wisp, epoxy, libcurl, user-agent | Unknown | 1058 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://cdn.esm.sh/gh/samhines6969-dotcom/ada/here9.html | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -9874,7 +9874,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | Unknown | Scramjet, Ultraviolet | 20 |
+> | Proxy/Games | Unknown | Scramjet, Ultraviolet | 25 |
 > [!IMPORTANT]
 > proxies dont work
 
@@ -9910,7 +9910,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | GDB:gn-math, GDB:unblockedzone, GDB:noahs-tutoring, GDB:luminsdk, GDB:ultimate-game-stash, GDB:elite-games, GDB:Seraph, GDB:chicken-kings-vault | N/A | 359 |
+> | Games | GDB:gn-math, GDB:unblockedzone, GDB:noahs-tutoring, GDB:luminsdk, GDB:ultimate-game-stash, GDB:elite-games, GDB:Seraph, GDB:chicken-kings-vault | N/A | 447 |
 > [!IMPORTANT]
 > if you see a block screen it's likely fake, wait a few seconds and it will disappear
 
@@ -10368,7 +10368,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | epoxy, bare, tab-cloak, panic, captcha | Ultraviolet, Scramjet | 19 |
+> | Proxy/Games | epoxy, bare, tab-cloak, panic, captcha | Ultraviolet, Scramjet | 22 |
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
@@ -10399,7 +10399,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | libcurl, epoxy | Scramjet | 1407 |
+> | Proxy/Games | libcurl, epoxy | Scramjet | 1744 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://catclass.brtk.eu | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12151,7 +12151,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | tab-cloak, GDB:gn-math | Scramjet, Ultraviolet, Tor | 61 |
+> | Proxy/Games | tab-cloak, GDB:gn-math | Scramjet, Ultraviolet, Tor | 195 |
 > [!IMPORTANT]
 > site has fake nasa popup, wait a few seconds and it should disappear
 >
@@ -12359,7 +12359,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy | wisp | Unknown | 3 |
+> | Proxy | wisp | Unknown | 7 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://script.google.com/macros/s/AKfycbyBpXVWW5SVdx91Ve2LniAMUx6raXMpGq8jK5nmeomRkbGRmfaVVl78ytbt2mocu3oszQ/exec | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12374,7 +12374,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | - | N/A | 31 |
+> | Games | - | N/A | 85 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://cdn.imageurlgenerator.com/uploads/ca803644-49df-4030-81fc-6fe1748033c6.svg | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12467,7 +12467,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | tab-cloak, panic | Scramjet, Ultraviolet | 2 |
+> | Proxy/Games | tab-cloak, panic | Scramjet, Ultraviolet | 62 |
 > [!IMPORTANT]
 > popups and ads in the bottom left
 
@@ -12540,7 +12540,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | N/A | N/A | 1 |
+> | Games | N/A | N/A | 6 |
 > [!IMPORTANT]
 > This section has not been fully categorized or checked for protocol(s) and capabilities. Submitter note: mainly games.
 
@@ -12557,7 +12557,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | epoxy, libcurl, bare, tab-cloak, captcha, GDB:petezah | Scramjet | 1 |
+> | Proxy/Games | epoxy, libcurl, bare, tab-cloak, captcha, GDB:petezah | Scramjet | 5 |
 > [!IMPORTANT]
 > This section has not been fully categorized or checked for protocol(s) and capabilities.
 
@@ -12709,7 +12709,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | tab-cloak, panic, epoxy, libcurl | Scramjet, Ultraviolet | 21 |
+> | Proxy/Games | tab-cloak, panic, epoxy, libcurl | Scramjet, Ultraviolet | 22 |
 > [!IMPORTANT]
 > has popups, cursor is also laggy
 
@@ -12742,7 +12742,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | panic, tab-cloak | Scramjet, Ultraviolet | 2 |
+> | Proxy/Games | panic, tab-cloak | Scramjet, Ultraviolet | 23 |
 > [!IMPORTANT]
 > you may get taken to a google docs homepage, this is fake. stay on the site and do not click anything until you get taken to the actual site with the games
 >
@@ -12778,7 +12778,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | - | - | 270 |
+> | Proxy/Games | - | - | 344 |
 > [!IMPORTANT]
 > proxy is slow + links suck and are blocked instantly
 
@@ -13271,7 +13271,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | tab-cloak, captcha | N/A | 49 |
+> | Games | tab-cloak, captcha | N/A | 51 |
 > [!IMPORTANT]
 > if you closed the initial tab cloak message, you can always enable tab cloak again by clicking the text under the "open games" button on the homepage
 >
@@ -13362,7 +13362,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy | libcurl, tab-cloak | - | 10 |
+> | Proxy | libcurl, tab-cloak | - | 11 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -13384,7 +13384,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | bare | Ultraviolet | 91 |
+> | Proxy/Games | bare | Ultraviolet | 803 |
 > [!IMPORTANT]
 > probably wont load anything when you click unblock
 
@@ -15391,7 +15391,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy | tab-cloak | Scramjet | 67 |
+> | Proxy | tab-cloak | Scramjet | 87 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -15489,7 +15489,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | tab-cloak, panic, GDB:luminsdk | - | 132 |
+> | Proxy/Games | tab-cloak, panic, GDB:luminsdk | - | 138 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -15638,7 +15638,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | epoxy, libcurl, bare, GDB:selenite | Scramjet, Ultraviolet | 50 |
+> | Proxy/Games | epoxy, libcurl, bare, GDB:selenite | Scramjet, Ultraviolet | 128 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -15900,7 +15900,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | captcha, tab-cloak, GDB:selenite | - | 242 |
+> | Proxy/Games | captcha, tab-cloak, GDB:selenite | - | 442 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -16353,7 +16353,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy | tab-cloak | - | 78 |
+> | Proxy | tab-cloak | - | 497 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -16873,7 +16873,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | captcha, tab-cloak, GDB:gn-math | - | 116 |
+> | Proxy/Games | captcha, tab-cloak, GDB:gn-math | - | 135 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -17019,7 +17019,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | tab-cloak, GDB:gn-math, GDB:truffled | N/A | 473 |
+> | Games | tab-cloak, GDB:gn-math, GDB:truffled | N/A | 477 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -17731,7 +17731,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | GDB:zane | N/A | 76 |
+> | Games | GDB:zane | N/A | 77 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -17949,7 +17949,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | - | - | 67 |
+> | pending | - | - | 259 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -18287,7 +18287,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | - | - | 70 |
+> | pending | - | - | 125 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -18468,7 +18468,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | - | - | 1 |
+> | pending | - | - | 4 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -18515,7 +18515,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | - | - | 126 |
+> | pending | - | - | 220 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -18746,7 +18746,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | - | - | 15 |
+> | pending | - | - | 21 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -18873,7 +18873,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | pending | pending | 47 |
+> | pending | pending | pending | 51 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -18935,7 +18935,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | pending | pending | 4 |
+> | pending | pending | pending | 28 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -18974,7 +18974,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | pending | pending | 11 |
+> | pending | pending | pending | 39 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -19158,3 +19158,102 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | - | - | - | - | - | - |
 | | https://websitebuildertutorials.org/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://site.i18n.digital/ | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+
+# ⚽️ c00lkiddtech
+> [!NOTE]
+> | Category | Capabilities | Protocol(s) | Links |
+> | - | - | - | - |
+> | pending | N/A | N/A | 5 |
+
+> [!IMPORTANT]
+> This section has not been fully categorized or checked for protocol(s) and capabilities. Submitter note: proxy sometimes breaks, but mostly overall good in general
+
+| Locked | Link | Found Date | Username | Password | Contributor |
+| - | - | - | - | - | - |
+|  | https://learning-hub.getyourchildtoread.online/ | 10/11/2026 | N/A | N/A | c00lkiddtech
+|  | https://bobby-hung-comparative-ram.trycloudflare.com/ | 10/11/2026 | N/A | N/A | c00lkiddtech
+|  | https://c00lkiddtech.live | 10/11/2026 | N/A | N/A | c00lkiddtech
+|  | https://learninghub.studypath.academy/ | 10/11/2026 | N/A | N/A | c00lkiddtech
+|  | https://edu-is-possible.learningisfun.website/ | 10/11/2026 | N/A | N/A | c00lkiddtech
+for heaven learning urls, username: c00lkiddtech
+password: ubgdevs
+
+| Locked | Link | Found Date | Username | Password | Contributor |
+| - | - | - | - | - | - |
+
+# Copper
+> [!NOTE]
+> | Category | Capabilities | Protocol(s) | Links |
+> | - | - | - | - |
+> | pending | N/A | N/A | 4 |
+
+> [!IMPORTANT]
+> This section has not been fully categorized or checked for protocol(s) and capabilities. Submitter note: A fast, lightweight proxy built for seamless traffic routing and unrestricted access.
+
+
+| Locked | Link | Found Date | Username | Password | Contributor |
+| - | - | - | - | - | - |
+|  | https://copper.gghh.workers.dev | 12/17/2026 | N/A | N/A | Ploxy
+|  | https://copperunb.vercel.app/ | 12/17/2026 | N/A | N/A | Ploxy
+|  | https://copper-start.surge.sh/ | 12/17/2026 | N/A | N/A | Ploxy
+|  | https://copperion.pages.dev/ | 12/17/2026 | N/A | N/A | Ploxy
+| Locked | Link | Found Date | Username | Password | Contributor |
+| - | - | - | - | - | - |
+
+# Sumensite
+> [!NOTE]
+> | Category | Capabilities | Protocol(s) | Links |
+> | - | - | - | - |
+> | pending | N/A | N/A | 4 |
+
+> [!IMPORTANT]
+> This section has not been fully categorized or checked for protocol(s) and capabilities.
+
+
+| Locked | Link | Found Date | Username | Password | Contributor |
+| - | - | - | - | - | - |
+|  | https://sumen.is-cool.dev | 12/8/2026 | N/A | N/A | [Sumen113](https://github.com/sumen113)
+|  | https://sumensite.global.ssl.fastly.net | 12/8/2026 | N/A | N/A | [Sumen113](https://github.com/sumen113)
+|  | https://sumensite.is-local.org | 12/8/2026 | N/A | N/A | [Sumen113](https://github.com/sumen113)
+|  | https://sumensite.app | 12/8/2026 | N/A | N/A | [Sumen113](https://github.com/sumen113)
+| Locked | Link | Found Date | Username | Password | Contributor |
+| - | - | - | - | - | - |
+
+# 🎩bqc24
+> [!NOTE]
+> | Category | Capabilities | Protocol(s) | Links |
+> | - | - | - | - |
+> | pending | N/A | N/A | 2 |
+
+> [!IMPORTANT]
+> This section has not been fully categorized or checked for protocol(s) and capabilities. Submitter note: It is a proxy named bqc24. Its not blocked by iboss but idk of other blockers. btw i wanna thank u for this site for it is amazing. btw if u wanna ask me to donate proxies, email me. my email is Collector_of_Information@proton.me, please also dont spam me, if u email me once, i will respond in 2-3 d
+
+
+| Locked | Link | Found Date | Username | Password | Contributor |
+| - | - | - | - | - | - |
+|  | https://pulsex.learnworks.enterprises/ | 9/1/2026 | N/A | N/A | Info_Broker
+|  | https://fluxsphere.learneveryday.school/ | 9/1/2026 | N/A | N/A | Info_Broker
+| Locked | Link | Found Date | Username | Password | Contributor |
+| - | - | - | - | - | - |
+
+# CantBlockThis
+> [!NOTE]
+> | Category | Capabilities | Protocol(s) | Links |
+> | - | - | - | - |
+> | pending | N/A | N/A | 2 |
+
+> [!IMPORTANT]
+> This section has not been fully categorized or checked for protocol(s) and capabilities. Submitter note: When you go on this it looks like Google just hit the Google logo to access the real site
+
+
+| Locked | Link | Found Date | Username | Password | Contributor |
+| - | - | - | - | - | - |
+|  | https://cantblockthis.vercel.app/ | 10/24/2026 | N/A | N/A | CantBlockThis
+|  | https://thisblockcant.vercel.app/ | 10/24/2026 | N/A | N/A | CantBlockThis
+| Locked | Link | Found Date | Username | Password | Contributor |
+| - | - | - | - | - | - |
+
+
+
+
+
