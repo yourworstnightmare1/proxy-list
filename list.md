@@ -9908,7 +9908,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | GDB:gn-math, GDB:unblockedzone, GDB:noahs-tutoring, GDB:luminsdk, GDB:ultimate-game-stash, GDB:elite-games, GDB:Seraph, GDB:chicken-kings-vault | N/A | 359 |
+> | Games | GDB:gn-math, GDB:unblockedzone, GDB:noahs-tutoring, GDB:luminsdk, GDB:ultimate-game-stash, GDB:elite-games, GDB:Seraph, GDB:chicken-kings-vault | N/A | 358 |
 > [!IMPORTANT]
 > if you see a block screen it's likely fake, wait a few seconds and it will disappear
 
@@ -10054,7 +10054,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://cdn.esm.sh/schoolwork@1.0.0/index.html | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://raw.esm.sh/classroomwork@1.0.0/index.html | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://esm.sh/classlesson@1.0.0/index.html | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://cdn.esm.sh/classlesson@1.0.0/index.html | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://esm.sh/classroomlesson@1.0.0/index.html | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://script.google.com/a/macros/monroelocalschools.com/s/AKfycbxyCFf4q9Ge5NmmK49zvE-fKkmFtaDmim_BbUNpbvaqzCTzrsMd8nOWRHuQ1wf0kPqr5A/exec | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://script.google.com/a/macros/monroelocalschools.com/s/AKfycbxHygQbluHEIyUBS1AIXjOeuZfmO67hcyAjbWZAVpaAD22N9iJJMn4GKo7WGLf5iw266w/exec | 8/29/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -18102,7 +18101,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://delightful-grass-02f7a2a0f.4.azurestaticapps.net/app.html?h=ayimmf96oy | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://lrqakfyhovf5.objectstorage.uk-london-1.oci.customer-oci.com/n/lrqakfyhovf5/b/learn-maths-7k2/o/app.html?h=jf6r2q8p0r | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.rawgit.com/achroma-ubg/svg/main/index.svg?h=ntlyrkok6c | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://alazrfxrn28.map.azionedge.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d2b4cttsht5mgv.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdelivr.net/gh/achroma-ubg/svg@latest/index.svg?h=jmy0wncil2 | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d2f40kvw3cjif7.cloudfront.net/ | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
