@@ -1142,7 +1142,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/96f0e9ea9ceaf307.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/96f0e9ea9ceaf307.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/96f0e9ea9ceaf307.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/96f0e9ea9ceaf307.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/96f0e9ea9ceaf307.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/96f0e9ea9ceaf307.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/96f0e9ea9ceaf307.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -1157,7 +1156,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/86fc8a8690a8aec2.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -1172,7 +1170,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/df81d900f33dc015.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -1187,7 +1184,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/48ab21ac5cf61abe.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -1202,7 +1198,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261212230015695/5a9da0eb80676e19.svg | 12/14/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -7562,7 +7557,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/Linklet/hourly/20261001050000729/749eaa2fe13def01.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261001050000729/749eaa2fe13def01.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261001050000729/749eaa2fe13def01.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001050000729/749eaa2fe13def01.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261001050000729/749eaa2fe13def01.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001050000729/749eaa2fe13def01.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261001050000729/749eaa2fe13def01.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -7576,7 +7570,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/Linklet/hourly/20261001050000729/61906248a8659101.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261001050000729/61906248a8659101.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261001050000729/61906248a8659101.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001050000729/61906248a8659101.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261001050000729/61906248a8659101.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001050000729/61906248a8659101.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261001050000729/61906248a8659101.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -9917,7 +9910,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | GDB:gn-math, GDB:unblockedzone, GDB:noahs-tutoring, GDB:luminsdk, GDB:ultimate-game-stash, GDB:elite-games, GDB:Seraph, GDB:chicken-kings-vault | N/A | 361 |
+> | Games | GDB:gn-math, GDB:unblockedzone, GDB:noahs-tutoring, GDB:luminsdk, GDB:ultimate-game-stash, GDB:elite-games, GDB:Seraph, GDB:chicken-kings-vault | N/A | 359 |
 > [!IMPORTANT]
 > if you see a block screen it's likely fake, wait a few seconds and it will disappear
 
@@ -9975,8 +9968,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://raw.esm.sh/youareabadapple@1.0.0/assets/index.html | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://esm.sh/youareabadapple@1.0.0/assets/index.html | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://unpkg.com/youareabadapple@1.0.0/assets/index.html | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.onmicrosoft.cn/combine/gh/googleaccountuser/myfirstrepo@latest/windows10background.svg | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.onmicrosoft.cn/combine/gh/googleaccountuser/myfirstrepo@main/windows10background.svg | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.esm.sh/ubzone@1.0.0/assets/index.svg | 8/3/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://esm.sh/ubzone@1.0.0/assets/index.svg | 8/3/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://unpkg.com/ubzone@1.0.0/assets/index.svg | 8/3/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -10408,7 +10399,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | libcurl, epoxy | Scramjet | 1427 |
+> | Proxy/Games | libcurl, epoxy | Scramjet | 1407 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://catclass.brtk.eu | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11279,9 +11270,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://grad-cat86.mathmatics.ccwu.cc | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://history-lab31.becasuniversitarias.org | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://integral-tab18.fukushimastudy.org | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@264e5ceb1446175afde54f017eb4826bb40b4eac/files/catclass/logo.svg | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@cec6926f981a763f99321c809822c6dce40397a9/files/catclass/logo.svg | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@f921b7a7e70666d745db50edd124331ccfa299fa/files/catclass/logo.svg | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@264e5ceb1446175afde54f017eb4826bb40b4eac/files/catclass/logo.svg | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@cec6926f981a763f99321c809822c6dce40397a9/files/catclass/logo.svg | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@f921b7a7e70666d745db50edd124331ccfa299fa/files/catclass/logo.svg | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11528,8 +11516,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@06756d7defe336614ed15f20125268b5e094d02c/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://grade-sum30.becasuniversitarias.org | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://hiss-scratch40.mathmatics.ccwu.cc | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@06756d7defe336614ed15f20125268b5e094d02c/files/catclass/index.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@06756d7defe336614ed15f20125268b5e094d02c/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsd.onmicrosoft.cn/gh/task4z/classroom-15x/files/catclass/index.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@06756d7defe336614ed15f20125268b5e094d02c/files/catclass/index.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@06756d7defe336614ed15f20125268b5e094d02c/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11666,8 +11652,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@0a3d16a0a531fcdec1a172e849049047e15eac0c/files/catclass/index.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@0a3d16a0a531fcdec1a172e849049047e15eac0c/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://institute-geometry18.bridgeportmath.org | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@0a3d16a0a531fcdec1a172e849049047e15eac0c/files/catclass/index.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@0a3d16a0a531fcdec1a172e849049047e15eac0c/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@0a3d16a0a531fcdec1a172e849049047e15eac0c/files/catclass/index.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@0a3d16a0a531fcdec1a172e849049047e15eac0c/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@0a3d16a0a531fcdec1a172e849049047e15eac0c/files/catclass/index.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11696,7 +11680,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://esm.sh/gh/task4z/classroom-15x@71a842db20f5de393d31cbc9a2605a6b808bf71e/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@71a842db20f5de393d31cbc9a2605a6b808bf71e/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@71a842db20f5de393d31cbc9a2605a6b808bf71e/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@71a842db20f5de393d31cbc9a2605a6b808bf71e/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://learn-syllabus16.becasuniversitarias.org | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@71a842db20f5de393d31cbc9a2605a6b808bf71e/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@71a842db20f5de393d31cbc9a2605a6b808bf71e/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11722,7 +11705,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@27f01e06ffa68bd68d5cd9b45c6bc899cb055af0/files/catclass/index.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://geometry-lab75.becasuniversitarias.org | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://homework-dean63.fukushimastudy.org | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@27f01e06ffa68bd68d5cd9b45c6bc899cb055af0/files/catclass/index.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@27f01e06ffa68bd68d5cd9b45c6bc899cb055af0/files/catclass/index.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://prof-college40.mathmatics.ccwu.cc | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@27f01e06ffa68bd68d5cd9b45c6bc899cb055af0/files/catclass/index.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11747,7 +11729,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@69a5da3744441f0521212e0524bb88242388c1de/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://formula-energy82.becasuniversitarias.org | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@69a5da3744441f0521212e0524bb88242388c1de/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@69a5da3744441f0521212e0524bb88242388c1de/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@69a5da3744441f0521212e0524bb88242388c1de/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@69a5da3744441f0521212e0524bb88242388c1de/files/catclass/logo.svg | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://raw.esm.sh/gh/task4z/classroom-15x@69a5da3744441f0521212e0524bb88242388c1de/files/catclass/index.html | 10/17/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11767,7 +11748,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://esm.sh/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsdelivr.b-cdn.net/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11783,7 +11763,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://esm.sh/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/logo.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/logo.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/logo.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/logo.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsdelivr.b-cdn.net/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/logo.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/logo.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/logo.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11799,7 +11778,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://esm.sh/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsdelivr.b-cdn.net/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11815,7 +11793,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://esm.sh/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/logo.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/logo.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/logo.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/logo.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsdelivr.b-cdn.net/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/logo.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/logo.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/logo.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11831,7 +11808,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://esm.sh/gh/task4z/classroom-15x@6709e51a41b1e596ad9e8ee5d6309aee867ac765/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@6709e51a41b1e596ad9e8ee5d6309aee867ac765/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@6709e51a41b1e596ad9e8ee5d6309aee867ac765/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@6709e51a41b1e596ad9e8ee5d6309aee867ac765/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsdelivr.b-cdn.net/gh/task4z/classroom-15x@6709e51a41b1e596ad9e8ee5d6309aee867ac765/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@6709e51a41b1e596ad9e8ee5d6309aee867ac765/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@6709e51a41b1e596ad9e8ee5d6309aee867ac765/files/catclass/index.svg | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11878,7 +11854,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@2fd6d9062332dfd92e0f9439cceaad6952884b4b/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://homework-formula96.bridgeportmath.org | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://institute-paper49.becasuniversitarias.org | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@2fd6d9062332dfd92e0f9439cceaad6952884b4b/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@2fd6d9062332dfd92e0f9439cceaad6952884b4b/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@2fd6d9062332dfd92e0f9439cceaad6952884b4b/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://raw.esm.sh/gh/task4z/classroom-15x@2fd6d9062332dfd92e0f9439cceaad6952884b4b/files/catclass/index.html | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11901,7 +11876,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://esm.sh/gh/task4z/classroom-15x@79387620704e29cf5527d7723387497897d8f1e9/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@79387620704e29cf5527d7723387497897d8f1e9/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@79387620704e29cf5527d7723387497897d8f1e9/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@79387620704e29cf5527d7723387497897d8f1e9/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://masters-mew27.becasuniversitarias.org | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@79387620704e29cf5527d7723387497897d8f1e9/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@79387620704e29cf5527d7723387497897d8f1e9/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11927,7 +11901,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@24542c36f8bf02d5d2f4c6a8ca34d1a4184d5ed2/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://fur-test93.mathmatics.ccwu.cc | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@24542c36f8bf02d5d2f4c6a8ca34d1a4184d5ed2/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@24542c36f8bf02d5d2f4c6a8ca34d1a4184d5ed2/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@24542c36f8bf02d5d2f4c6a8ca34d1a4184d5ed2/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@24542c36f8bf02d5d2f4c6a8ca34d1a4184d5ed2/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://raw.esm.sh/gh/task4z/classroom-15x@24542c36f8bf02d5d2f4c6a8ca34d1a4184d5ed2/files/catclass/index.html | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11951,7 +11924,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://essay-prep78.becasuniversitarias.org | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@010c454a2061cdb94d77d551c68980ff5d42398d/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@010c454a2061cdb94d77d551c68980ff5d42398d/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@010c454a2061cdb94d77d551c68980ff5d42398d/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://kit-byte76.mathmatics.ccwu.cc | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@010c454a2061cdb94d77d551c68980ff5d42398d/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://prime-lab60.mathmatics.ccwu.cc | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -11974,7 +11946,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@1d4f9da5f58267fe22f20a885c1da3a7d1781507/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@1d4f9da5f58267fe22f20a885c1da3a7d1781507/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://grammar-box48.fukushimastudy.org | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@1d4f9da5f58267fe22f20a885c1da3a7d1781507/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@1d4f9da5f58267fe22f20a885c1da3a7d1781507/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@1d4f9da5f58267fe22f20a885c1da3a7d1781507/files/catclass/index.svg | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://raw.esm.sh/gh/task4z/classroom-15x@1d4f9da5f58267fe22f20a885c1da3a7d1781507/files/catclass/index.html | 11/8/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12007,8 +11978,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://history-integral39.mathmatics.ccwu.cc | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://honors-degree68.becasuniversitarias.org | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://journal-quiz32.bridgeportmath.org | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@7659138e77d5532b0944f6564fafbfd4964b7729/files/catclass/index.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@7659138e77d5532b0944f6564fafbfd4964b7729/files/catclass/logo.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://math-data57.fukushimastudy.org | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@7659138e77d5532b0944f6564fafbfd4964b7729/files/catclass/index.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@7659138e77d5532b0944f6564fafbfd4964b7729/files/catclass/logo.svg | 11/21/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12123,7 +12092,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://esm.sh/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.esm.sh/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12138,7 +12106,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://esm.sh/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.esm.sh/gh/task4z/classroom-15x@aff125b986fc12c24558787695eb3ffd800c425d/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12155,7 +12122,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://esm.sh/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.esm.sh/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/index.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12170,7 +12136,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://esm.sh/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://fastly.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://gcore.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://originfastly.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://quantil.jsdelivr.net/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://raw.esm.sh/gh/task4z/classroom-15x@5065bf5358bc671e1a884290d3fe9ede03035b4b/files/catclass/logo.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12221,7 +12186,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040134223/eeea8f0e1bf21e71.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040134223/eeea8f0e1bf21e71.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261001040134223/eeea8f0e1bf21e71.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040134223/eeea8f0e1bf21e71.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261001040134223/eeea8f0e1bf21e71.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040134223/eeea8f0e1bf21e71.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040134223/eeea8f0e1bf21e71.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12235,7 +12199,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040134223/9e9030e91f3e74ec.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040134223/9e9030e91f3e74ec.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261001040134223/9e9030e91f3e74ec.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040134223/9e9030e91f3e74ec.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261001040134223/9e9030e91f3e74ec.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040134223/9e9030e91f3e74ec.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040134223/9e9030e91f3e74ec.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12411,7 +12374,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Games | - | N/A | 32 |
+> | Games | - | N/A | 31 |
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
 | | https://cdn.imageurlgenerator.com/uploads/ca803644-49df-4030-81fc-6fe1748033c6.svg | 8/1/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12427,7 +12390,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://originfastly.jsdelivr.net/gh/lolration/svg/index.svg | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsdelivr.codeqihan.com/gh/lolration/svg/index.svg | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://cdn.jsdmirror.com/gh/lolration/svg/index.svg | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/lolration/svg/index.svg | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsd.onmicrosoft.cn/gh/lolration/svg/index.svg | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://cdn.onmicrosoft.cn/gh/lolration/svg/index.svg | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsd.nmmsl.top/gh/lolration/svg/index.svg | 9/13/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12462,7 +12424,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/33ddff3a830e5a02.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/33ddff3a830e5a02.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261001030014612/33ddff3a830e5a02.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/33ddff3a830e5a02.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261001030014612/33ddff3a830e5a02.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/33ddff3a830e5a02.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/33ddff3a830e5a02.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12476,7 +12437,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/5bd2a03abc24d7d9.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/5bd2a03abc24d7d9.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261001030014612/5bd2a03abc24d7d9.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/5bd2a03abc24d7d9.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261001030014612/5bd2a03abc24d7d9.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/5bd2a03abc24d7d9.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/5bd2a03abc24d7d9.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -12490,7 +12450,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/27e40d0f575b81d6.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/27e40d0f575b81d6.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261001030014612/27e40d0f575b81d6.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/27e40d0f575b81d6.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261001030014612/27e40d0f575b81d6.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/27e40d0f575b81d6.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261001030014612/27e40d0f575b81d6.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -13532,7 +13491,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/0633263335bbdadb.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/0633263335bbdadb.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261001040024840/0633263335bbdadb.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/0633263335bbdadb.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261001040024840/0633263335bbdadb.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/0633263335bbdadb.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/0633263335bbdadb.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -13546,7 +13504,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/83fc54fbb4b67aac.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/83fc54fbb4b67aac.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261001040024840/83fc54fbb4b67aac.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/83fc54fbb4b67aac.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261001040024840/83fc54fbb4b67aac.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/83fc54fbb4b67aac.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/83fc54fbb4b67aac.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -13560,7 +13517,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/554c30a9b3deed19.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/554c30a9b3deed19.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/Linklet/hourly/20261001040024840/554c30a9b3deed19.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/554c30a9b3deed19.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/Linklet/hourly/20261001040024840/554c30a9b3deed19.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/554c30a9b3deed19.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/Linklet/hourly/20261001040024840/554c30a9b3deed19.svg | 10/5/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -15794,7 +15750,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://jsd.proxy.aks.moe/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.com/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.jsdmirror.cn/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://jsd.cdn.zzko.cn/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.onmicrosoft.cn/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://cdn.onmicrosoft.cn/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://jsd.nmmsl.top/gh/seattleschools/media@c2fd4cfac7f166c6677d5dfb950ab12ac5c932ad/batch/sloth21648/20261216043210/1582615800412504105/cf26baa8d09dff2f.svg | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -17738,7 +17693,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | libcurl, GDB:luminsdk, GDB:melonsoda | - | 28 |
+> | Proxy/Games | libcurl, GDB:luminsdk, GDB:melonsoda | - | 27 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -17757,7 +17712,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://jsdelivr.codeqihan.com/gh/seattleschools/media@main/batch/originallyut/20260916205141/eeaa45a6d847abfe.html | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsd.proxy.aks.moe/gh/seattleschools/media@main/batch/originallyut/20260916205141/eeaa45a6d847abfe.html | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://cdn.jsdmirror.com/gh/seattleschools/media/batch/originallyut/20260916205141/eeaa45a6d847abfe.html | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/originallyut/20260916205141/eeaa45a6d847abfe.html | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsd.onmicrosoft.cn/gh/seattleschools/media/batch/originallyut/20260916205141/eeaa45a6d847abfe.html | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://cdn.onmicrosoft.cn/gh/seattleschools/media@main/batch/originallyut/20260916205141/eeaa45a6d847abfe.html | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://jsd.nmmsl.top/gh/seattleschools/media@main/batch/originallyut/20260916205141/eeaa45a6d847abfe.html | 9/19/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)

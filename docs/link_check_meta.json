@@ -1,8 +1,33 @@
 {
-  "checked_at": "2026-12-21T14:10:06Z",
-  "checked_at_display": "2026-12-21 14:10 UTC",
+  "checked_at": "2026-12-22T00:04:32Z",
+  "checked_at_display": "2026-12-22 00:04 UTC",
   "added_count": 0,
-  "removed_count": 0,
+  "removed_count": 24,
   "added_links": [],
-  "removed_links": []
+  "removed_links": [
+    "https://jsd.onmicrosoft.cn/combine/gh/googleaccountuser/myfirstrepo@latest/windows10background.svg",
+    "https://jsd.onmicrosoft.cn/combine/gh/googleaccountuser/myfirstrepo@main/windows10background.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@264e5ceb1446175afde54f017eb4826bb40b4eac/files/catclass/logo.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@cec6926f981a763f99321c809822c6dce40397a9/files/catclass/logo.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@f921b7a7e70666d745db50edd124331ccfa299fa/files/catclass/logo.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@06756d7defe336614ed15f20125268b5e094d02c/files/catclass/index.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@06756d7defe336614ed15f20125268b5e094d02c/files/catclass/logo.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@0a3d16a0a531fcdec1a172e849049047e15eac0c/files/catclass/index.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@0a3d16a0a531fcdec1a172e849049047e15eac0c/files/catclass/logo.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@71a842db20f5de393d31cbc9a2605a6b808bf71e/files/catclass/logo.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@27f01e06ffa68bd68d5cd9b45c6bc899cb055af0/files/catclass/index.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@69a5da3744441f0521212e0524bb88242388c1de/files/catclass/logo.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/index.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@9bcc6db6e5d4046811588d61ed0f1a6ed8d5dd9c/files/catclass/logo.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/index.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@79f6ae9010e5204726f3b85022e509449d939e1c/files/catclass/logo.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@6709e51a41b1e596ad9e8ee5d6309aee867ac765/files/catclass/index.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@2fd6d9062332dfd92e0f9439cceaad6952884b4b/files/catclass/index.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@79387620704e29cf5527d7723387497897d8f1e9/files/catclass/index.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@24542c36f8bf02d5d2f4c6a8ca34d1a4184d5ed2/files/catclass/index.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@010c454a2061cdb94d77d551c68980ff5d42398d/files/catclass/index.svg",
+    "https://jsd.cdn.zzko.cn/gh/task4z/classroom-15x@1d4f9da5f58267fe22f20a885c1da3a7d1781507/files/catclass/index.svg",
+    "https://jsd.cdn.zzko.cn/gh/lolration/svg/index.svg",
+    "https://jsd.cdn.zzko.cn/gh/seattleschools/media@main/batch/originallyut/20260916205141/eeaa45a6d847abfe.html"
+  ]
 }
