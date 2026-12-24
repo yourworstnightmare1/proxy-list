@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T13:13:42Z",
+  "generated_at": "2026-12-24T22:31:33Z",
   "snapshot_date": "2026-12-24",
   "catalog_count": 34,
-  "total_entries": 36563,
-  "unique_games": 28847,
+  "total_entries": 36564,
+  "unique_games": 28848,
   "catalogs": [
     {
       "tag": "gdb:unblockedzone",
@@ -74,7 +74,7 @@
     {
       "tag": "gdb:ccported",
       "label": "CCPorted",
-      "count": 21,
+      "count": 22,
       "empty": false
     },
     {
@@ -4269,7 +4269,7 @@
         "gdb:lucide": 894,
         "gdb:sdxp": 0,
         "gdb:duckmath": 498,
-        "gdb:ccported": 21,
+        "gdb:ccported": 22,
         "gdb:selenite": 266,
         "gdb:radon": 302,
         "gdb:truffled": 0,
@@ -4293,8 +4293,8 @@
         "gdb:fyinx": 0,
         "gdb:nexora": 401
       },
-      "total_entries": 36563,
-      "unique_games": 28847
+      "total_entries": 36564,
+      "unique_games": 28848
     }
   ],
   "latest_changes": {
@@ -4403,11 +4403,9 @@
       "gdb:ccported": {
         "label": "CCPorted",
         "added": [],
-        "removed": [
-          "Orbitron 3"
-        ],
+        "removed": [],
         "added_count": 0,
-        "removed_count": 1,
+        "removed_count": 0,
         "added_truncated": 0,
         "removed_truncated": 0
       },
@@ -4612,15 +4610,9 @@
     },
     "all": {
       "added": [],
-      "removed": [
-        {
-          "name": "Orbitron 3",
-          "tag": "gdb:ccported",
-          "label": "CCPorted"
-        }
-      ],
+      "removed": [],
       "added_count": 0,
-      "removed_count": 1,
+      "removed_count": 0,
       "added_truncated": 0,
       "removed_truncated": 0
     }
@@ -4629,19 +4621,10 @@
     {
       "date": "2026-12-24",
       "kind": "diff",
-      "catalogs_touched": [
-        "gdb:ccported"
-      ],
+      "catalogs_touched": [],
       "added": 0,
-      "removed": 1,
-      "by_catalog": [
-        {
-          "tag": "gdb:ccported",
-          "label": "CCPorted",
-          "added": 0,
-          "removed": 1
-        }
-      ]
+      "removed": 0,
+      "by_catalog": []
     },
     {
       "date": "2026-12-23",
