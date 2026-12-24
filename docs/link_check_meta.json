@@ -1,8 +1,12 @@
 {
-  "checked_at": "2026-12-24T04:42:51Z",
-  "checked_at_display": "2026-12-24 04:42 UTC",
+  "checked_at": "2026-12-24T13:13:23Z",
+  "checked_at_display": "2026-12-24 13:13 UTC",
   "added_count": 0,
-  "removed_count": 0,
+  "removed_count": 3,
   "added_links": [],
-  "removed_links": []
+  "removed_links": [
+    "https://mathewteachesalgebra.site",
+    "https://artemata.it",
+    "https://estheticsbyabby.com"
+  ]
 }

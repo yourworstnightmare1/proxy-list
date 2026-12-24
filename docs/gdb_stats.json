@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T04:43:02Z",
+  "generated_at": "2026-12-24T13:13:42Z",
   "snapshot_date": "2026-12-24",
   "catalog_count": 34,
-  "total_entries": 36564,
-  "unique_games": 28848,
+  "total_entries": 36563,
+  "unique_games": 28847,
   "catalogs": [
     {
       "tag": "gdb:unblockedzone",
@@ -74,7 +74,7 @@
     {
       "tag": "gdb:ccported",
       "label": "CCPorted",
-      "count": 22,
+      "count": 21,
       "empty": false
     },
     {
@@ -4269,7 +4269,7 @@
         "gdb:lucide": 894,
         "gdb:sdxp": 0,
         "gdb:duckmath": 498,
-        "gdb:ccported": 22,
+        "gdb:ccported": 21,
         "gdb:selenite": 266,
         "gdb:radon": 302,
         "gdb:truffled": 0,
@@ -4293,8 +4293,8 @@
         "gdb:fyinx": 0,
         "gdb:nexora": 401
       },
-      "total_entries": 36564,
-      "unique_games": 28848
+      "total_entries": 36563,
+      "unique_games": 28847
     }
   ],
   "latest_changes": {
@@ -4403,9 +4403,11 @@
       "gdb:ccported": {
         "label": "CCPorted",
         "added": [],
-        "removed": [],
+        "removed": [
+          "Orbitron 3"
+        ],
         "added_count": 0,
-        "removed_count": 0,
+        "removed_count": 1,
         "added_truncated": 0,
         "removed_truncated": 0
       },
@@ -4610,9 +4612,15 @@
     },
     "all": {
       "added": [],
-      "removed": [],
+      "removed": [
+        {
+          "name": "Orbitron 3",
+          "tag": "gdb:ccported",
+          "label": "CCPorted"
+        }
+      ],
       "added_count": 0,
-      "removed_count": 0,
+      "removed_count": 1,
       "added_truncated": 0,
       "removed_truncated": 0
     }
@@ -4621,10 +4629,19 @@
     {
       "date": "2026-12-24",
       "kind": "diff",
-      "catalogs_touched": [],
+      "catalogs_touched": [
+        "gdb:ccported"
+      ],
       "added": 0,
-      "removed": 0,
-      "by_catalog": []
+      "removed": 1,
+      "by_catalog": [
+        {
+          "tag": "gdb:ccported",
+          "label": "CCPorted",
+          "added": 0,
+          "removed": 1
+        }
+      ]
     },
     {
       "date": "2026-12-23",
