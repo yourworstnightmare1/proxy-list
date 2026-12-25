@@ -141,7 +141,10 @@ function pathAllowedWithoutAdmin(pathname) {
   if (p === "/offline" || p === "/offline.html" || p === "/offline/") return true;
   if (p === "/login" || p === "/login/" || p.startsWith("/login/")) return true;
   if (p === "/__/auth" || p.startsWith("/__/auth/") || p.startsWith("/__/firebase/")) return true;
-  // Shared assets required for the login page to function.
+  // Admin UI shell (HTML/JS/CSS). Data stays protected by Firebase rules + /api/admin/*.
+  // Prevents 503s on /admin/*.js when requests still hit the Worker (e.g. run_worker_first).
+  if (p === "/admin" || p === "/admin/" || p.startsWith("/admin/")) return true;
+  // Shared assets required for the login / admin pages to function.
   const allowFiles = new Set([
     "/favicon.png",
     "/favicon.ico",

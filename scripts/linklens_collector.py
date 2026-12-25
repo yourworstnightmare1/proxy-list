@@ -44,10 +44,12 @@ TIMED_OUT_LINE_RE = re.compile(
 )
 # gn-math error lines, e.g. **Qustodio** Error - ⚠️ report to breadbb
 ERROR_WARNING_LINE_RE = re.compile(
-    r"^\s*(?:\*\*)?(?:[^\w\s]+\s*)?([^*()\n]+?)(?:\*\*)?(?:\s*\((.*?)\))?\s*"
+    r"^\s*(?:\*\*)?(?:[^\w\s]+\s*)?([^*()\n]+?)(?:\*\*)?(?:\s*\((.*?)\))?\s+"
     r"(?:error\b.*|(?:⚠️|⚠).*)\s*$",
     re.IGNORECASE,
 )
+RESULTS_HEADER_RE = re.compile(r"^results\s+for\b", re.IGNORECASE)
+CHECKER_FOOTER_RE = re.compile(r"^all checkers use\b", re.IGNORECASE)
 IBOSS_PROVIDER_RE = re.compile(r"^\s*iboss\s*$", re.IGNORECASE)
 
 
@@ -243,6 +245,10 @@ def parse_provider_lines(text: str) -> tuple[list[dict[str, str]], dict[str, int
         line = raw_line.strip()
         if not line:
             continue
+        # Header/footer lines are not filter verdicts. Domains containing "error"
+        # (e.g. clever-error-logging-in.web.app) otherwise match the error regex.
+        if RESULTS_HEADER_RE.match(line) or CHECKER_FOOTER_RE.match(line):
+            continue
         # Normalize emoji+VS16 warning glyph so LINE_RE can match a single char.
         line_norm = line.replace("⚠️", "⚠")
         m = LINE_RE.match(line_norm)
@@ -292,7 +298,7 @@ def parse_provider_lines(text: str) -> tuple[list[dict[str, str]], dict[str, int
         if err:
             name = clean_field(err.group(1))
             category = clean_field(err.group(2) or "Unknown")
-            if name:
+            if name and not RESULTS_HEADER_RE.match(name):
                 summary["warning"] += 1
                 providers.append(
                     {

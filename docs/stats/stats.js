@@ -45,9 +45,11 @@
     presenceHardware: null,
     clickMonthly: null,
     clickYearly: null,
+    statsFallback: false,
     usersSpan: "7d",
     osVersionQuery: "",
     osVersionSort: "newest",
+    osVersionOs: "",
     providerLinksSpan: "all",
     providerOpensSpan: "1m",
     providerOpensSeries: null,
@@ -93,9 +95,17 @@
       .replace(/"/g, "&quot;");
   }
 
+  var FIREBASE_QUOTA_NOTICE =
+    "Firebase quota has been exceeded; currently using fallback snapshot instead. Data is not being recorded live";
+  var snapshotNotice = "";
+
   function setNotice(msg, kind) {
     var el = $("statusNotice");
     if (!el) return;
+    if (snapshotNotice && kind !== "err") {
+      msg = snapshotNotice;
+      kind = "warn";
+    }
     if (!msg) {
       el.hidden = true;
       el.textContent = "";
@@ -104,6 +114,22 @@
     el.hidden = false;
     el.className = "notice" + (kind ? " " + kind : "");
     el.textContent = msg;
+  }
+
+  function noteStatsFallback(payload) {
+    if (!payload || !payload.fallback) return;
+    state.statsFallback = true;
+    if (payload.reason === "firebase_quota" && payload.recordingLive === false) {
+      snapshotNotice = FIREBASE_QUOTA_NOTICE;
+    } else if (payload.notice) {
+      snapshotNotice = String(payload.notice);
+    } else if (payload.recordingLive) {
+      snapshotNotice = "Statistics quota has been exceeded; currently using fallback snapshot instead.";
+    } else {
+      snapshotNotice =
+        "Statistics quota has been exceeded; currently using fallback snapshot instead. Data is not being recorded live";
+    }
+    setNotice(snapshotNotice, "warn");
   }
 
   function normalizeUrlKey(u) {
@@ -2188,6 +2214,7 @@
         if (payload && payload.ok && payload.via === "d1" && Array.isArray(payload.days)) {
           fromWorker = true;
           state.dailyVia = "d1";
+          noteStatsFallback(payload);
           payload.days.forEach(function (row) {
             if (row && row.date) {
               byDate[row.date] = {
@@ -2200,7 +2227,7 @@
         }
       }
     } catch (_) {}
-    if (db) {
+    if (db && !state.statsFallback) {
       try {
         var snaps = [];
         for (var i = 0; i < days.length; i += 8) {
@@ -2269,6 +2296,7 @@
       if (res.ok) {
         var payload = await res.json();
         if (payload && payload.ok && payload.via === "d1" && Array.isArray(payload.days)) {
+          noteStatsFallback(payload);
           return payload.days.map(function (row) {
             return {
               date: row && row.date ? row.date : "",
@@ -2611,6 +2639,7 @@
               return x.url && Number.isFinite(x.count) && x.count > 0;
             })
             .slice(0, cap);
+          noteStatsFallback(data);
           if (data.stale) out.stale = true;
           if (out.length) return out;
         }
@@ -2650,13 +2679,14 @@
       if (res.ok) {
         var payload = await res.json();
         if (payload && payload.ok && payload.via === "d1" && Array.isArray(payload.periods)) {
+          noteStatsFallback(payload);
           payload.periods.forEach(function (row) {
             if (row && row.period) byMonth[row.period] = Number(row.total) || 0;
           });
         }
       }
     } catch (_) {}
-    if (db) {
+    if (db && !state.statsFallback) {
       try {
         var snaps = await Promise.all(
           months.map(function (month) {
@@ -2690,13 +2720,14 @@
       if (res.ok) {
         var payload = await res.json();
         if (payload && payload.ok && payload.via === "d1" && Array.isArray(payload.periods)) {
+          noteStatsFallback(payload);
           payload.periods.forEach(function (row) {
             if (row && row.period) byYear[row.period] = Number(row.total) || 0;
           });
         }
       }
     } catch (_) {}
-    if (db) {
+    if (db && !state.statsFallback) {
       try {
         var snaps = await Promise.all(
           years.map(function (year) {
@@ -2751,6 +2782,7 @@
       if (!res.ok) return null;
       var payload = await res.json();
       if (!(payload && payload.ok && payload.via === "d1" && Array.isArray(payload.days))) return null;
+      noteStatsFallback(payload);
       return payload.days.map(function (row) {
         return {
           date: row && row.date ? row.date : "",
@@ -2775,6 +2807,7 @@
       if (!res.ok) return null;
       var payload = await res.json();
       if (!(payload && payload.ok && payload.via === "d1" && Array.isArray(payload.periods))) return null;
+      noteStatsFallback(payload);
       return payload.periods;
     } catch (_) {
       return null;
@@ -2797,6 +2830,7 @@
       if (!res.ok) return null;
       var data = await res.json();
       if (!(data && data.ok)) return null;
+      noteStatsFallback(data);
       var daily = Array.isArray(data.daily) ? data.daily : [];
       var monthly = Array.isArray(data.monthly) ? data.monthly : [];
       var yearly = Array.isArray(data.yearly) ? data.yearly : [];
@@ -2848,7 +2882,7 @@
         }
       });
     }
-    if (db) {
+    if (db && !state.statsFallback) {
       try {
         var snaps = await Promise.all(
           years.map(function (year) {
@@ -2894,7 +2928,7 @@
         if (row && row.date) byDate[row.date] = row;
       });
     }
-    if (db) {
+    if (db && !state.statsFallback) {
       try {
         var snaps = await Promise.all(
           days.map(function (day) {
@@ -2947,7 +2981,7 @@
         }
       });
     }
-    if (db) {
+    if (db && !state.statsFallback) {
       try {
         var snaps = await Promise.all(
           months.map(function (month) {
@@ -3253,6 +3287,146 @@
         rerenderOsVersionGroups();
       });
     }
+    var osPicker = $("osVersionOsSelect");
+    var osButton = $("osVersionOsButton");
+    var osList = $("osVersionOsList");
+    if (osPicker && osButton && osList && osPicker.dataset.wired !== "1") {
+      osPicker.dataset.wired = "1";
+      osButton.addEventListener("click", function () {
+        setOsPickerOpen(osList.hidden);
+      });
+      osButton.addEventListener("keydown", function (event) {
+        if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+          event.preventDefault();
+          setOsPickerOpen(true);
+          moveOsPickerFocus(event.key === "ArrowUp" ? -1 : 1, true);
+        }
+      });
+      osList.addEventListener("click", function (event) {
+        var option = event.target.closest("[role='option']");
+        if (!option) return;
+        chooseOsVersionOs(option.getAttribute("data-os"));
+      });
+      osList.addEventListener("keydown", function (event) {
+        if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+          event.preventDefault();
+          moveOsPickerFocus(event.key === "ArrowUp" ? -1 : 1, false);
+        } else if (event.key === "Home" || event.key === "End") {
+          event.preventDefault();
+          var options = osPickerOptions();
+          var target = event.key === "Home" ? options[0] : options[options.length - 1];
+          if (target) target.focus();
+        } else if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          var current = event.target.closest("[role='option']");
+          if (current) chooseOsVersionOs(current.getAttribute("data-os"));
+        } else if (event.key === "Escape") {
+          event.preventDefault();
+          setOsPickerOpen(false);
+          osButton.focus();
+        } else if (event.key === "Tab") {
+          setOsPickerOpen(false);
+        }
+      });
+      document.addEventListener("click", function (event) {
+        if (!osPicker.contains(event.target)) setOsPickerOpen(false);
+      });
+    }
+  }
+
+  function osPickerOptions() {
+    var list = $("osVersionOsList");
+    return list ? Array.prototype.slice.call(list.querySelectorAll("[role='option']")) : [];
+  }
+
+  function setOsPickerOpen(open) {
+    var button = $("osVersionOsButton");
+    var list = $("osVersionOsList");
+    if (!button || !list) return;
+    list.hidden = !open;
+    button.setAttribute("aria-expanded", open ? "true" : "false");
+    if (open) {
+      var options = osPickerOptions();
+      var selected = options.filter(function (option) {
+        return option.getAttribute("aria-selected") === "true";
+      })[0];
+      (selected || options[0] || button).focus();
+    }
+  }
+
+  function moveOsPickerFocus(step, fromButton) {
+    var options = osPickerOptions();
+    if (!options.length) return;
+    var index = options.indexOf(document.activeElement);
+    if (index < 0) {
+      index = options.findIndex(function (option) {
+        return option.getAttribute("aria-selected") === "true";
+      });
+      if (!fromButton && index < 0) index = 0;
+    } else {
+      index += step;
+    }
+    if (index < 0) index = options.length - 1;
+    if (index >= options.length) index = 0;
+    options[index].focus();
+  }
+
+  function chooseOsVersionOs(key) {
+    if (!key) return;
+    state.osVersionOs = String(key);
+    setOsPickerOpen(false);
+    rerenderOsVersionGroups();
+    var button = $("osVersionOsButton");
+    if (button) button.focus();
+  }
+
+  var LINUX_VERSION_UNAVAILABLE =
+    "OS versions are unavailable for Linux because there is no way to determine a specific version for Linux through a browser, we'll just show a summary of statistics below.";
+  var OTHER_VERSION_UNAVAILABLE =
+    "We cannot determine the OS or version for these users, we'll just show a summary of the statistics below for these users.";
+
+  function syncOsVersionSelector(ordered) {
+    var button = $("osVersionOsButton");
+    var list = $("osVersionOsList");
+    var icon = $("osVersionOsButtonIcon");
+    var label = $("osVersionOsButtonLabel");
+    if (!button || !list) return;
+    var keys = ordered.map(function (group) {
+      return String(group.os);
+    });
+    if (!state.osVersionOs || keys.indexOf(String(state.osVersionOs)) === -1) {
+      state.osVersionOs = keys[0] || "";
+    }
+    var selected = String(state.osVersionOs || "");
+    if (icon) {
+      if (selected) {
+        icon.src = osIconSrc(selected);
+        icon.hidden = false;
+      } else {
+        icon.hidden = true;
+      }
+    }
+    if (label) label.textContent = selected ? osFamilyLabel(selected) : "No operating systems";
+    list.innerHTML = ordered
+      .map(function (group) {
+        var key = String(group.os);
+        var isSelected = key === selected;
+        return (
+          '<li class="os-picker-option" role="option" tabindex="-1" data-os="' +
+          escapeHtml(key) +
+          '" aria-selected="' +
+          (isSelected ? "true" : "false") +
+          '">' +
+          '<img class="os-picker-icon" src="' +
+          escapeHtml(osIconSrc(key)) +
+          '" alt="" aria-hidden="true" width="20" height="20" />' +
+          "<span>" +
+          escapeHtml(osFamilyLabel(key)) +
+          "</span></li>"
+        );
+      })
+      .join("");
+    button.disabled = ordered.length === 0;
   }
 
   async function loadPresenceOs() {
@@ -3266,6 +3440,7 @@
         return state.presenceOs;
       }
       var payload = await res.json();
+      noteStatsFallback(payload);
       var totals = payload && payload.ok && Array.isArray(payload.totals) ? payload.totals : [];
       state.presenceOs = {
         totals: totals.map(function (row) {
@@ -3443,6 +3618,7 @@
     });
     wrap.classList.remove("is-loading");
     wrap.setAttribute("aria-busy", "false");
+    syncOsVersionSelector(ordered);
     if (!ordered.length) {
       wrap.innerHTML = '<p class="muted" style="margin:0">No OS data yet — visit the main list to start collecting.</p>';
       return;
@@ -3450,15 +3626,18 @@
     var query = state.osVersionQuery || "";
     var sortMode = state.osVersionSort || "newest";
     var visible = ordered
+      .filter(function (group) {
+        return String(group.os) === String(state.osVersionOs);
+      })
       .map(function (group) {
-        if (String(group.os) === "linux") {
+        if (String(group.os) === "linux" || String(group.os) === "other") {
           return {
             group: group,
             rows: [],
             matched: [],
             latest: "",
             aggregateOnly: true,
-            show: linuxGroupMatchesQuery(group, query),
+            show: true,
           };
         }
         var rows = group.rows.slice().sort(function (a, b) {
@@ -3473,17 +3652,10 @@
           matched: matched,
           latest: latestOsVersion(group.os, group.rows),
           aggregateOnly: false,
-          show: matched.length > 0,
+          show: true,
+          noMatches: matched.length === 0,
         };
-      })
-      .filter(function (item) {
-        return !!item.show;
       });
-    if (!visible.length) {
-      wrap.innerHTML =
-        '<p class="muted" style="margin:0">No versions match “' + escapeHtml(query.trim()) + '”.</p>';
-      return;
-    }
     wrap.innerHTML = visible
       .map(function (item) {
         var group = item.group;
@@ -3492,18 +3664,7 @@
         var isLinux = !!item.aggregateOnly;
         var versionWord = group.rows.length === 1 ? "version" : "versions";
         var metaHtml = isLinux
-          ? '<span class="num">' +
-            formatInt(group.uniqueVisitors) +
-            " users</span>" +
-            '<span class="num">' +
-            formatInt(group.heartbeats) +
-            " heartbeats</span>" +
-            '<span class="num">' +
-            formatInt(group.uniqueVisitors) +
-            " unique</span>" +
-            '<span class="num">' +
-            formatSharePct(group.count, uniqueSum) +
-            " of total</span>"
+          ? ""
           : "<span>" +
             (query.trim()
               ? formatInt(rows.length) + " of " + formatInt(group.rows.length) + " " + versionWord
@@ -3515,8 +3676,34 @@
             '<span class="num">' +
             formatSharePct(group.count, uniqueSum) +
             "</span>";
+        var summaryNote =
+          String(group.os) === "linux"
+            ? LINUX_VERSION_UNAVAILABLE
+            : String(group.os) === "other"
+              ? OTHER_VERSION_UNAVAILABLE
+              : "";
+        var summaryStats = isLinux
+          ? '<div class="os-version-summary-stats">' +
+            '<div class="os-version-summary-stat"><strong>' +
+            formatInt(group.uniqueVisitors) +
+            "</strong><span>users</span></div>" +
+            '<div class="os-version-summary-stat"><strong>' +
+            formatInt(group.heartbeats) +
+            "</strong><span>heartbeats</span></div>" +
+            '<div class="os-version-summary-stat"><strong>' +
+            formatInt(group.uniqueVisitors) +
+            "</strong><span>unique</span></div>" +
+            '<div class="os-version-summary-stat"><strong>' +
+            escapeHtml(formatSharePct(group.count, uniqueSum)) +
+            "</strong><span>of total</span></div>" +
+            "</div>"
+          : "";
         var listHtml = isLinux
-          ? ""
+          ? '<p class="os-version-summary-note">' + escapeHtml(summaryNote) + "</p>" + summaryStats
+          : item.noMatches
+            ? '<p class="muted" style="margin:0;padding:0.85rem 0.9rem">No versions match “' +
+              escapeHtml(query.trim()) +
+              '”.</p>'
           : '<div class="os-version-group-list" tabindex="0">' +
             '<table><thead><tr><th>Version</th><th class="num">Uniques</th><th class="num">Heartbeats</th><th class="num">Share</th></tr></thead><tbody>' +
             rows
@@ -3749,6 +3936,7 @@
         return state.presenceHardware;
       }
       var payload = await res.json();
+      noteStatsFallback(payload);
       var mapKind = function (rows) {
         return (Array.isArray(rows) ? rows : []).map(function (row) {
           return {

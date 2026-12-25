@@ -1,8 +1,8 @@
 # Proxy List
 > [!NOTE]
-> v9.2.1 | Released: December 18, 2026
-> r329 | Last Updated: December 20, 2026
-> Total onsite links: 20930 (18952 sorted + 1978 unsorted)\
+> v9.3 | Released: December 24, 2026
+> r330 | Last Updated: December 24, 2026
+> Total onsite links: 19733 (17755 sorted + 1978 unsorted)\
 > https://yourworstnightmare1.github.io/proxy-list/
 <br>
 Welcome to the official Proxy List! This has a running list of hundreds of unblocked websites and games that anyone is free to use. We have the most popular and reliable sites here, so you'll never run out!
@@ -35,8 +35,11 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 
 ## Update Notice
 
-### Fixed
-- Fixed a bug that caused contributed links to not submit when approved through the admin panel
+- Updated filter data for all domains
+- Removed filters that kept breaking/giving warnings
+- Added statistics snapshots so users can still see statistics even the quota ends
+- Reorganized OS versions statistics
+- Fixed admin showing loading screen when the user is not an admin
 
 # 💜 Selenite
 > [!NOTE]
@@ -19052,7 +19055,43 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 
 | Locked | Link | Found Date | Username | Password | Contributor |
 | - | - | - | - | - | - |
-| | https://monkey3three.com | 23/12/2026 | N/A | N/A | [MonkeyTime3](https://github.com/MonkeyTime3)
-| | https://mathnotes.us.to | 23/12/2026 | N/A | N/A | [MonkeyTime3](https://github.com/MonkeyTime3)
-| | https://learnmaths.chickenkiller.com | 23/12/2026 | N/A | N/A | [MonkeyTime3](https://github.com/MonkeyTime3)
-| | https://monk.root.sx | 23/12/2026 | N/A | N/A | [MonkeyTime3](https://github.com/MonkeyTime3)
+| | https://monkey3three.com | 12/23/2026 | N/A | N/A | [MonkeyTime3](https://github.com/MonkeyTime3)
+| | https://mathnotes.us.to | 12/23/2026 | N/A | N/A | [MonkeyTime3](https://github.com/MonkeyTime3)
+| | https://learnmaths.chickenkiller.com | 12/23/2026 | N/A | N/A | [MonkeyTime3](https://github.com/MonkeyTime3)
+| | https://monk.root.sx | 12/23/2026 | N/A | N/A | [MonkeyTime3](https://github.com/MonkeyTime3)
+
+# 🕶️ Shadow
+> [!NOTE]
+> | Category | Capabilities | Protocol(s) | Links |
+> | - | - | - | - |
+> | pending | - | - | 22 |
+
+> [!IMPORTANT]
+> This section has not been categorized or checked for protocol(s) and capabilities.
+
+
+| Locked | Link | Found Date | Username | Password | Contributor |
+| - | - | - | - | - | - |
+|  | https://chemistrylab.ricas.eu | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://mastergeometry.cipac.sk | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://writingtutor.logia.com.ar | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://practicesat.onehourmarriage.com | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://readingclass.20hr53.fr | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://studychemistry.vipnft.me | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://dailychemistryacademy.allsafevideo.com | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://scienceguide.emarking.cl | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://writinglab.visorideags.gob.mx | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://mastercalculus.itecono.com | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://historypractice.sahajayoga.ie | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://scholarpoemsguide.byonics.web.id | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://dailypoemslessons.escuadronnomada.net | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://englishlessons.wabi.moe | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://astronomyguide.beauty.md | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://clearreadinglessons.prs7.org | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://reviewpoems.melandbri.net | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://biologypractice.hospitalmay.com | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://learnreading.crawfordhouse.org.uk | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://primeeconomicstutor.tecnoservicio.com.ar | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://physicshub.gerspower.com.mx | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+|  | https://primevocabularyprep.markschmark.com | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
+

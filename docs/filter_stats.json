@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T22:31:18Z",
-  "sorted_links": 17729,
+  "generated_at": "2026-12-25T03:03:48Z",
+  "sorted_links": 17755,
   "links_with_filter_data": 17710,
-  "links_without_filter_data": 19,
-  "filter_count": 21,
+  "links_without_filter_data": 45,
+  "filter_count": 20,
   "filters": [
     {
       "name": "AristotleK12",
@@ -164,14 +164,6 @@
       "unblocked": 5,
       "warning": 17705,
       "total": 17710
-    },
-    {
-      "name": "Results for clever-",
-      "key": "resultsforclever",
-      "blocked": 0,
-      "unblocked": 0,
-      "warning": 1,
-      "total": 1
     }
   ],
   "block_reasons": [

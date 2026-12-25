@@ -417,9 +417,130 @@
     }
     .os-version-groups {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(16.5rem, 1fr));
+      grid-template-columns: minmax(0, 1fr);
       gap: 0.85rem;
       align-items: start;
+      margin-top: 0.75rem;
+    }
+    .os-version-os-row {
+      margin-top: 0.65rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem 0.65rem;
+    }
+    .os-picker {
+      position: relative;
+      flex: 1 1 16rem;
+      min-width: 12rem;
+    }
+    .os-picker-button {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font: inherit;
+      font-size: 0.85rem;
+      padding: 0.4rem 0.55rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      cursor: pointer;
+      text-align: left;
+    }
+    .os-picker-button:focus-visible,
+    .os-picker-option:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+    .os-picker-button:disabled {
+      cursor: default;
+      opacity: 0.6;
+    }
+    .os-picker-icon {
+      width: 1.25rem;
+      height: 1.25rem;
+      flex: 0 0 1.25rem;
+      object-fit: contain;
+    }
+    .os-picker-label {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+    .os-picker-chevron {
+      color: var(--muted);
+      font-size: 0.75rem;
+    }
+    .os-picker-list {
+      position: absolute;
+      z-index: 20;
+      top: calc(100% + 4px);
+      left: 0;
+      right: 0;
+      margin: 0;
+      padding: 0.25rem;
+      list-style: none;
+      max-height: 18rem;
+      overflow: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #141414;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+    }
+    .os-picker-option {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.45rem 0.55rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .os-picker-option:hover,
+    .os-picker-option:focus,
+    .os-picker-option.is-active {
+      background: #24364a;
+    }
+    .os-picker-option[aria-selected="true"] {
+      background: #1d4f91;
+    }
+    .os-picker-option[aria-selected="true"]:hover,
+    .os-picker-option[aria-selected="true"].is-active {
+      background: #245fae;
+    }
+    .os-version-summary-note {
+      margin: 0;
+      padding: 0.85rem 0.9rem 0.25rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .os-version-summary-stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.65rem;
+      padding: 0.75rem 0.9rem 0.9rem;
+    }
+    .os-version-summary-stat {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--bg);
+      padding: 0.7rem 0.75rem;
+      min-width: 0;
+    }
+    .os-version-summary-stat strong {
+      display: block;
+      font-size: 1.15rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .os-version-summary-stat span {
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+    @media (max-width: 640px) {
+      .os-version-summary-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
     }
     .os-version-group {
       border: 1px solid var(--border);
@@ -502,7 +623,7 @@
       white-space: nowrap;
     }
     .os-version-group-list {
-      max-height: 11.5rem;
+      max-height: 28rem;
       overflow: auto;
       overscroll-behavior: contain;
     }
@@ -1475,9 +1596,9 @@
           <section class="card">
             <h2>OS versions</h2>
             <p class="hint">
-              Reported builds grouped by operating system. Search any version, or sort by newest /
-              oldest release or by heartbeat volume. Linux is shown as a single aggregate (no
-              per-version list).
+              Reported builds for the selected operating system. Search any version, or sort by
+              newest / oldest release or by heartbeat volume. Choose an operating system below to
+              see its statistics.
             </p>
             <div class="provider-search-row os-version-search-row">
               <input
@@ -1494,6 +1615,24 @@
                 <option value="uniques">Most Unique Heartbeats</option>
                 <option value="oldest">Oldest Recorded Release</option>
               </select>
+            </div>
+            <div class="os-version-os-row">
+              <span class="os-version-sort-label" id="osVersionOsLabel">Operating system</span>
+              <div class="os-picker" id="osVersionOsSelect">
+                <button
+                  type="button"
+                  class="os-picker-button"
+                  id="osVersionOsButton"
+                  aria-haspopup="listbox"
+                  aria-expanded="false"
+                  aria-labelledby="osVersionOsLabel osVersionOsButton"
+                >
+                  <img class="os-picker-icon" id="osVersionOsButtonIcon" alt="" aria-hidden="true" width="20" height="20" />
+                  <span class="os-picker-label" id="osVersionOsButtonLabel">Chrome OS</span>
+                  <span class="os-picker-chevron" aria-hidden="true">▾</span>
+                </button>
+                <ul class="os-picker-list" id="osVersionOsList" role="listbox" aria-labelledby="osVersionOsLabel" hidden></ul>
+              </div>
             </div>
             <div class="os-version-groups is-loading" id="usersOsVersionGroups" aria-busy="true">
               <section class="os-version-group" aria-hidden="true">
@@ -1702,6 +1841,6 @@
   <script src="../firebase-config.local.js"></script>
   <script src="../firebase-auth-ready.js"></script>
   <script src="../presence-client.js"></script>
-  <script src="./stats.js?v=os-version-sort-1"></script>
+  <script src="./stats.js?v=os-selector-logos-1"></script>
 </body>
 </html>

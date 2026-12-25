@@ -45,6 +45,16 @@
       "migrations_dir": "migrations"
     }
   ],
+  "kv_namespaces": [
+    {
+      "binding": "STATS_KV",
+      "id": "f2bcb795608c412986cc22d5f7b805cc",
+      "preview_id": "0967a2e7ee384f468ec8a9ff0b916a53"
+    }
+  ],
+  "triggers": {
+    "crons": ["15 * * * *"]
+  },
   "previews": {
     "vars": {
       "ENVIRONMENT": "preview",
@@ -58,6 +68,12 @@
         "database_name": "proxy-list-stats-preview",
         "database_id": "81a9f279-4608-4901-af44-09cc806357cb",
         "migrations_dir": "migrations"
+      }
+    ],
+    "kv_namespaces": [
+      {
+        "binding": "STATS_KV",
+        "id": "0967a2e7ee384f468ec8a9ff0b916a53"
       }
     ]
   }

@@ -45,8 +45,19 @@
     el.replaceChildren.apply(el, nodes);
   }
 
+  function clearLoadingPlaceholders() {
+    if (historyMeta) historyMeta.textContent = "Sign in as an admin to load review history.";
+    if (historyBody) {
+      setTbodyHtml(
+        historyBody,
+        '<tr><td class="muted" colspan="5">Waiting for admin access…</td></tr>'
+      );
+    }
+  }
+
   async function ensureAdmin(user) {
     if (!SU.isSignedInNonAnonymous(user) || !(await SU.checkSubmissionAdmin(user))) {
+      clearLoadingPlaceholders();
       if (SU.denyAdminAccess(user, gateNotice)) return false;
       redirectToMainList();
       return false;

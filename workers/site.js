@@ -81,6 +81,15 @@
  */
 import { handleAuthApi, isSubmissionAdminUid } from "./auth-api.js";
 import { maybeOfflineGate } from "./offline-gate.js";
+import {
+  enqueueStatsWrite,
+  isQuotaError,
+  quotaReason,
+  readStatsSnapshot,
+  refreshStatsSnapshot,
+  snapshotFallbackPayload,
+  statsWritesBlocked,
+} from "./stats-snapshot.js";
 
 const RATE_LIMIT_MAX = 40;
 const RATE_LIMIT_WINDOW_SEC = 3600;
@@ -167,6 +176,14 @@ const FIREBASE_AUTH_HELPER_ORIGIN = "https://proxy-list-c06ea.firebaseapp.com";
 const FIREBASE_WEB_API_KEY_FALLBACK = "AIzaSyBPXPOxZeezDBn2YtgzTsj-Dxje62lYYOQ";
 
 export default {
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(
+      refreshStatsSnapshot(env, { drainQueue: true }).catch((err) => {
+        console.error("stats_snapshot_refresh_failed", err);
+      })
+    );
+  },
+
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
@@ -209,6 +226,12 @@ export default {
       return handleLinkRatingVote(request, env, ctx);
     }
     if (url.pathname === "/api/link-rating" && request.method === "OPTIONS") {
+      return cors(new Response(null, { status: 204 }));
+    }
+    if (url.pathname === "/api/stats-snapshot" && request.method === "GET") {
+      return handleStatsSnapshot(env);
+    }
+    if (url.pathname === "/api/stats-snapshot" && request.method === "OPTIONS") {
       return cors(new Response(null, { status: 204 }));
     }
     if (url.pathname === "/api/top-opens" && request.method === "GET") {
@@ -266,7 +289,7 @@ export default {
       return cors(new Response(null, { status: 204 }));
     }
     if (url.pathname === "/api/presence-stats" && request.method === "GET") {
-      return handlePresenceStats(request, env);
+      return handlePresenceStats(request, env, ctx);
     }
     if (url.pathname === "/api/presence-stats" && request.method === "OPTIONS") {
       return cors(new Response(null, { status: 204 }));
@@ -747,8 +770,14 @@ async function d1IncrementClick(env, hash, displayUrl) {
        ON CONFLICT(kind, period) DO UPDATE SET total = click_period.total + 1, updated = excluded.updated`
     ).bind(year, now),
   ]);
-  const row = await env.DB.prepare(`SELECT count FROM link_clicks WHERE hash = ?`).bind(hash).first();
-  return Number(row && row.count) || 1;
+  try {
+    const row = await env.DB.prepare(`SELECT count FROM link_clicks WHERE hash = ?`).bind(hash).first();
+    return Number(row && row.count) || 1;
+  } catch (err) {
+    // The increment can succeed even when the follow-up read hits the D1 read quota.
+    if (isQuotaError(err)) return 1;
+    throw err;
+  }
 }
 
 async function d1GetClickCounts(env, norms) {
@@ -1468,11 +1497,28 @@ async function handleClickStatsDaily(request, env, ctx) {
       const cached = await caches.default.match(cacheReq);
       if (cached) return cached;
 
-      let days = await d1DailyCountsForHashes(env, lookback, hashes);
+      let days;
       try {
-        days = await mergeClickDailyCountsWithFirestore(env, days, hashes);
+        days = await d1DailyCountsForHashes(env, lookback, hashes);
+        try {
+          days = await mergeClickDailyCountsWithFirestore(env, days, hashes);
+        } catch (err) {
+          console.error("click_stats_daily_fs_merge_failed", err);
+        }
       } catch (err) {
-        console.error("click_stats_daily_fs_merge_failed", err);
+        const snapshot = await statsSnapshotOrNull(env);
+        if (!snapshot || !Array.isArray(snapshot.clickDaily)) throw err;
+        days = snapshot.clickDaily.slice(-lookback).map((row) => {
+          const counts = {};
+          const src = row && row.counts && typeof row.counts === "object" ? row.counts : {};
+          for (const hash of hashes) {
+            if (src[hash]) counts[hash] = Number(src[hash]) || 0;
+          }
+          return { date: row.date, counts };
+        });
+        const fallback = await statsFallbackJson(env, err, { days });
+        if (fallback) return fallback;
+        throw err;
       }
       const out = cors(
         new Response(JSON.stringify({ ok: true, via: "d1", days }), {
@@ -1493,9 +1539,20 @@ async function handleClickStatsDaily(request, env, ctx) {
     } catch (err) {
       console.error("click_stats_daily_fs_merge_failed", err);
     }
+    scheduleSnapshotRefresh(env, ctx);
     return json({ ok: true, via: "d1", days });
   } catch (err) {
     console.error("click_stats_daily_failed", err);
+    const snapshot = await statsSnapshotOrNull(env);
+    if (snapshot && Array.isArray(snapshot.clickDaily)) {
+      const days = snapshot.clickDaily.slice(-lookback).map((row) => ({
+        date: row.date,
+        total: Number(row.total) || 0,
+        counts: row.counts && typeof row.counts === "object" ? row.counts : {},
+      }));
+      const fallback = await statsFallbackJson(env, err, { days });
+      if (fallback) return fallback;
+    }
     return json({ ok: false, error: "internal_error" }, 500);
   }
 }
@@ -1517,6 +1574,15 @@ async function handleClickStatsPeriod(request, env) {
     return json({ ok: true, via: "d1", kind, periods });
   } catch (err) {
     console.error("click_stats_period_failed", err);
+    const snapshot = await statsSnapshotOrNull(env);
+    const rows = kind === "year" ? snapshot && snapshot.clickYearly : snapshot && snapshot.clickMonthly;
+    if (snapshot && Array.isArray(rows)) {
+      const fallback = await statsFallbackJson(env, err, {
+        kind,
+        periods: rows.slice(-lookback),
+      });
+      if (fallback) return fallback;
+    }
     return json({ ok: false, error: "internal_error" }, 500);
   }
 }
@@ -1825,6 +1891,13 @@ async function handlePresenceStatsDaily(request, env) {
     return json({ ok: true, via: "d1", days });
   } catch (err) {
     console.error("presence_stats_daily_failed", err);
+    const snapshot = await statsSnapshotOrNull(env);
+    if (snapshot && Array.isArray(snapshot.presenceDaily)) {
+      const fallback = await statsFallbackJson(env, err, {
+        days: snapshot.presenceDaily.slice(-lookback),
+      });
+      if (fallback) return fallback;
+    }
     return json({ ok: false, error: "internal_error" }, 500);
   }
 }
@@ -1941,6 +2014,17 @@ async function handlePresenceStatsHardware(request, env) {
     });
   } catch (err) {
     console.error("presence_stats_hardware_failed", err);
+    const snapshot = await statsSnapshotOrNull(env);
+    const hw = snapshot && snapshot.presenceHardware;
+    if (hw) {
+      const fallback = await statsFallbackJson(env, err, {
+        ram: hw.ram || [],
+        cores: hw.cores || [],
+        arch: hw.arch || [],
+        browser: hw.browser || [],
+      });
+      if (fallback) return fallback;
+    }
     return json({ ok: false, error: "internal_error" }, 500);
   }
 }
@@ -1956,6 +2040,15 @@ async function handlePresenceStatsOs(request, env) {
     return json({ ok: true, via: "d1", days: data.days, totals: data.totals });
   } catch (err) {
     console.error("presence_stats_os_failed", err);
+    const snapshot = await statsSnapshotOrNull(env);
+    const os = snapshot && snapshot.presenceOs;
+    if (os) {
+      const fallback = await statsFallbackJson(env, err, {
+        days: os.days || [],
+        totals: os.totals || [],
+      });
+      if (fallback) return fallback;
+    }
     return json({ ok: false, error: "internal_error" }, 500);
   }
 }
@@ -1977,12 +2070,21 @@ async function handlePresenceStatsPeriod(request, env) {
     return json({ ok: true, via: "d1", kind, periods });
   } catch (err) {
     console.error("presence_stats_period_failed", err);
+    const snapshot = await statsSnapshotOrNull(env);
+    const rows = kind === "year" ? snapshot && snapshot.presenceYearly : snapshot && snapshot.presenceMonthly;
+    if (snapshot && Array.isArray(rows)) {
+      const fallback = await statsFallbackJson(env, err, {
+        kind,
+        periods: rows.slice(-lookback),
+      });
+      if (fallback) return fallback;
+    }
     return json({ ok: false, error: "internal_error" }, 500);
   }
 }
 
 /** Combined daily/monthly/yearly payload for Statistics → Users (one round-trip under proxies). */
-async function handlePresenceStats(request, env) {
+async function handlePresenceStats(request, env, ctx) {
   if (!preferD1Stats(env)) {
     return json({
       ok: true,
@@ -2004,6 +2106,7 @@ async function handlePresenceStats(request, env) {
     } catch (err) {
       console.error("presence_stats_combined_fs_merge_failed", err);
     }
+    scheduleSnapshotRefresh(env, ctx);
     return json({
       ok: true,
       via: "d1",
@@ -2021,6 +2124,23 @@ async function handlePresenceStats(request, env) {
     });
   } catch (err) {
     console.error("presence_stats_failed", err);
+    const snapshot = await statsSnapshotOrNull(env);
+    if (snapshot && Array.isArray(snapshot.presenceDaily)) {
+      const fallback = await statsFallbackJson(env, err, {
+        daily: snapshot.presenceDaily,
+        monthly: (snapshot.presenceMonthly || []).map((row) => ({
+          month: row.period,
+          uniqueVisitors: row.uniqueVisitors,
+          heartbeats: row.heartbeats,
+        })),
+        yearly: (snapshot.presenceYearly || []).map((row) => ({
+          year: row.period,
+          uniqueVisitors: row.uniqueVisitors,
+          heartbeats: row.heartbeats,
+        })),
+      });
+      if (fallback) return fallback;
+    }
     return json({ ok: false, error: "internal_error" }, 500);
   }
 }
@@ -2579,20 +2699,57 @@ async function handleRecordClick(request, env, ctx) {
   const docId = await sha256Hex(norm);
   try {
     if (preferD1Stats(env)) {
-      const count = await d1IncrementClick(env, docId, displayUrl || norm);
-      memSet("c:" + norm, count, FS_CLICK_CACHE_TTL_SEC);
-      await cachePutClickNorm(norm, count, ctx);
-      return json({
-        ok: true,
-        via: "d1",
-        norm,
-        hash: docId,
-        count,
-        rate: { count: rate.count, limit: rate.limit },
-      });
+      try {
+        const count = await d1IncrementClick(env, docId, displayUrl || norm);
+        memSet("c:" + norm, count, FS_CLICK_CACHE_TTL_SEC);
+        await cachePutClickNorm(norm, count, ctx);
+        return json({
+          ok: true,
+          via: "d1",
+          norm,
+          hash: docId,
+          count,
+          rate: { count: rate.count, limit: rate.limit },
+        });
+      } catch (err) {
+        if (!isQuotaError(err)) throw err;
+        const queued = await enqueueStatsWrite(env, "click", {
+          hash: docId,
+          url: displayUrl || norm,
+          at: Date.now(),
+        });
+        if (!queued) throw err;
+        return json({
+          ok: true,
+          via: "queue",
+          queued: true,
+          norm,
+          hash: docId,
+          rate: { count: rate.count, limit: rate.limit },
+        });
+      }
     }
     if (hasFirebaseAdmin(env)) {
-      const result = await firestoreIncrementClick(env, docId, displayUrl || norm, ctx);
+      let result;
+      try {
+        result = await firestoreIncrementClick(env, docId, displayUrl || norm, ctx);
+      } catch (err) {
+        if (!isQuotaError(err)) throw err;
+        const queued = await enqueueStatsWrite(env, "click", {
+          hash: docId,
+          url: displayUrl || norm,
+          at: Date.now(),
+        });
+        if (!queued) throw err;
+        return json({
+          ok: true,
+          via: "queue",
+          queued: true,
+          norm,
+          hash: docId,
+          rate: { count: rate.count, limit: rate.limit },
+        });
+      }
       let count = Number.isFinite(result.count) ? result.count : null;
       if (count == null) {
         try {
@@ -2907,6 +3064,44 @@ async function handleLinkRatingVote(request, env, ctx) {
   }
 }
 
+async function handleStatsSnapshot(env) {
+  const snapshot = await readStatsSnapshot(env);
+  if (!snapshot) return json({ ok: false, error: "snapshot_unavailable" }, 404);
+  return json({
+    ok: true,
+    via: "snapshot",
+    capturedAt: snapshot.capturedAt,
+    snapshot,
+  });
+}
+
+async function statsSnapshotOrNull(env) {
+  try {
+    return await readStatsSnapshot(env);
+  } catch (_) {
+    return null;
+  }
+}
+
+async function statsFallbackJson(env, err, extra) {
+  const snapshot = await statsSnapshotOrNull(env);
+  if (!snapshot) return null;
+  let recordingLive = true;
+  try {
+    recordingLive = !(await statsWritesBlocked(env));
+  } catch (_) {}
+  return json(snapshotFallbackPayload(snapshot, quotaReason(err), recordingLive, extra));
+}
+
+function scheduleSnapshotRefresh(env, ctx) {
+  if (!ctx || typeof ctx.waitUntil !== "function") return;
+  ctx.waitUntil(
+    refreshStatsSnapshot(env).catch((err) => {
+      console.error("stats_snapshot_refresh_failed", err);
+    })
+  );
+}
+
 async function handleTopOpens(request, env, ctx) {
   const memHit = memGet("top-opens");
   if (memHit !== undefined) {
@@ -2950,6 +3145,7 @@ async function handleTopOpens(request, env, ctx) {
     } else {
       links = await firestoreTopOpens(env, TOP_OPENS_LIMIT);
     }
+    if (links.length > 0) scheduleSnapshotRefresh(env, ctx);
     let payload = JSON.stringify({ ok: true, links, via });
     // Cache failures briefly too, so a quota outage isn't re-queried on every page view.
     const ttl = links.length > 0 ? TOP_OPENS_CACHE_TTL_SEC : TOP_OPENS_FAIL_TTL_SEC;
@@ -2999,6 +3195,13 @@ async function handleTopOpens(request, env, ctx) {
     return cors(res);
   } catch (err) {
     console.error("top_opens_failed", err);
+    const snapshot = await statsSnapshotOrNull(env);
+    if (snapshot && Array.isArray(snapshot.topOpens) && snapshot.topOpens.length) {
+      const fallback = await statsFallbackJson(env, err, {
+        links: snapshot.topOpens,
+      });
+      if (fallback) return fallback;
+    }
     return json({ ok: false, error: "internal_error" }, 500);
   }
 }
@@ -3278,7 +3481,7 @@ async function handlePresencePing(request, env, ctx) {
 
   try {
     if (preferD1Stats(env)) {
-      await d1RecordPresence(env, {
+      const presenceWrite = {
         now,
         firstDay,
         firstHour,
@@ -3294,7 +3497,40 @@ async function handlePresencePing(request, env, ctx) {
         cores: body && body.cores,
         arch: body && body.arch,
         browser: body && body.browser,
-      });
+      };
+      try {
+        await d1RecordPresence(env, presenceWrite);
+      } catch (err) {
+        if (!isQuotaError(err)) throw err;
+        const queued = await enqueueStatsWrite(env, "presence", {
+          at: now.getTime(),
+          firstDay,
+          firstHour,
+          firstMonth,
+          firstYear,
+          firstSignedInDay,
+          firstUserDay,
+          uidHash: uidHash || "",
+          label,
+          os: sanitizePresenceOs(presenceWrite.os),
+          osVersion: sanitizePresenceOsVersion(presenceWrite.osVersion),
+          ram: sanitizePresenceRam(presenceWrite.ram),
+          cores: sanitizePresenceCores(presenceWrite.cores),
+          arch: sanitizePresenceArch(presenceWrite.arch),
+          browser: sanitizePresenceBrowser(presenceWrite.browser),
+        });
+        if (!queued) throw err;
+        return json({
+          ok: true,
+          via: "queue",
+          queued: true,
+          active,
+          day,
+          firstDay,
+          firstHour,
+          rate: { count: rate.count, limit: rate.limit },
+        });
+      }
       return json({
         ok: true,
         via: "d1",
@@ -3306,17 +3542,49 @@ async function handlePresencePing(request, env, ctx) {
       });
     }
     if (hasFirebaseAdmin(env)) {
-      await firestoreRecordPresence(env, {
-        now,
-        firstDay,
-        firstHour,
-        firstMonth,
-        firstYear,
-        firstSignedInDay,
-        firstUserDay,
-        uidHash: uidHash || "",
-        label,
-      });
+      try {
+        await firestoreRecordPresence(env, {
+          now,
+          firstDay,
+          firstHour,
+          firstMonth,
+          firstYear,
+          firstSignedInDay,
+          firstUserDay,
+          uidHash: uidHash || "",
+          label,
+        });
+      } catch (err) {
+        if (!isQuotaError(err)) throw err;
+        const queued = await enqueueStatsWrite(env, "presence", {
+          at: now.getTime(),
+          firstDay,
+          firstHour,
+          firstMonth,
+          firstYear,
+          firstSignedInDay,
+          firstUserDay,
+          uidHash: uidHash || "",
+          label,
+          os: sanitizePresenceOs(body && body.os),
+          osVersion: sanitizePresenceOsVersion(body && body.osVersion),
+          ram: sanitizePresenceRam(body && body.ram),
+          cores: sanitizePresenceCores(body && body.cores),
+          arch: sanitizePresenceArch(body && body.arch),
+          browser: sanitizePresenceBrowser(body && body.browser),
+        });
+        if (!queued) throw err;
+        return json({
+          ok: true,
+          via: "queue",
+          queued: true,
+          active,
+          day,
+          firstDay,
+          firstHour,
+          rate: { count: rate.count, limit: rate.limit },
+        });
+      }
       return json({
         ok: true,
         via: "firestore",

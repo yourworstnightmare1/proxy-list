@@ -202266,12 +202266,6 @@
     "source_author": "gn-math",
     "providers": [
       {
-        "provider": "Results for clever-",
-        "category": "Unknown",
-        "status": "warning",
-        "icon": "⚠️"
-      },
-      {
         "provider": "FortiGuard",
         "category": "Web Hosting",
         "status": "unblocked",
@@ -202395,8 +202389,8 @@
     "summary": {
       "blocked": 9,
       "unblocked": 9,
-      "warning": 3,
-      "total": 21
+      "warning": 2,
+      "total": 20
     },
     "raw_excerpt": "Results for clever-error-logging-in.web.app\n**🛡️ FortiGuard** (Web Hosting) ✅\n**🚦 Lightspeed** (Security - Proxy) ❌\n**🔥 Palo Alto** (Web-Hosting) ✅\n**🧱 Blocksi Web** (Business: Web Hosting) ✅\n**🧱 Blocksi AI** (Web Hosting) ✅\n**🌐 Linewize** (blocklist.proxies) ❌\n**☁️ Cisco Umbrella** (Web Hosting) ❌\n**⚛️ Securly** (Anonymous proxies) ❌\n**🔒 GoGuardian** (Uncategorized) ❌\n**🏫 LanSchool** (LanSchool) ✅\n**🧹 ContentKeeper** (Proxies:Filtering-Bypass (Global)) ❌\n**🥏 AristotleK12** (app) ❌\n**🌳 Senso Cloud** (Server Hosting) ❌\n**😈 Deledao** (Unclassified) ✅\n**💼 iBoss** (Web Proxies) ❌\n**🛏️ Sophos** (INFORMATION_TECHNOLOGY) ✅\n**🐍 Barracuda** (online-services) ✅\n**🎙️ Qustodio** Error - ⚠️ report to breadbb\n**🛢️ DNSFilter** (Information Technology) ✅\n**🧑‍🎓 StudentKeeper** ⏱️ Timed out\nAll checkers use the default settings, your school may be different!"
   },

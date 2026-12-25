@@ -174,7 +174,7 @@ def aggregate(links: list[dict], linklens: dict) -> dict:
                 continue
             label = canonical_provider_label(p.get("provider"))
             key = normalize_filter_key(label)
-            if not key:
+            if not key or label.lower().startswith("results for") or label.lower().startswith("all checkers"):
                 continue
             status = normalize_status(p.get("status"))
             if not status:

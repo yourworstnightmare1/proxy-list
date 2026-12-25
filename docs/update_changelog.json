@@ -2,6 +2,12 @@
   "_note": "Archived site update notices. Regenerate history with: python3 scripts/build_update_changelog.py",
   "entries": [
     {
+      "version": "v9.3",
+      "revision": "r330",
+      "released": "December 24, 2026",
+      "update_notice": "- Updated filter data for all domains\n- Removed filters that kept breaking/giving warnings\n- Added statistics snapshots so users can still see statistics even the quota ends\n- Reorganized OS versions statistics\n- Fixed admin showing loading screen when the user is not an admin"
+    },
+    {
       "version": "v9.2.1",
       "revision": "r329",
       "released": "December 20, 2026",
