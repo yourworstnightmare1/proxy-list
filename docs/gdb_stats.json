@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T04:21:26Z",
+  "generated_at": "2026-12-25T13:02:12Z",
   "snapshot_date": "2026-12-25",
   "catalog_count": 34,
-  "total_entries": 36522,
-  "unique_games": 28831,
+  "total_entries": 36564,
+  "unique_games": 28848,
   "catalogs": [
     {
       "tag": "gdb:unblockedzone",
@@ -152,7 +152,7 @@
     {
       "tag": "gdb:melonsoda",
       "label": "Melon Soda",
-      "count": 0,
+      "count": 42,
       "empty": false
     },
     {
@@ -4323,7 +4323,7 @@
         "gdb:utopia": 275,
         "gdb:flux": 1741,
         "gdb:greenis": 208,
-        "gdb:melonsoda": 0,
+        "gdb:melonsoda": 42,
         "gdb:edurocks": 0,
         "gdb:timmy": 0,
         "gdb:zane": 527,
@@ -4334,8 +4334,8 @@
         "gdb:fyinx": 0,
         "gdb:nexora": 401
       },
-      "total_entries": 36522,
-      "unique_games": 28831
+      "total_entries": 36564,
+      "unique_games": 28848
     }
   ],
   "latest_changes": {
@@ -4561,52 +4561,9 @@
       "gdb:melonsoda": {
         "label": "Melon Soda",
         "added": [],
-        "removed": [
-          "-b",
-          "Bad Time Simulator",
-          "Baldi Balds The Universe",
-          "Baldis Basics Classic Remastered",
-          "Bart Bash",
-          "Bart Blast",
-          "BloodMoney",
-          "CaseOh's Basics in Eating and Fast Food",
-          "Cat Mario",
-          "CrazyCattle3D",
-          "Dinosaur Game",
-          "Doki Doki Liturature Club",
-          "Doom",
-          "Eggy Car",
-          "Friday Night Funkin",
-          "Gacha Life",
-          "Geometry Dash Lite",
-          "Gravity Mod",
-          "Happy Wheels",
-          "Jelly Mario",
-          "Mario's Mystery Meat",
-          "Minus THREE",
-          "Minus Three (remastered)",
-          "osu!",
-          "OVO",
-          "Pneumonoultramicroscopicsilicovolcanoconiosis",
-          "Raldi's Crackhouse",
-          "Rodha",
-          "Sandboxels",
-          "Sprunki",
-          "The Math Is Leaking",
-          "Three",
-          "t³ (T cubed)",
-          "UvuvwevwevweOnyetenvewveUgwemubwemOssas (Baldi Mod)",
-          "We Become What We Behold",
-          "Yume Nikki",
-          "太鼓の達人DS タッチでドコドン！",
-          "東方夢時空",
-          "東方封魔録",
-          "東方幻想郷",
-          "東方怪綺談",
-          "東方靈異伝"
-        ],
+        "removed": [],
         "added_count": 0,
-        "removed_count": 42,
+        "removed_count": 0,
         "added_truncated": 0,
         "removed_truncated": 0
       },
@@ -4694,220 +4651,9 @@
     },
     "all": {
       "added": [],
-      "removed": [
-        {
-          "name": "-b",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Bad Time Simulator",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Baldi Balds The Universe",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Baldis Basics Classic Remastered",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Bart Bash",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Bart Blast",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "BloodMoney",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "CaseOh's Basics in Eating and Fast Food",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Cat Mario",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "CrazyCattle3D",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Dinosaur Game",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Doki Doki Liturature Club",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Doom",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Eggy Car",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Friday Night Funkin",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Gacha Life",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Geometry Dash Lite",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Gravity Mod",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Happy Wheels",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Jelly Mario",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Mario's Mystery Meat",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Minus THREE",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Minus Three (remastered)",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "osu!",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "OVO",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Pneumonoultramicroscopicsilicovolcanoconiosis",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Raldi's Crackhouse",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Rodha",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Sandboxels",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Sprunki",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "The Math Is Leaking",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Three",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "t³ (T cubed)",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "UvuvwevwevweOnyetenvewveUgwemubwemOssas (Baldi Mod)",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "We Become What We Behold",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "Yume Nikki",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "太鼓の達人DS タッチでドコドン！",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "東方夢時空",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "東方封魔録",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "東方幻想郷",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "東方怪綺談",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        },
-        {
-          "name": "東方靈異伝",
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda"
-        }
-      ],
+      "removed": [],
       "added_count": 0,
-      "removed_count": 42,
+      "removed_count": 0,
       "added_truncated": 0,
       "removed_truncated": 0
     }
@@ -4916,19 +4662,10 @@
     {
       "date": "2026-12-25",
       "kind": "diff",
-      "catalogs_touched": [
-        "gdb:melonsoda"
-      ],
+      "catalogs_touched": [],
       "added": 0,
-      "removed": 42,
-      "by_catalog": [
-        {
-          "tag": "gdb:melonsoda",
-          "label": "Melon Soda",
-          "added": 0,
-          "removed": 42
-        }
-      ]
+      "removed": 0,
+      "by_catalog": []
     },
     {
       "date": "2026-12-24",
