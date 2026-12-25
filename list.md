@@ -19056,39 +19056,3 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://mathnotes.us.to | 12/23/2026 | N/A | N/A | [MonkeyTime3](https://github.com/MonkeyTime3)
 | | https://learnmaths.chickenkiller.com | 12/23/2026 | N/A | N/A | [MonkeyTime3](https://github.com/MonkeyTime3)
 | | https://monk.root.sx | 12/23/2026 | N/A | N/A | [MonkeyTime3](https://github.com/MonkeyTime3)
-
-# 🕶️ Shadow
-> [!NOTE]
-> | Category | Capabilities | Protocol(s) | Links |
-> | - | - | - | - |
-> | pending | - | - | 22 |
-
-> [!IMPORTANT]
-> This section has not been categorized or checked for protocol(s) and capabilities.
-
-
-| Locked | Link | Found Date | Username | Password | Contributor |
-| - | - | - | - | - | - |
-|  | https://chemistrylab.ricas.eu | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://mastergeometry.cipac.sk | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://writingtutor.logia.com.ar | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://practicesat.onehourmarriage.com | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://readingclass.20hr53.fr | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://studychemistry.vipnft.me | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://dailychemistryacademy.allsafevideo.com | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://scienceguide.emarking.cl | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://writinglab.visorideags.gob.mx | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://mastercalculus.itecono.com | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://historypractice.sahajayoga.ie | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://scholarpoemsguide.byonics.web.id | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://dailypoemslessons.escuadronnomada.net | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://englishlessons.wabi.moe | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://astronomyguide.beauty.md | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://clearreadinglessons.prs7.org | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://reviewpoems.melandbri.net | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://biologypractice.hospitalmay.com | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://learnreading.crawfordhouse.org.uk | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://primeeconomicstutor.tecnoservicio.com.ar | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://physicshub.gerspower.com.mx | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://primevocabularyprep.markschmark.com | 12/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-
