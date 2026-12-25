@@ -3860,7 +3860,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://lunar.record-point.com.au | 9/4/2026 | N/A | N/A | [Vexo-Sirramenboi](https://github.com/Vexo-Sirramenboi)
 |  | https://amazinging.krepche.com | 9/4/2026 | N/A | N/A | [Vexo-Sirramenboi](https://github.com/Vexo-Sirramenboi)
 |  | https://digit.rocketpride.com | 9/4/2026 | N/A | N/A | [Vexo-Sirramenboi](https://github.com/Vexo-Sirramenboi)
-|  | https://master.robertschulze.name | 9/4/2026 | N/A | N/A | [Vexo-Sirramenboi](https://github.com/Vexo-Sirramenboi)
 
 # 👻 Ghost
 > [!NOTE]
@@ -4787,7 +4786,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://studyhub.gsxpress.com.my | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://studyhub-science.cnstefancelmare.ro | 12/18/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://allowed.unleashedvr.com | 9/4/2026 | N/A | N/A | [Vexo-Sirramenboi](https://github.com/Vexo-Sirramenboi)
-|  | https://new.robertschulze.name | 9/4/2026 | N/A | N/A | [Vexo-Sirramenboi](https://github.com/Vexo-Sirramenboi)
 
 # 🍓 Strawberri
 > [!NOTE]
@@ -18906,7 +18904,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | https://d39syz90mj03qm.cloudfront.net/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://dxi6kxkjfsswh.cloudfront.net/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | https://d2dqerhwqxradi.cloudfront.net/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | https://math.edu.port0.org | 10/2/2026 | N/A | N/A | [0800](https://github.com/0800WebDev)
 
 # Doge
 > [!NOTE]
