@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T22:37:50Z",
-  "snapshot_date": "2026-12-25",
+  "generated_at": "2026-12-26T04:19:36Z",
+  "snapshot_date": "2026-12-26",
   "catalog_count": 34,
-  "total_entries": 36549,
-  "unique_games": 28837,
+  "total_entries": 36591,
+  "unique_games": 28854,
   "catalogs": [
     {
       "tag": "gdb:unblockedzone",
@@ -152,7 +152,7 @@
     {
       "tag": "gdb:melonsoda",
       "label": "Melon Soda",
-      "count": 0,
+      "count": 42,
       "empty": false
     },
     {
@@ -4336,10 +4336,51 @@
       },
       "total_entries": 36549,
       "unique_games": 28837
+    },
+    {
+      "date": "2026-12-26",
+      "counts": {
+        "gdb:unblockedzone": 0,
+        "gdb:gn-math": 903,
+        "gdb:luminsdk": 903,
+        "gdb:noahs-tutoring": 0,
+        "gdb:elite-games": 325,
+        "gdb:ultimate-game-stash": 2446,
+        "gdb:seraph": 500,
+        "gdb:chicken-kings-vault": 821,
+        "gdb:lucide": 903,
+        "gdb:sdxp": 0,
+        "gdb:duckmath": 498,
+        "gdb:ccported": 22,
+        "gdb:selenite": 266,
+        "gdb:radon": 302,
+        "gdb:truffled": 0,
+        "gdb:totally-science": 0,
+        "gdb:petezah": 1121,
+        "gdb:frogies-arcade": 0,
+        "gdb:space": 0,
+        "gdb:boredom": 11,
+        "gdb:dogeub": 20739,
+        "gdb:utopia": 275,
+        "gdb:flux": 1741,
+        "gdb:greenis": 208,
+        "gdb:melonsoda": 42,
+        "gdb:edurocks": 0,
+        "gdb:timmy": 0,
+        "gdb:zane": 527,
+        "gdb:3kh0": 145,
+        "gdb:alexr": 676,
+        "gdb:hydra": 1641,
+        "gdb:diesmos": 1175,
+        "gdb:fyinx": 0,
+        "gdb:nexora": 401
+      },
+      "total_entries": 36591,
+      "unique_games": 28854
     }
   ],
   "latest_changes": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "is_baseline": false,
     "by_catalog": {
       "gdb:unblockedzone": {
@@ -4353,38 +4394,18 @@
       },
       "gdb:gn-math": {
         "label": "gn-math",
-        "added": [
-          "Mario Kart 64",
-          "Mario vs Luigi Online",
-          "Need for Speed 2",
-          "New Super Mario Bros",
-          "Pokemon Generation 3 Evolved",
-          "Pokémon ROWE",
-          "Pokémon Too Many Types",
-          "Pokémon Too Many Types 2",
-          "Super Mario Mon"
-        ],
+        "added": [],
         "removed": [],
-        "added_count": 9,
+        "added_count": 0,
         "removed_count": 0,
         "added_truncated": 0,
         "removed_truncated": 0
       },
       "gdb:luminsdk": {
         "label": "Lumin SDK",
-        "added": [
-          "Mario Kart 64",
-          "Mario vs Luigi Online",
-          "Need for Speed 2",
-          "New Super Mario Bros",
-          "Pokemon Generation 3 Evolved",
-          "Pokémon ROWE",
-          "Pokémon Too Many Types",
-          "Pokémon Too Many Types 2",
-          "Super Mario Mon"
-        ],
+        "added": [],
         "removed": [],
-        "added_count": 9,
+        "added_count": 0,
         "removed_count": 0,
         "added_truncated": 0,
         "removed_truncated": 0
@@ -4436,19 +4457,9 @@
       },
       "gdb:lucide": {
         "label": "Lucide",
-        "added": [
-          "Mario Kart 64",
-          "Mario vs Luigi Online",
-          "Need for Speed 2",
-          "New Super Mario Bros",
-          "Pokemon Generation 3 Evolved",
-          "Pokémon ROWE",
-          "Pokémon Too Many Types",
-          "Pokémon Too Many Types 2",
-          "Super Mario Mon"
-        ],
+        "added": [],
         "removed": [],
-        "added_count": 9,
+        "added_count": 0,
         "removed_count": 0,
         "added_truncated": 0,
         "removed_truncated": 0
@@ -4590,8 +4601,7 @@
       },
       "gdb:melonsoda": {
         "label": "Melon Soda",
-        "added": [],
-        "removed": [
+        "added": [
           "-b",
           "Bad Time Simulator",
           "Baldi Balds The Universe",
@@ -4635,8 +4645,9 @@
           "東方怪綺談",
           "東方靈異伝"
         ],
-        "added_count": 0,
-        "removed_count": 42,
+        "removed": [],
+        "added_count": 42,
+        "removed_count": 0,
         "added_truncated": 0,
         "removed_truncated": 0
       },
@@ -4724,143 +4735,6 @@
     },
     "all": {
       "added": [
-        {
-          "name": "Mario Kart 64",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Mario Kart 64",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Mario Kart 64",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Mario vs Luigi Online",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Mario vs Luigi Online",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Mario vs Luigi Online",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Need for Speed 2",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Need for Speed 2",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Need for Speed 2",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "New Super Mario Bros",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "New Super Mario Bros",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "New Super Mario Bros",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Pokemon Generation 3 Evolved",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Pokemon Generation 3 Evolved",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Pokemon Generation 3 Evolved",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Pokémon ROWE",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Pokémon ROWE",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Pokémon ROWE",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Pokémon Too Many Types",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Pokémon Too Many Types",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Pokémon Too Many Types",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Pokémon Too Many Types 2",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Pokémon Too Many Types 2",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Pokémon Too Many Types 2",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        },
-        {
-          "name": "Super Mario Mon",
-          "tag": "gdb:gn-math",
-          "label": "gn-math"
-        },
-        {
-          "name": "Super Mario Mon",
-          "tag": "gdb:luminsdk",
-          "label": "Lumin SDK"
-        },
-        {
-          "name": "Super Mario Mon",
-          "tag": "gdb:lucide",
-          "label": "Lucide"
-        }
-      ],
-      "removed": [
         {
           "name": "-b",
           "tag": "gdb:melonsoda",
@@ -5072,13 +4946,31 @@
           "label": "Melon Soda"
         }
       ],
-      "added_count": 27,
-      "removed_count": 42,
+      "removed": [],
+      "added_count": 42,
+      "removed_count": 0,
       "added_truncated": 0,
       "removed_truncated": 0
     }
   },
   "modifications": [
+    {
+      "date": "2026-12-26",
+      "kind": "diff",
+      "catalogs_touched": [
+        "gdb:melonsoda"
+      ],
+      "added": 42,
+      "removed": 0,
+      "by_catalog": [
+        {
+          "tag": "gdb:melonsoda",
+          "label": "Melon Soda",
+          "added": 42,
+          "removed": 0
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "kind": "diff",
@@ -5931,23 +5823,6 @@
           "label": "CCPorted",
           "added": 1,
           "removed": 0
-        }
-      ]
-    },
-    {
-      "date": "2026-10-23",
-      "kind": "diff",
-      "catalogs_touched": [
-        "gdb:ccported"
-      ],
-      "added": 0,
-      "removed": 1,
-      "by_catalog": [
-        {
-          "tag": "gdb:ccported",
-          "label": "CCPorted",
-          "added": 0,
-          "removed": 1
         }
       ]
     }
