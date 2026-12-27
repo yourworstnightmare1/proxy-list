@@ -1,7 +1,7 @@
 # Proxy List
 > [!NOTE]
 > v9.3 | Released: December 24, 2026
-> r332 | Last Updated: December 27, 2026
+> r333 | Last Updated: December 27, 2026
 > Total onsite links: 19733 (17755 sorted + 1978 unsorted)\
 > https://yourworstnightmare1.github.io/proxy-list/
 <br>
@@ -2563,7 +2563,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | Proxy/Games | GDB:luminsdk | Scramjet, Ultraviolet | 443 |
+> | Proxy/Games | GDB:luminsdk | Scramjet, Ultraviolet | 442 |
 > [!IMPORTANT]
 > site has a bunch of ad popup windows, you can close these. it's recommended you use uBlock Origin to view this site without those popups
 
@@ -2583,7 +2583,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | | https://mrspechan.com/ | 5/15/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://creativefish.org/ | 5/15/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://f2fenglish.org/ | 5/15/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://iqia.org/ | 5/15/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://brooklyndancefestival.org/ | 5/15/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://motor-cycle-part.org/ | 5/15/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://buildmyplays.org/ | 5/15/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -15575,7 +15574,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 |  | http://fnamkdmjpm.marcman-perfume.com/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://pbswczgjxz.eglobaltravelmedia.asia/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://pjunqpriui.rednutricional.cl/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-|  | http://zvktoxavdn.epsilontravel.com.ar/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://ifbcmhigup.johnanddenise.org.uk/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://fqijnqhkrv.eggvena.eu/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 |  | http://bxbhbfwqga.nextcomm.com.ar/ | 12/10/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
@@ -18093,7 +18091,7 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 > [!NOTE]
 > | Category | Capabilities | Protocol(s) | Links |
 > | - | - | - | - |
-> | pending | - | - | 12 |
+> | pending | - | - | 11 |
 > [!IMPORTANT]
 > This section has not been categorized or checked for protocol(s) and capabilities.
 
@@ -18101,7 +18099,6 @@ I am aware that link click counts, ratings, and other things dependent on Fireba
 | - | - | - | - | - | - |
 | | https://learninghelp.edu.pulsaudio.ro/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://ddfg.pulsaudio.ro/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
-| | https://wefr.pulsaudio.ro/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://learninghelp.lakeballs.fi/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://learninghelp.truefruit.tw/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)
 | | https://learninghelp.edu.truefruit.tw/ | 10/24/2026 | N/A | N/A | [yourworstnightmare1](https://github.com/yourworstnightmare1)

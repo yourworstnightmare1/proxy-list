@@ -1,169 +1,169 @@
 {
-  "generated_at": "2026-12-27T12:38:04Z",
-  "sorted_links": 17716,
-  "links_with_filter_data": 17693,
+  "generated_at": "2026-12-27T21:54:27Z",
+  "sorted_links": 17713,
+  "links_with_filter_data": 17690,
   "links_without_filter_data": 23,
   "filter_count": 20,
   "filters": [
     {
       "name": "AristotleK12",
       "key": "aristotlek12",
-      "blocked": 13894,
-      "unblocked": 3799,
+      "blocked": 13892,
+      "unblocked": 3798,
       "warning": 0,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "GoGuardian",
       "key": "goguardian",
-      "blocked": 11239,
-      "unblocked": 6454,
+      "blocked": 11238,
+      "unblocked": 6452,
       "warning": 0,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "iBoss",
       "key": "iboss",
-      "blocked": 10807,
-      "unblocked": 6886,
+      "blocked": 10805,
+      "unblocked": 6885,
       "warning": 0,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "Deledao",
       "key": "deledao",
-      "blocked": 9308,
-      "unblocked": 8039,
+      "blocked": 9306,
+      "unblocked": 8038,
       "warning": 346,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "Lightspeed",
       "key": "lightspeed",
-      "blocked": 6536,
+      "blocked": 6533,
       "unblocked": 11157,
       "warning": 0,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "Securly",
       "key": "securly",
-      "blocked": 6452,
+      "blocked": 6449,
       "unblocked": 11241,
       "warning": 0,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "Linewize",
       "key": "linewize",
-      "blocked": 6304,
+      "blocked": 6301,
       "unblocked": 11389,
       "warning": 0,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "ContentKeeper",
       "key": "contentkeeper",
-      "blocked": 5843,
+      "blocked": 5840,
       "unblocked": 11848,
       "warning": 2,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "Blocksi Web",
       "key": "blocksiweb",
-      "blocked": 4632,
-      "unblocked": 13061,
+      "blocked": 4631,
+      "unblocked": 13059,
       "warning": 0,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "Senso Cloud",
       "key": "sensocloud",
-      "blocked": 2738,
-      "unblocked": 14955,
+      "blocked": 2737,
+      "unblocked": 14953,
       "warning": 0,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "Cisco Umbrella",
       "key": "ciscoumbrella",
-      "blocked": 2497,
-      "unblocked": 15194,
+      "blocked": 2496,
+      "unblocked": 15192,
       "warning": 2,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "Sophos",
       "key": "sophos",
-      "blocked": 2298,
-      "unblocked": 15395,
+      "blocked": 2297,
+      "unblocked": 15393,
       "warning": 0,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "FortiGuard",
       "key": "fortiguard",
-      "blocked": 1704,
-      "unblocked": 15989,
+      "blocked": 1703,
+      "unblocked": 15987,
       "warning": 0,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "LanSchool",
       "key": "lanschool",
       "blocked": 1667,
-      "unblocked": 16021,
+      "unblocked": 16018,
       "warning": 0,
-      "total": 17688
+      "total": 17685
     },
     {
       "name": "Palo Alto",
       "key": "paloalto",
-      "blocked": 1596,
-      "unblocked": 16096,
+      "blocked": 1594,
+      "unblocked": 16095,
       "warning": 1,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "Barracuda",
       "key": "barracuda",
-      "blocked": 1419,
-      "unblocked": 16274,
+      "blocked": 1418,
+      "unblocked": 16272,
       "warning": 0,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "DNSFilter",
       "key": "dnsfilter",
       "blocked": 438,
-      "unblocked": 17255,
+      "unblocked": 17252,
       "warning": 0,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "Blocksi AI",
       "key": "blocksiai",
-      "blocked": 309,
-      "unblocked": 17384,
+      "blocked": 308,
+      "unblocked": 17382,
       "warning": 0,
-      "total": 17693
+      "total": 17690
     },
     {
       "name": "Qustodio",
       "key": "qustodio",
       "blocked": 2,
       "unblocked": 3,
-      "warning": 17688,
-      "total": 17693
+      "warning": 17685,
+      "total": 17690
     },
     {
       "name": "StudentKeeper",
       "key": "studentkeeper",
       "blocked": 0,
       "unblocked": 5,
-      "warning": 17688,
-      "total": 17693
+      "warning": 17685,
+      "total": 17690
     }
   ],
   "block_reasons": [
@@ -189,37 +189,37 @@
     },
     {
       "reason": "Proxy and VPN services",
-      "count": 6814,
+      "count": 6813,
       "by_filter": [
         {
           "name": "Deledao",
-          "count": 6814
+          "count": 6813
         }
       ]
     },
     {
       "reason": "blocklist.proxies",
-      "count": 5666,
+      "count": 5663,
       "by_filter": [
         {
           "name": "Linewize",
-          "count": 5666
+          "count": 5663
         }
       ]
     },
     {
       "reason": "Anonymous proxies",
-      "count": 5536,
+      "count": 5534,
       "by_filter": [
         {
           "name": "Securly",
-          "count": 5536
+          "count": 5534
         }
       ]
     },
     {
       "reason": "Uncategorized",
-      "count": 5385,
+      "count": 5384,
       "by_filter": [
         {
           "name": "GoGuardian",
@@ -227,7 +227,7 @@
         },
         {
           "name": "Senso Cloud",
-          "count": 1631
+          "count": 1630
         },
         {
           "name": "Barracuda",
@@ -241,35 +241,35 @@
     },
     {
       "reason": "Proxies:Filtering-Bypass (Global)",
-      "count": 4424,
+      "count": 4421,
       "by_filter": [
         {
           "name": "ContentKeeper",
-          "count": 4424
+          "count": 4421
         }
       ]
     },
     {
       "reason": "Proxy",
-      "count": 4221,
+      "count": 4218,
       "by_filter": [
         {
           "name": "AristotleK12",
-          "count": 2889
+          "count": 2887
         },
         {
           "name": "GoGuardian",
-          "count": 1332
+          "count": 1331
         }
       ]
     },
     {
       "reason": "Security - Domain Sharing",
-      "count": 3461,
+      "count": 3460,
       "by_filter": [
         {
           "name": "Lightspeed",
-          "count": 3461
+          "count": 3460
         }
       ]
     },
@@ -335,11 +335,11 @@
     },
     {
       "reason": "Phishing",
-      "count": 1915,
+      "count": 1914,
       "by_filter": [
         {
           "name": "FortiGuard",
-          "count": 1030
+          "count": 1029
         },
         {
           "name": "iBoss",
@@ -361,11 +361,11 @@
     },
     {
       "reason": "Security - Proxy",
-      "count": 1856,
+      "count": 1854,
       "by_filter": [
         {
           "name": "Lightspeed",
-          "count": 1856
+          "count": 1854
         }
       ]
     },
@@ -381,11 +381,11 @@
     },
     {
       "reason": "Web Hosting",
-      "count": 1759,
+      "count": 1758,
       "by_filter": [
         {
           "name": "Cisco Umbrella",
-          "count": 1734
+          "count": 1733
         },
         {
           "name": "iBoss",
@@ -395,11 +395,11 @@
     },
     {
       "reason": "Web Proxies",
-      "count": 1369,
+      "count": 1368,
       "by_filter": [
         {
           "name": "iBoss",
-          "count": 1369
+          "count": 1368
         }
       ]
     },
@@ -445,11 +445,11 @@
     },
     {
       "reason": "business",
-      "count": 1028,
+      "count": 1027,
       "by_filter": [
         {
           "name": "Barracuda",
-          "count": 1028
+          "count": 1027
         }
       ]
     },
@@ -475,11 +475,11 @@
     },
     {
       "reason": "Security Risk: Phishing",
-      "count": 891,
+      "count": 890,
       "by_filter": [
         {
           "name": "Blocksi Web",
-          "count": 891
+          "count": 890
         }
       ]
     },
@@ -665,11 +665,11 @@
     },
     {
       "reason": "Proxy-Avoidance-and-Anonymizers",
-      "count": 348,
+      "count": 347,
       "by_filter": [
         {
           "name": "Palo Alto",
-          "count": 348
+          "count": 347
         }
       ]
     },
@@ -867,11 +867,11 @@
     },
     {
       "reason": "Shopping",
-      "count": 82,
+      "count": 79,
       "by_filter": [
         {
           "name": "iBoss",
-          "count": 29
+          "count": 28
         },
         {
           "name": "FortiGuard",
@@ -879,11 +879,11 @@
         },
         {
           "name": "Palo Alto",
-          "count": 21
+          "count": 20
         },
         {
           "name": "Deledao",
-          "count": 10
+          "count": 9
         },
         {
           "name": "AristotleK12",
@@ -1003,11 +1003,11 @@
     },
     {
       "reason": "Meaningless Content",
-      "count": 59,
+      "count": 58,
       "by_filter": [
         {
           "name": "Blocksi AI",
-          "count": 48
+          "count": 47
         },
         {
           "name": "FortiGuard",
@@ -1334,16 +1334,6 @@
       ]
     },
     {
-      "reason": "Anonymous proxies, E-commerce/Shopping",
-      "count": 19,
-      "by_filter": [
-        {
-          "name": "Securly",
-          "count": 19
-        }
-      ]
-    },
-    {
       "reason": "ENTERTAINMENT",
       "count": 19,
       "by_filter": [
@@ -1408,6 +1398,16 @@
         {
           "name": "Linewize",
           "count": 19
+        }
+      ]
+    },
+    {
+      "reason": "Anonymous proxies, E-commerce/Shopping",
+      "count": 18,
+      "by_filter": [
+        {
+          "name": "Securly",
+          "count": 18
         }
       ]
     },
@@ -1542,16 +1542,6 @@
       ]
     },
     {
-      "reason": "STREAMING_AND_MEDIA_DOWNLOADS",
-      "count": 14,
-      "by_filter": [
-        {
-          "name": "Sophos",
-          "count": 14
-        }
-      ]
-    },
-    {
       "reason": "Business, Information Technology, Suspicious & Deceptive",
       "count": 13,
       "by_filter": [
@@ -1590,6 +1580,16 @@
         {
           "name": "DNSFilter",
           "count": 2
+        }
+      ]
+    },
+    {
+      "reason": "STREAMING_AND_MEDIA_DOWNLOADS",
+      "count": 13,
+      "by_filter": [
+        {
+          "name": "Sophos",
+          "count": 13
         }
       ]
     },
