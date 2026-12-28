@@ -1,11 +1,8 @@
 {
-  "checked_at": "2026-12-27T21:54:24Z",
-  "checked_at_display": "2026-12-27 21:54 UTC",
+  "checked_at": "2026-12-28T04:26:15Z",
+  "checked_at_display": "2026-12-28 04:26 UTC",
   "added_count": 0,
-  "removed_count": 2,
+  "removed_count": 0,
   "added_links": [],
-  "removed_links": [
-    "https://iqia.org",
-    "https://wefr.pulsaudio.ro"
-  ]
+  "removed_links": []
 }
