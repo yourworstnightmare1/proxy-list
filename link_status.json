@@ -5718,7 +5718,7 @@
   "https://fastly.jsdelivr.net/npm/@cat-gen/material@1.0.1/logo.svg": 0,
   "https://gcore.jsdelivr.net/npm/@cat-gen/material@1.0.1/logo.svg": 0,
   "https://testingcf.jsdelivr.net/npm/@cat-gen/material@1.0.1/logo.svg": 0,
-  "https://cdn.staticdelivr.com/npm/@cat-gen/material@1.0.1/logo.svg": 0,
+  "https://cdn.staticdelivr.com/npm/@cat-gen/material@1.0.1/logo.svg": 1,
   "https://jsd.onmicrosoft.cn/npm/@cat-gen/material@1.0.1/logo.svg": 0,
   "https://cdn.jsdmirror.com/npm/@cat-gen/material@1.0.1/logo.svg": 0,
   "https://cdn.jsdelivr.net/gh/task4z/classroom-15x@main/images/40150d34c8/logo.svg": 0,
@@ -17703,5 +17703,8 @@
   "https://monkey3three.com": 0,
   "https://mathnotes.us.to": 0,
   "https://learnmaths.chickenkiller.com": 0,
-  "https://monk.root.sx": 0
+  "https://monk.root.sx": 0,
+  "https://master.robertschulze.name": 1,
+  "https://new.robertschulze.name": 1,
+  "https://math.edu.port0.org": 1
 }
