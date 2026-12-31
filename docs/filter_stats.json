@@ -1,169 +1,169 @@
 {
-  "generated_at": "2026-12-31T13:53:09Z",
-  "sorted_links": 17093,
-  "links_with_filter_data": 17070,
+  "generated_at": "2026-12-31T23:08:26Z",
+  "sorted_links": 17092,
+  "links_with_filter_data": 17069,
   "links_without_filter_data": 23,
   "filter_count": 20,
   "filters": [
     {
       "name": "AristotleK12",
       "key": "aristotlek12",
-      "blocked": 13755,
+      "blocked": 13754,
       "unblocked": 3315,
       "warning": 0,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "GoGuardian",
       "key": "goguardian",
-      "blocked": 11103,
+      "blocked": 11102,
       "unblocked": 5967,
       "warning": 0,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "iBoss",
       "key": "iboss",
       "blocked": 10625,
-      "unblocked": 6445,
+      "unblocked": 6444,
       "warning": 0,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "Deledao",
       "key": "deledao",
       "blocked": 9069,
-      "unblocked": 7655,
+      "unblocked": 7654,
       "warning": 346,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "Lightspeed",
       "key": "lightspeed",
-      "blocked": 6506,
+      "blocked": 6505,
       "unblocked": 10564,
       "warning": 0,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "Securly",
       "key": "securly",
-      "blocked": 6418,
+      "blocked": 6417,
       "unblocked": 10652,
       "warning": 0,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "Linewize",
       "key": "linewize",
-      "blocked": 6172,
+      "blocked": 6171,
       "unblocked": 10898,
       "warning": 0,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "ContentKeeper",
       "key": "contentkeeper",
-      "blocked": 5813,
+      "blocked": 5812,
       "unblocked": 11255,
       "warning": 2,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "Blocksi Web",
       "key": "blocksiweb",
       "blocked": 4570,
-      "unblocked": 12500,
+      "unblocked": 12499,
       "warning": 0,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "Senso Cloud",
       "key": "sensocloud",
       "blocked": 2732,
-      "unblocked": 14338,
+      "unblocked": 14337,
       "warning": 0,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "Cisco Umbrella",
       "key": "ciscoumbrella",
       "blocked": 2491,
-      "unblocked": 14577,
+      "unblocked": 14576,
       "warning": 2,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "Sophos",
       "key": "sophos",
       "blocked": 2293,
-      "unblocked": 14777,
+      "unblocked": 14776,
       "warning": 0,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "FortiGuard",
       "key": "fortiguard",
       "blocked": 1701,
-      "unblocked": 15369,
+      "unblocked": 15368,
       "warning": 0,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "LanSchool",
       "key": "lanschool",
       "blocked": 1666,
-      "unblocked": 15399,
+      "unblocked": 15398,
       "warning": 0,
-      "total": 17065
+      "total": 17064
     },
     {
       "name": "Palo Alto",
       "key": "paloalto",
       "blocked": 1592,
-      "unblocked": 15477,
+      "unblocked": 15476,
       "warning": 1,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "Barracuda",
       "key": "barracuda",
       "blocked": 1417,
-      "unblocked": 15653,
+      "unblocked": 15652,
       "warning": 0,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "DNSFilter",
       "key": "dnsfilter",
       "blocked": 436,
-      "unblocked": 16634,
+      "unblocked": 16633,
       "warning": 0,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "Blocksi AI",
       "key": "blocksiai",
       "blocked": 304,
-      "unblocked": 16766,
+      "unblocked": 16765,
       "warning": 0,
-      "total": 17070
+      "total": 17069
     },
     {
       "name": "Qustodio",
       "key": "qustodio",
       "blocked": 2,
       "unblocked": 3,
-      "warning": 17065,
-      "total": 17070
+      "warning": 17064,
+      "total": 17069
     },
     {
       "name": "StudentKeeper",
       "key": "studentkeeper",
       "blocked": 0,
       "unblocked": 5,
-      "warning": 17065,
-      "total": 17070
+      "warning": 17064,
+      "total": 17069
     }
   ],
   "block_reasons": [
@@ -199,21 +199,21 @@
     },
     {
       "reason": "blocklist.proxies",
-      "count": 5534,
+      "count": 5533,
       "by_filter": [
         {
           "name": "Linewize",
-          "count": 5534
+          "count": 5533
         }
       ]
     },
     {
       "reason": "Anonymous proxies",
-      "count": 5503,
+      "count": 5502,
       "by_filter": [
         {
           "name": "Securly",
-          "count": 5503
+          "count": 5502
         }
       ]
     },
@@ -241,11 +241,11 @@
     },
     {
       "reason": "Proxies:Filtering-Bypass (Global)",
-      "count": 4397,
+      "count": 4396,
       "by_filter": [
         {
           "name": "ContentKeeper",
-          "count": 4397
+          "count": 4396
         }
       ]
     },
@@ -265,11 +265,11 @@
     },
     {
       "reason": "Security - Domain Sharing",
-      "count": 3446,
+      "count": 3445,
       "by_filter": [
         {
           "name": "Lightspeed",
-          "count": 3446
+          "count": 3445
         }
       ]
     },
@@ -435,11 +435,11 @@
     },
     {
       "reason": "sh",
-      "count": 1046,
+      "count": 1045,
       "by_filter": [
         {
           "name": "AristotleK12",
-          "count": 1046
+          "count": 1045
         }
       ]
     },
@@ -715,11 +715,11 @@
     },
     {
       "reason": "Academic Dishonesty, Proxy, Online Games",
-      "count": 199,
+      "count": 198,
       "by_filter": [
         {
           "name": "GoGuardian",
-          "count": 199
+          "count": 198
         }
       ]
     },
@@ -5227,10 +5227,10 @@
     },
     {
       "domain": "raw.esm.sh",
-      "links": 199,
-      "blocked": 1194,
-      "unblocked": 2388,
-      "warning": 398,
+      "links": 198,
+      "blocked": 1188,
+      "unblocked": 2376,
+      "warning": 396,
       "filters_blocking": 6,
       "blocking_filters": [
         "AristotleK12",
