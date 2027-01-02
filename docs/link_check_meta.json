@@ -1,8 +1,16 @@
 {
-  "checked_at": "2027-01-02T04:38:24Z",
-  "checked_at_display": "2027-01-02 04:38 UTC",
+  "checked_at": "2027-01-02T13:02:28Z",
+  "checked_at_display": "2027-01-02 13:02 UTC",
   "added_count": 0,
-  "removed_count": 0,
+  "removed_count": 7,
   "added_links": [],
-  "removed_links": []
+  "removed_links": [
+    "https://studyhub.ronginbari.com",
+    "https://sleepwouldbenice.org",
+    "https://eepresearch.org",
+    "https://booksofseals.org",
+    "https://productsifter.org",
+    "https://videoplayerviewer.com",
+    "https://ireallyneedeep.org"
+  ]
 }
